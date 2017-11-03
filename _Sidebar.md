@@ -1,6 +1,6 @@
 * [[Home]]
   * [Introduction](Home#introduction)
-  * [Example](Home#example-implementation)
+  * [Really, That Easy...](Home#really-that-easy)
 * [[Overview]]
 * [[Application]]
 * [[Configuration]]
