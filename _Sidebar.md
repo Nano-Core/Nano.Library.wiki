@@ -10,9 +10,10 @@
 * [[Models]]
 * [[Services]]
 * [[Controllers]]
+  * [[Home (Default)]]
+  * [[Criteria]]
 * [[Views]]
 * [[Advanced Features]]
-  * [[Custom Providers]]
-  * [[Service Derivation]]
-
-
+  * [[Api]]
+  * [[Providers]]
+  * [[Service Inheritance]]
