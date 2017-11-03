@@ -24,6 +24,6 @@ WebApplication
 public class MyEntity : DefaultEntity { } // Entity (Model) Implementation. 
 public class MyCriteria : DefaultCriteria { } // Criteria (Query) Implementation. 
 public class MyDbContext : BaseDbContext { } // EF DbContext Implementation. 
-public class MyController : BaseController<IMyEntity, MyCriteria> { } // Controller Implementation. 
+public class MyController : DefaultController<MyEntity, MyCriteria> { } // Controller Implementation. 
 public class MyApplication : DefaultApplication { } // Application Implementation. 
 ``` 
