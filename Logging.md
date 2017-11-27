@@ -1,6 +1,5 @@
 All logging is handled by ```Serilog```.  
 It's behavior is controlled solely through configuration in ```appsettings```.  
-_Future versions of ```Nano``` might support additional providers_.  
 
 Logging is automatically configured and initialized during application startup, and the necessary logging interfaces gets registered in the service collection.  
 
