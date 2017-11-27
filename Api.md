@@ -10,6 +10,7 @@ Basic methods for finding, querying, adding, deleting and updating are inherited
 ```csharp 
 public class ExamplesApi : BaseApi 
 { 
+     // Url: http://localhost:5000/app/examples/Examples/
      public ExamplesApi()  
           : base(new ApiConnect 
               { 
@@ -29,16 +30,4 @@ public class MyClass
 ``` 
  
 #### Convention (recommended, not-implemented) 
-The convection based method, resolves the ```ApiConnect``` properties at runtime, and removes the need to implement concrete api implementations for each controller and entity.  
- 
-Url: ```http://localhost:5000/app/examples/Examples/index/``` 
-```csharp 
-new ApiConnect  
-{  
-     App = "Examples",   
-     Host = "127.0.0.1",  
-     Path = "app",  
-     Controller = "Examples",  
-     Port = 80  
-} 
-``` 
+```Nano.Api``` supports resolving ```ApiConnect``` by convention, eliminating the need to build concrete derived implementations of ```BaseApi``` for all controllers of a micro-service.
