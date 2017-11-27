@@ -6,13 +6,12 @@ This project is inspired from observing and experiencing developers continuously
 Yes, in fact a nano-service implementation requires no more than this.  
 ```csharp 
 // program.cs 
-WebApplication 
+DefaultApplication 
     .GetWebHostBuilder<MyApplication>() 
     .ConfigureServices(x => 
     { 
-        x.AddLogging<ConsoleProvider>(); 
-        x.AddEventing<EasyNetQProvider>(); 
         x.AddDataContext<SqlServerProvider, MyDbContext>(); 
+        x.AddEventing<EasyNetQProvider>(); 
          
         // Add additional services ... 
     }) 
