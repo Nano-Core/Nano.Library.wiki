@@ -4,6 +4,7 @@
 * [[Overview]]
 * [[Application]]
 * [[Configuration]]
+  * [[App]]
   * [[Data]]
   * [[Config]]
   * [[Eventing]]
