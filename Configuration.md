@@ -38,10 +38,14 @@ The app section defines application related configuration (default values listed
         "EnableHttpContextLogging": true,
         "EnableHttpContextIdentifier": true,
         "EnableHttpContextLocalization": true
-    },
+    }
   }
 }
 ```
+
+
+
+
 #### Data
 ```json
 {
