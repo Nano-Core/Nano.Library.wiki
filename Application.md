@@ -24,7 +24,8 @@ DefaultApplication
     .Run();
 ```
 The ```ConfgureApp<MyApplication>()``` method takes care of all the initialization, explained next.  
-NOTE: Deriving your application from ```BaseApplication<TConfig>``` instead of ```DefaultApplication```, basically bypasses all Nano Features and is NOT recommended.  
+
+NOTE: Be aware, that deriving your application from ```BaseApplication<TConfig>``` instead of ```DefaultApplication```, bypasses all Nano Features and is NOT recommended, unless custom configuration provider is required.  
 
 ### Under the hood
 When using the ```DefaultApplication``` as shown above, Nano silently initializes dependencies and features, commonly needed by service applications. But what is actually happening under the hood?  
