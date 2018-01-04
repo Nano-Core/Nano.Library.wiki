@@ -11,7 +11,7 @@ The config definition consists of different sections, described in the following
 A full sample can be found [[here]].
 
 #### App
-The app section defines application related configuration (default values listed).
+The app section defines application related settings (default values listed).
 ```json
 {
     "App": {
