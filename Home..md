@@ -8,13 +8,49 @@ Nano Offers configurable providers to easily manage things like Logging, Data Co
 The project was inspired from the experience of continuously having to write the same mundane implementations over and over, for non-business related functionality, in different applications, teams, projects or organizations. Applying well-known patterns and conventions was the way to go, allowing customization through injection and configuration.
 
 ### Core Functionality:
-Nano in it's core is quite simple to use and take advantage of.  
-Most configuration and application initialization happens magically through the use of reflection and dependency injection to register and resolve services.   
+The core functionality of Nano is very simple to use and take advantage of.  
 
+Nano covers the following areas:
+* App
+* Data
+* Eventing
+* Logging
+* Models
+* Services
+* Web
+
+Nano provides injectable providers to configure:
+* Logging
+* Data Context
+* Eventing (message queuing)
+
+Nano offers switches to enable or disable application middleware and options:
+* Session Management
+* Swagger Documentation
+* Request / Response Compression (Gzip)
+* Http Extensions 
+* Http Trace Identifier
+* Localization
+
+Nano includes registered services and middleware to handle:
+* Exception Handling (Logging)
+* Content Type Negotiation (Json, xml, html, text)
+* Model State validation
+* and more
+
+Nano allows abstractions and default implementations, from which to derive concrete classes
+* Models
+* Query Criteria
+* Services
+* Controllers
+* Views
 
 
 #### Really, that easy?:
 Yes, in fact a nano-service implementation requires no more than this.  
+
+Creating a new .NET core solution, and including Nano, 
+
 ```csharp 
 // program.cs 
 DefaultApplication 
