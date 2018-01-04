@@ -12,7 +12,8 @@ public class MyApplication : DefaultApplication
 
 }
 ```
-Nothing more is needed. Simply the application implementation needs to be located in your assembly.  
+Nothing more is needed.  
+Simply the application implementation needs to be located in your assembly.  
 
 ### Build and Run
 After implementing your application, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Add the following to the static ```Main()``` method.
