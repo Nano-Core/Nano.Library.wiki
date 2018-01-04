@@ -38,7 +38,9 @@ To begin with, the ```IConfiguration``` instance is created, loading the ```apps
 
 #### Configure Services
 Up until now, the initializing does pretty much, as most web applications normally do.  
+Following, Nano configures and registers dependencies for its different services.
 
 
-
-
+#### Use Application
+Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
+* Invoking ```UseApplication<MyApplication>(configuration)```
