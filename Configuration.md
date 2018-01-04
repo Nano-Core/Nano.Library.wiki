@@ -23,16 +23,85 @@ Most values is initialized with default values, omitting one or more values from
 The config definition consists of different sections, described in the following.  
 A full sample can be found [[here]].
 
-### App
+#### App
+```json
+{
+   "App": {
+    "Name": "Examples",
+    "Version": "1.0.0",
+    "Description": null,
+    "TermsUrl": null,
+    "LicenseUrl": null,
+    "Cultures": {
+      "Default": "en-US",
+      "Supported": [
+        "da-DK",
+        "en-US"
+      ]
+    },
+	"Hosting": {
+	  "Port": 5000
+      "Path": "app",
+    },
+	"Switches": {
+      "EnableSession": true,
+      "EnableDocumentation": true,
+      "EnableGzipCompression": true,
+      "EnableHttpContextLogging": true,
+      "EnableHttpContextIdentifier": true,
+      "EnableHttpContextLocalization": true
+    },
+  }
+}
+```
+#### Data
+```json
+{
+  "Data": {
+    "BatchSize": "25",
+    "UseMemoryCache": true,
+    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
+  }
+}
+```
 
-### Data
+#### Logging
+```json
+{
+  "Logging": {
+    "LogLevel": "Debug",
+    "Sinks": [
+      "Console"
+    ],
+    "LogLevelOverrides": 
+    [
+        {
+          "Namespace": "System",
+          "LogLevel": "Debug"
+        }
+      ]
+  }
+}
+```
 
-### Config
-
-### Logging
-
-### Eventing
-
+#### Eventing
+```json
+{
+  "Eventing": {
+    "Host": "rabbitmq",
+    "VHost": "/",
+    "Port": 5672,
+    "AuthenticationCredential": {
+      "Username": "myUser",
+      "Password": "myPassword",
+      "Token": null
+    },
+    "UseSsl": false,
+    "Timeout": 30,
+    "Heartbeat": 10
+  }
+}
+```
 
 
 
