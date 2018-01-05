@@ -7,7 +7,7 @@ Simply, follow the step-by-step guide below.
 1.3 &nbsp; Optionally, add docker-compose project (recommended).  
 1.4 &nbsp; Add [NanoCore](https://www.nuget.org/packages/NanoCore/) Nuget package to the project.  
 
-#### 2. Application
+**2. Application**  
 2.1 &nbsp; Open ```Startup.cs```, and replace its contents with following.  
 
   ```csharp
