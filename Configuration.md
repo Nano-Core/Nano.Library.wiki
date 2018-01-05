@@ -23,8 +23,7 @@ A complete sample can be found [[here](https://github.com/Nano-Services/Nano/blo
 
 #### App Section
 The app section defines application related settings (default values listed).  
-
-Application middleware and hosting
+Application middleware, hosting, documentation and Versioning are among the areas configured from the app section.
 
 
 ```json
