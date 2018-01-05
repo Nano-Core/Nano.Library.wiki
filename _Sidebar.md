@@ -3,7 +3,7 @@
   * [Really, That Easy...](Home#really-that-easy)
 * [[Application]]
 * [[Configuration]]
-  * [Configuration](Configuration#Sections)
+  * [Sections](Configuration#Sections)
 * [[Models]]
 * [[Services]]
 * [[Controllers]]
