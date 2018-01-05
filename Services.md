@@ -7,30 +7,8 @@ The ```DefaultService``` derives from ```BaseService<DefaultDbContext>```. and t
 
 The Nano service implementation follow the ```UnitOfWork``` pattern.
 
-### Data Context
+### Data
 Furthmore, as both ```DbContext```, ```BaseDbContext``` and ```DefaultDbContext```
 
 
-
-
-
-
-
-
-
-
-
 ### Eventing
-
-
-
-
-
-
-
-
-
-
-
-
-
