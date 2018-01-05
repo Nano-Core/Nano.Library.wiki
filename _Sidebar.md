@@ -18,3 +18,5 @@
   * [[Api]]
   * [[Providers]]
   * [[Service Inheritance]]
+* [[Appendix]]
+  * [[Injected Dependencies]]
