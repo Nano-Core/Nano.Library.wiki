@@ -1,20 +1,17 @@
-Nano configuration involves a definition and an initialization.  
-The first defines the behavior of Nano, while the later initializes the defined configuration and their dependencies.  
-
-Nano configuration is defined through the standard .NET Core configuration file, and can be overridden fully or partially through environmental variables. When the application is started, the configuration is initialized and dependencies registered.
+Nano configuration is defined through the standard .NET Core configuration file (```appsettings.json```), and can be overridden fully or partially by use of environmental variables. When the application is started, the configuration is initialized and dependencies registered.
 
 ### Config Definition
 As mentioned, the configuration is loaded from the ```appsettings.json```.  
 Defining an environmental variable with the same name, as the config file counterpart, will basically override the defined value. Most values is initialized with default values, omitting one or more values from the file, will result in default initialization.  
 
-The config definition consists of different sections, described in the following.  
+The config definition consists of different sections, described in the sections below.  
 A full sample can be found [[here]].
 
 #### App
 The app section defines application related settings (default values listed).
 ```json
 {
-    "App": {
+  "App": {
     "Name": "MyApplication",
     "Version": "1.0.0",
     "Description": null,
@@ -28,16 +25,16 @@ The app section defines application related settings (default values listed).
       ]
     },
     "Hosting": {
-        "Port": 5000
-        "Path": "app",
+      "Port": 5000
+      "Path": "app",
     },
     "Switches": {
-        "EnableSession": true,
-        "EnableDocumentation": true,
-        "EnableGzipCompression": true,
-        "EnableHttpContextLogging": true,
-        "EnableHttpContextIdentifier": true,
-        "EnableHttpContextLocalization": true
+      "EnableSession": true,
+      "EnableDocumentation": true,
+      "EnableGzipCompression": true,
+      "EnableHttpContextLogging": true,
+      "EnableHttpContextIdentifier": true,
+      "EnableHttpContextLocalization": true
     }
   }
 }
@@ -110,3 +107,9 @@ The following areas are configured:
 })
 ```
 
+
+
+
+Configuration future 
+
+Allow for DefaultApplication using different IConfiguraton implementations. So that changed that wont result in manually having to configure Nano, as DefaultApplication cant be used as base class, but BaseApplication must be used. Not good. 
