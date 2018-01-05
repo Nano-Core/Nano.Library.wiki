@@ -2,6 +2,8 @@
 * [[Application]]
 * [[Configuration]]
   * [Sections](Configuration#sections)
+* [[Data]]
+* [[Eventing]]
 * [[Models]]
 * [[Services]]
   * [Data](Services#data)
