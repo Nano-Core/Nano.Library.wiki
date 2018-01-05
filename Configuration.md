@@ -97,11 +97,3 @@ The current supported providers are ```RabbitMQ```.
   }
 }
 ```
-
-
-
-
-
-Configuration future 
-
-Allow for DefaultApplication using different IConfiguraton implementations. So that changed that wont result in manually having to configure Nano, as DefaultApplication cant be used as base class, but BaseApplication must be used. Not good. 
