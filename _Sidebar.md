@@ -22,7 +22,6 @@
 * [[Views]]
 * [[Advanced Features]]
   * [[Api]]
-  * [[Providers]]
   * [[Service Inheritance]]
 #### Appendix
   * [[App Settings]]
