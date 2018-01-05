@@ -6,18 +6,18 @@ All derived implementations of ```BaseApi``` will automatically be registered in
 
 Basic methods for finding, querying, adding, deleting and updating are inherited.  
 
-#### Examples Implementation:
+#### Examples Implementation
 ```csharp 
-public class ExamplesApi : BaseApi 
+public class MyApi : BaseApi 
 { 
-     // Url: http://localhost:5000/app/examples/Examples/
-     public ExamplesApi()  
+     // Url: http://localhost:5000/app/myapp/my/
+     public MyApi()  
           : base(new ApiConnect 
               { 
-                  App = "Examples", 
+                  App = "MyApp", 
                   Host = "127.0.0.1", 
                   Path = "app", 
-                  Controller = "Examples", 
+                  Controller = "MyController", 
                   Port = 80 
                }) 
            { ... } 
@@ -25,7 +25,7 @@ public class ExamplesApi : BaseApi
 
 public class MyClass 
 { 
-     public MyClass(ExamplesApi api)  { ... } 
+     public MyClass(MyApi api)  { ... } 
 } 
 ``` 
  
