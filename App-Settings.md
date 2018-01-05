@@ -5,7 +5,7 @@ If no values are specified the values shown here will be used as default values 
 ```json
 {
   "App": {
-    "Name": "MyApp",
+    "Name": null,
     "Version": "1.0.0",
     "Description": null,
     "TermsUrl": null,
