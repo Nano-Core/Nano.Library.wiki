@@ -1,14 +1,9 @@
 * [[Home]]
   * [Introduction](Home#introduction)
   * [Really, That Easy...](Home#really-that-easy)
-* [[Overview]]
 * [[Application]]
 * [[Configuration]]
-  * [[App]]
-  * [[Data]]
-  * [[Config]]
-  * [[Eventing]]
-  * [[Logging]]
+  * [Configuration](Configuration#Sections)
 * [[Models]]
 * [[Services]]
 * [[Controllers]]
