@@ -17,7 +17,7 @@ The following areas are configured:
 })
 ```
 
-### Config Sections
+### Sections
 The config definition is grouped into sections, as described below.  
 A complete sample can be found [[here](https://github.com/Nano-Services/Nano/blob/master/appsettings.default.json)].  
 
