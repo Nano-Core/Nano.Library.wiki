@@ -1,7 +1,7 @@
-#### Getting Started
+##### Getting Started
 * [[Home]]
 * [[Quick Guide]]  
-#### The Library
+##### The Library
 * [[Application]]
   * [Startup](Application#start-up)
   * [Build and Run](Application#build-and-run)
