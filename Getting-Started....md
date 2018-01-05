@@ -49,65 +49,9 @@ Simply, follow the step-by-step guide below.
   ```  
 2.3 &nbsp; Last, open ```appsettings.json``` and replace it's contents with the following.  
 Alter the values accordingly, see [Configuration](Configuration) for details about the variables and their impact. Also, don't forget to alter any environment override files.  
-```json
-{
-  "App": {
-    "Name": "MyApp",
-    "Version": "1.0.0",
-    "Description": null,
-    "TermsUrl": null,
-    "LicenseUrl": null,
-    "Cultures": {
-      "Default": "en-US",
-      "Supported": [
-        "da-DK",
-        "en-US"
-      ]
-    },
-    "Hosting": {
-      "Path": "api",
-      "Ports": [ 80, 5000 ]
-    },
-    "Switches": {
-      "EnableSession": true,
-      "EnableDocumentation": true,
-      "EnableGzipCompression": true,
-      "EnableHttpContextExtension": true,
-      "EnableHttpRequestIdentifier": true,
-      "EnableHttpRequestLocalization": true
-    }
-  },
-  "Data": {
-    "BatchSize": "25",
-    "UseMemoryCache": true,
-    "ConnectionString": "Server=mysql;Database=examplesDb;Uid=myUser;Pwd=myPassword"
-  },
-  "Logging": {
-    "LogLevel": "Debug",
-    "Sinks": [
-      "Console"
-    ],
-    "LogLevelOverrides": [
-      {
-        "Namespace": "System",
-        "LogLevel": "Warning"
-      }
-    ]
-  },
-  "Eventing": {
-    "Host": "rabbitmq",
-    "VHost": "/",
-    "Port": 5672,
-    "AuthenticationCredential": {
-      "Username": "myUser",
-      "Password": "myPassword"
-    },
-    "UseSsl": false,
-    "Timeout": 30,
-    "Heartbeat": 10
-  }
-}
-```
+
+See [App Settings](App-Settings) for full configuration file. 
+
 **3. Data**  
 3.1 Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
