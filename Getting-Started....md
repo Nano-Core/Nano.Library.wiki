@@ -135,7 +135,7 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
       }
   }
   ```
-3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```<MyDbContext```. In this case the MySQL provider is used alongside the data context.
+3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```MyDbContext```. In this case the MySQL provider is used alongside the data context.
 
   ```csharp
   DefaultApplication
@@ -147,9 +147,45 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
       .Build()
       .Run();
 ```
+**4. Eventing**  
+4.1 
+Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
 
-```csharp 
-public class MyEntity : DefaultEntity { } // Entity (Model) Implementation. 
-public class MyCriteria : DefaultCriteria { } // Criteria (Query) Implementation. 
-public class MyController : DefaultController<MyEntity, MyCriteria> { } // Controller Implementation. 
-```
+**5. Models**  
+5.1 Create Model.  
+
+  ```csharp 
+  public class MyEntity : DefaultEntity
+  {
+      // Properties (annotated for ModelState validation)
+  }
+  ```
+5.2 Create Model Mapping.  
+
+  ```csharp 
+  public class MyEntity : DefaultEntity
+  {
+      // Properties (annotated for ModelState validation)
+  }
+  ```
+
+**6. Controllers**  
+6.1 Create Query Criteria.  
+
+  ```csharp 
+  public class MyCriteria : DefaultCriteria
+  {
+      // Criteria Properties (annotated for ModelState validation)
+  }
+  ```
+6.2 Create Controller.  
+
+  ```csharp 
+  public class MyEntity : DefaultEntity
+  {
+      // Properties (annotated for ModelState validation)
+  }
+  ```
+public class MyController : DefaultController<MyEntity, MyCriteria> { } 
+
+
