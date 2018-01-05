@@ -173,10 +173,39 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
   }
   ```
 
-4.2 The ```IEventingProvider``` is injected into controllers, and publishing an event can be done anywhere within the controller, as follows.  
+4.2 Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
 
   ```csharp
   this.Eventing.Publish(@event);
+  ```
+4.3 Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
+
+  ```csharp
+  using System;
+  using Nano.Eventing.Interfaces;
+  using Nano.Services.Interfaces;
+  using Org.Service.Models.Events;
+  using Serilog;
+
+  namespace Org.Service.Eventing.Handlers
+  {
+      public class MyEventHandler : IEventingHandler<MyEvent>
+      {
+          protected virtual ILogger Logger { get; }
+          protected virtual IService Service { get; }
+
+          public MyEventHandler(ILogger logger, IService service)
+          {
+              this.Logger = logger;
+              this.Service = service;
+          }
+
+          public void Callback(ExampleCreatedEvent @event)
+          {
+              this.Logger.Information("Callback Invoked.");
+          }
+      }
+  }
   ```
 **5. Models**  
 5.1 Create Model.  
