@@ -33,7 +33,7 @@ If no values are specified the values shown here will be used as default values 
   "Data": {
     "BatchSize": "25",
     "UseMemoryCache": true,
-    "ConnectionString": "Server=mysql;Database=examplesDb;Uid=myUser;Pwd=myPassword"
+    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
   },
   "Logging": {
     "LogLevel": "Debug",
