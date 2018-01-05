@@ -56,8 +56,9 @@ This section defines the behavior of data storage in the application. Default va
   }
 }
 ```
-
 #### Logging
+This section defines how the logging provider is setup.  
+Default values listed, and the variables should be self-explanatory. Currently, the only supported ```Sinks``` are be ```Console```.
 ```json
 {
   "Logging": {
@@ -75,8 +76,10 @@ This section defines the behavior of data storage in the application. Default va
   }
 }
 ```
-
 #### Eventing
+This section defines the behavior of message queuing.  
+The current supported providers are ```RabbitMQ```.
+
 ```json
 {
   "Eventing": {
