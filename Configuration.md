@@ -88,8 +88,7 @@ The current supported providers are ```RabbitMQ```.
     "Port": 5672,
     "AuthenticationCredential": {
       "Username": "myUser",
-      "Password": "myPassword",
-      "Token": null
+      "Password": "myPassword"
     },
     "UseSsl": false,
     "Timeout": 30,
