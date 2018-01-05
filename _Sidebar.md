@@ -1,5 +1,4 @@
 * [[Home]]
-  * [Example](Home#example)
 * [[Application]]
 * [[Configuration]]
   * [Sections](Configuration#sections)
