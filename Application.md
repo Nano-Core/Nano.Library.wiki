@@ -43,9 +43,17 @@ To begin with, the ```IConfiguration``` instance is created, loading the ```apps
 
 #### Configure Services
 Up until now, the initializing does pretty much, as most web applications would normally do.  
-Following, Nano configures and registers dependencies for its different services.
-
-
+Following, Nano configures and registers dependencies for it's different services. Within the ```DefaultApplication.ConfigureApp<TApplication>()``` method, Nano dependencies and .NET Core extensions are registered, as shown below.
+```csharp 
+ConfigureServices(x => 
+{ 
+  x.AddApp(configuration); 
+  x.AddData(configuration); 
+  x.AddConfig(configuration); 
+  x.AddLogging(configuration); 
+  x.AddEventing(configuration); 
+}) 
+```
 #### Use Application
 Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
 * Invoking ```UseApplication<MyApplication>(configuration)```
