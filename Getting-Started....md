@@ -149,43 +149,94 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
 ```
 **4. Eventing**  
 4.1 
-Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
+Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.  
 
 **5. Models**  
 5.1 Create Model.  
 
   ```csharp 
-  public class MyEntity : DefaultEntity
+  using System.ComponentModel.DataAnnotations;
+  using Nano.Models;
+
+  namespace Org.Service.Models
   {
-      // Properties (annotated for ModelState validation)
+      public class MyEntity : DefaultEntity
+      {
+          [Required]
+          [MaxLength(255)]
+          public virtual string PropertyOne { get; set; }
+      }
   }
-  ```
+```
 5.2 Create Model Mapping.  
 
   ```csharp 
-  public class MyEntity : DefaultEntity
-  {
-      // Properties (annotated for ModelState validation)
-  }
-  ```
+  using System;
+  using Microsoft.EntityFrameworkCore.Metadata.Builders;
+  using Nano.Data.Models.Mappings;
+  using NanoCore.Example.Models;
 
+  namespace Org.Service.Data.Models.Mappings
+  {
+      public class MyEntityMapping : DefaultEntityMapping<MyEntity>
+      {
+          public override void Map(EntityTypeBuilder<ExampleEntity> builder)
+          {
+              if (builder == null)
+                  throw new ArgumentNullException(nameof(builder));
+
+              base.Map(builder);
+
+              builder
+                  .Property(x => x.PropertyOne)
+                  .HasMaxLength(255)
+                  .IsRequired();
+          }
+      }
+  }
+```
 **6. Controllers**  
 6.1 Create Query Criteria.  
 
   ```csharp 
-  public class MyCriteria : DefaultCriteria
+  using DynamicExpression;
+  using Nano.Models.Criterias;
+
+  namespace Org.Service.Models.Criterias
   {
-      // Criteria Properties (annotated for ModelState validation)
+      public class MyQueryCriteria : DefaultQueryCriteria
+      {
+          public virtual string PropertyOne { get; set; }
+
+          public override CriteriaExpression GetExpression<TEntity>()
+          {
+              var filter = base.GetExpression<TEntity>();
+
+              if (this.PropertyOne != null)
+                  filter.StartsWith("PropertyOne", this.PropertyOne);
+
+              return filter;
+          }
+      }
   }
-  ```
+```
 6.2 Create Controller.  
 
   ```csharp 
-  public class MyEntity : DefaultEntity
+  using Microsoft.Extensions.Logging;
+  using Nano.Eventing.Interfaces;
+  using Nano.Services.Interfaces;
+  using Nano.Web.Controllers;
+  using Org.Service.Models;
+  using Org.Service.Models.Criterias;
+
+  namespace Org.Service.Controllers
   {
-      // Properties (annotated for ModelState validation)
-  }
-  ```
-public class MyController : DefaultController<MyEntity, MyCriteria> { } 
-
-
+      public class ExamplesController : DefaultController<ExampleEntity, ExampleQueryCriteria>
+      {
+          public ExamplesController(ILogger logger, IService service, IEventing eventing)
+              : base(logger, service, eventing)
+          { }
+      }
+}
+```
