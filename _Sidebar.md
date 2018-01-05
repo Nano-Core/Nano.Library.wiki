@@ -4,7 +4,7 @@
   * [Sections](Configuration#sections)
 * [[Models]]
 * [[Services]]
-  * [Data Context](Services#data%20context)
+  * [Data](Services#data)
   * [Eventing](Services#eventing)
 * [[Controllers]]
   * [[Home (Default)]]
