@@ -52,8 +52,10 @@ ConfigureServices(x =>
   x.AddConfig(configuration); 
   x.AddLogging(configuration); 
   x.AddEventing(configuration); 
-}) 
+})
 ```
 #### Use Application
 Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
 * Invoking ```UseApplication<MyApplication>(configuration)```
+
+The method registers the hosting as well.
