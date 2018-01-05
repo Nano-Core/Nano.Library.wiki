@@ -188,7 +188,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` methid of the ```MyDbContext```, as shown below.  
+5.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` method of the ```MyDbContext```, as shown below.  
 
   ```csharp
   protected override void OnModelCreating(ModelBuilder modelBuilder)
