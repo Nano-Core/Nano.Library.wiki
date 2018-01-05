@@ -247,5 +247,4 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
 }
 ```
-6.3 &nbsp; Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality.    
-
+6.3 &nbsp; Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
