@@ -50,7 +50,7 @@ Simply, follow the step-by-step guide below.
 2.3 &nbsp; Last, open ```appsettings.json``` and replace it's contents with the following.  
 Alter the values accordingly, see [Configuration](Configuration) for details about the variables and their impact. Also, don't forget to alter any environment override files.  
 
-See [App Settings](App-Settings) for full configuration file. 
+See default [appsettings.json](App-Settings).  
 
 **3. Data**  
 3.1 Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
