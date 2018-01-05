@@ -44,7 +44,7 @@ To begin with, the ```IConfiguration``` instance is created, loading the ```apps
 #### Configure Services
 Up until now, the initializing does pretty much, as most web applications would normally do.  
 Following, Nano configures and registers dependencies for it's different services. Within the ```DefaultApplication.ConfigureApp<TApplication>()``` method, Nano dependencies and .NET Core extensions are registered, as shown below.
-```csharp 
+```csharp
 ConfigureServices(x => 
 { 
   x.AddApp(configuration); 
