@@ -148,7 +148,7 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
       .Run();
   ```
 **4. Eventing**  
-4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQ``` provider is used.  
+4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
 
   ```csharp
   DefaultApplication
