@@ -1,7 +1,8 @@
 * [[Home]]
 * [[Application]]
   * [Start-Up](Application#start-up)
-  * [Build and Run](Application#build)
+  * [Build and Run](Application#build+and+run)
+  * [Under the Hood](Application#under+the+hood)
 * [[Configuration]]
   * [Sections](Configuration#sections)
 * [[Data]]
