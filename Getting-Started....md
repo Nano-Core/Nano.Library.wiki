@@ -108,12 +108,49 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
   }
 }
 ```
+**3. Data**  
+3.1 Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
+  
+  ```csharp
+  using System;
+  using Microsoft.EntityFrameworkCore;
+  using Nano.Data.Models.Mappings.Extensions;
+  using Nano.Services.Data;
+  
+  namespace Org.Service.Data
+  {
+      public class MyDbContext : DefaultDbContext
+      {
+          public MyDbContext(DbContextOptions options)
+              : base(options)
+          {  }
 
+          protected override void OnModelCreating(ModelBuilder modelBuilder)
+          {
+              if (modelBuilder == null)
+                  throw new ArgumentNullException(nameof(modelBuilder));
+
+              base.OnModelCreating(modelBuilder);
+         }
+      }
+  }
+  ```
+3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```DbContext```.  
+
+  ```csharp
+  DefaultApplication
+      .ConfigureApp<Application>()
+      .ConfigureServices(x =>
+      {
+          **x.AddDataContext<MySqlDataProvider, ExampleDbContext>();**
+      })
+      .Build()
+      .Run();
+```
 
 ```csharp 
 public class MyEntity : DefaultEntity { } // Entity (Model) Implementation. 
 public class MyCriteria : DefaultCriteria { } // Criteria (Query) Implementation. 
-public class MyDbContext : DefaultDbContext { } // EF DbContext Implementation. 
 public class MyController : DefaultController<MyEntity, MyCriteria> { } // Controller Implementation. 
 public class MyApplication : DefaultApplication { } // Application Implementation. 
 ```
