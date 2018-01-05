@@ -251,6 +251,8 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
       }
   }
 ```
+5.3 Add more properties, entities and mappings.  
+
 **6. Controllers**  
 6.1 Create Query Criteria.  
 
@@ -296,3 +298,5 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
       }
 }
 ```
+6.3 Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality.    
+
