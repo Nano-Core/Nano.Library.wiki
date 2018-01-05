@@ -12,6 +12,7 @@
   * [Data](Services#data)
   * [Eventing](Services#eventing)
 * [[Controllers]]
+  * [[Routing]]
   * [[Criteria]]
 * [[Views]]
 * [[Advanced Features]]
