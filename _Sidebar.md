@@ -18,7 +18,7 @@
   * [Eventing](Services#eventing)
 * [[Controllers]]
   * [[Routing]]
-  * [[Criteria]]
+  * [[Criterias]]
 * [[Views]]
 * [[Advanced Features]]
   * [[Api]]
