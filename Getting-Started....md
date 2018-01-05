@@ -25,7 +25,6 @@ Simply, follow the step-by-step guide below.
   }
   ```
 2.2 &nbsp; Next, open ```program.cs``` and replace it's contents with the following.  
-Alter the values accordingly (see [Configuration Wiki](Configuration) for details about the variables. Also, don't forget to alter the environment override files.  
 
   ```csharp 
   using Microsoft.AspNetCore.Hosting;
@@ -49,6 +48,7 @@ Alter the values accordingly (see [Configuration Wiki](Configuration) for detail
   }
   ```  
 2.3 &nbsp; Last, open ```appsettings.json``` and replace it's contents with the following.  
+Alter the values accordingly, see [Configuration Wiki](Configuration) for details about the variables and their impact. Also, don't forget to alter any environment override files.  
 ```json
 {
   "App": {
