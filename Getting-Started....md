@@ -232,9 +232,9 @@ Add a new class, and derive from ```DefaultDbContext```, which implements ```DbC
 
   namespace Org.Service.Controllers
   {
-      public class ExamplesController : DefaultController<ExampleEntity, ExampleQueryCriteria>
+      public class MyController : DefaultController<MyEntity, MyQueryCriteria>
       {
-          public ExamplesController(ILogger logger, IService service, IEventing eventing)
+          public MyController(ILogger logger, IService service, IEventing eventing)
               : base(logger, service, eventing)
           { }
       }
