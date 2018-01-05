@@ -5,9 +5,11 @@ data context defined by the generic class parameter.
 
 The ```DefaultService``` derives from ```BaseService<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
 
-The Nano service implementation follow the ```UnitOfWork``` pattern.
+The services follow the ```UnitOfWork``` pattern and uses EF Core.  
 
 ### Data
+The service ip
+
 Furthmore, as both ```DbContext```, ```BaseDbContext``` and ```DefaultDbContext```
 
 
