@@ -17,7 +17,7 @@ public class MyApplication : DefaultApplication
 }
 ```
 Nothing more is needed.  
-Simply the application implementation needs to be located in your assembly.  
+Simply, your application implementation needs to be located in your assembly.  
 
 ### Build and Run
 After implementing your application, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Add the following to the static ```Main()``` method.
@@ -43,7 +43,7 @@ To begin with, the ```IConfiguration``` instance is created, loading the ```apps
 * Enable capturing startup errors, ```CaptureStartupErrors(true)```
 
 #### Configure Services
-Up until now, the initializing does pretty much, as most web applications normally do.  
+Up until now, the initializing does pretty much, as most web applications would normally do.  
 Following, Nano configures and registers dependencies for its different services.
 
 
