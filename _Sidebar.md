@@ -26,4 +26,4 @@
   * [[Service Inheritance]]
 #### Appendix
   * [[App Settings]]
-  * [[Injected Dependencies]]
+  * [[Available Dependencies]]
