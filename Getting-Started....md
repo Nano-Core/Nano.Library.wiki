@@ -102,7 +102,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Build()
       .Run();
   ```
-4.2 Create a class for the exchange.  
+4.2 &nbsp; Create a class for the exchange.  
 
   ```csharp 
   namespace Org.Service.Models.Events
@@ -114,12 +114,12 @@ See default ```appsettings.json``` [**here**](App-Settings).
   }
   ```
 
-4.2 Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
+4.2 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
 
   ```csharp
   this.Eventing.Publish(@event);
   ```
-4.3 Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
+4.3 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
 
   ```csharp
   using System;
@@ -141,7 +141,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
               this.Service = service;
           }
 
-          public void Callback(ExampleCreatedEvent @event)
+          public void Callback(MyEvent @event)
           {
               this.Logger.Information("Callback Invoked.");
           }
@@ -149,7 +149,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
   }
   ```
 **5. Models**  
-5.1 Create Model.  
+5.1 &nbsp; Create Model.  
 
   ```csharp 
   using System.ComponentModel.DataAnnotations;
@@ -165,7 +165,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.2 Create Model Mapping.  
+5.2 &nbsp; Create Model Mapping.  
 
   ```csharp 
   using System;
@@ -189,7 +189,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.3 Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` methid of the ```MyDbContext```, as shown below.  
+5.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` methid of the ```MyDbContext```, as shown below.  
 
   ```csharp
   protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -200,10 +200,10 @@ See default ```appsettings.json``` [**here**](App-Settings).
           .AddMapping<MyEntity, MyEntityMapping>()
   }
   ```
-5.4 Add more properties, entities and mappings.  
+5.4 &nbsp; Add more properties, entities and mappings.  
 
 **6. Controllers**  
-6.1 Create Query Criteria.  
+6.1 &nbsp; Create Query Criteria.  
 
   ```csharp 
   using DynamicExpression;
@@ -227,7 +227,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-6.2 Create Controller.  
+6.2 &nbsp; Create Controller.  
 
   ```csharp 
   using Microsoft.Extensions.Logging;
@@ -247,5 +247,5 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
 }
 ```
-6.3 Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality.    
+6.3 &nbsp; Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality.    
 
