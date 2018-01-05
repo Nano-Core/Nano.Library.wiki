@@ -22,6 +22,6 @@
   * [[Api]]
   * [[Providers]]
   * [[Service Inheritance]]
-* [[Appendix]]
+#### Appendix
   * [[App Settings]]
   * [[Injected Dependencies]]
