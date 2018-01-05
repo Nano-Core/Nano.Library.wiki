@@ -6,7 +6,7 @@ When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of `
 
 ### Sections
 The config definition is grouped into sections, as described below.  
-A complete sample can be found [[here](https://github.com/Nano-Services/Nano/blob/master/appsettings.default.json)].  
+A complete sample can be found [[here](app-settings)].  
 
 #### App
 The app section defines application related settings.  
