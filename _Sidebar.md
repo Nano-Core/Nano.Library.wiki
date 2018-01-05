@@ -1,6 +1,4 @@
 * [[Home]]
-  * [Introduction](Home#introduction)
-  * [Really, That Easy...](Home#really-that-easy)
 * [[Application]]
 * [[Configuration]]
   * [Sections](Configuration#sections)
