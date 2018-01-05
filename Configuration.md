@@ -1,35 +1,22 @@
 Nano configuration is defined through the standard .NET Core configuration file (```appsettings.json```).  
-Most config values has default values set, omitting one or more variables from the file, triggers default value initialization.  
-Values can be overridden individually, by use of environmental variables. Defining an environmental variable with the same name, as the config file counterpart, will override it's value. 
+The majority of variables is associated with a default, and may be omitted. It's recommended to keep all variables, for added clarity within configuration. Variables may be overridden, by use of environmental variables. Defining an environmental variable having the same path|name, as the config file counterpart, will override it's value. 
 
-When the application is built, the configuration is initialized and config option dependencies registered.  
-When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of ```program.cs```, as explained in the [[Application]] wiki page, the  ```appsettings.json``` is loaded into ```IConfiguration``` instance, and services are registered - ready to be injected throughout the application.  
-
-The following areas are configured:
-```csharp
-.ConfigureServices(x =>
-{
-    x.AddApp(configuration);
-    x.AddData(configuration);
-    x.AddConfig(configuration);
-    x.AddLogging(configuration);
-    x.AddEventing(configuration);
-})
-```
+When building the ```WebHost```, the configuration is initialized and config option dependencies registered.  
+When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of ```program.cs```, as explained in the [[Application]] page, the  ```appsettings.json``` is loaded into an instance of ```IConfiguration```, and services related to configuration are registered - ready to be injected throughout the application.  
 
 ### Sections
 The config definition is grouped into sections, as described below.  
 A complete sample can be found [[here](https://github.com/Nano-Services/Nano/blob/master/appsettings.default.json)].  
 
-#### App Section
-The app section defines application related settings (default values listed).  
-Application middleware, hosting, documentation and Versioning are among the areas configured from the app section.
+#### App
+The app section defines application related settings.  
+Default values listed.  Only value that should be specified is ```Name```, which is used as part of routing and documentation.  
 
-
+Application middleware, hosting, documentation and versioning are among the areas configured from the app section.
 ```json
 {
   "App": {
-    "Name": "MyApplication",
+    "Name": null,
     "Version": "1.0.0",
     "Description": null,
     "TermsUrl": null,
@@ -37,12 +24,14 @@ Application middleware, hosting, documentation and Versioning are among the area
     "Cultures": {
       "Default": "en-US",
       "Supported": [
-        "da-DK",
         "en-US"
       ]
     },
     "Hosting": {
-      "Port": 5000,
+      "Ports": [
+        80, 
+        5000
+      ],
       "Path": "app"
     },
     "Switches": {
@@ -55,12 +44,9 @@ Application middleware, hosting, documentation and Versioning are among the area
     }
   }
 }
-```
-
-
-
-
+```  
 #### Data
+This section defines the behavior of data storage in the application. Default values listed, except for ```ConnectionString``` that shows a template. Any valid connection-string is accepted.
 ```json
 {
   "Data": {
