@@ -135,14 +135,14 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
       }
   }
   ```
-3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```DbContext```.  
+3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```<MyDbContext```. In this case the MySQL provider is used alongside the data context.
 
   ```csharp
   DefaultApplication
       .ConfigureApp<Application>()
       .ConfigureServices(x =>
       {
-          **x.AddDataContext<MySqlDataProvider, ExampleDbContext>();**
+          x.AddDataContext<MySqlDataProvider, MyDbContext>();
       })
       .Build()
       .Run();
@@ -152,5 +152,4 @@ Alter the values accordingly, see [Configuration Wiki](Configuration) for detail
 public class MyEntity : DefaultEntity { } // Entity (Model) Implementation. 
 public class MyCriteria : DefaultCriteria { } // Criteria (Query) Implementation. 
 public class MyController : DefaultController<MyEntity, MyCriteria> { } // Controller Implementation. 
-public class MyApplication : DefaultApplication { } // Application Implementation. 
 ```
