@@ -9,7 +9,6 @@
   * [Data](Services#data)
   * [Eventing](Services#eventing)
 * [[Controllers]]
-  * [[Home (Default)]]
   * [[Criteria]]
 * [[Views]]
 * [[Advanced Features]]
