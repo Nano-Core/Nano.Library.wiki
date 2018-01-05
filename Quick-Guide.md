@@ -1,13 +1,12 @@
-Getting started with Nano is easy.  
-Simply, follow the step-by-step guide below.  
+Getting started with Nano is easy. Simply, follow the step-by-step guide below.  
 
-**1. Solution**  
+#### 1. Solution
 1.1 &nbsp; Create a solution.  
 1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
 1.3 &nbsp; Optionally, add docker-compose project (recommended).  
 1.4 &nbsp; Add [NanoCore](https://www.nuget.org/packages/NanoCore/) Nuget package to the project.  
 
-**2. Application**  
+#### 2. Application
 2.1 &nbsp; Open ```Startup.cs```, and replace its contents with following.  
 
   ```csharp
@@ -52,7 +51,7 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
 
 See default ```appsettings.json``` [**here**](App-Settings).  
 
-**3. Data**  
+#### 3. Data
 3.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
   ```csharp
@@ -88,7 +87,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Build()
       .Run();
   ```
-**4. Eventing**  
+#### 4. Eventing
 4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
 
   ```csharp
@@ -148,7 +147,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-**5. Models**  
+#### 5. Models
 5.1 &nbsp; Create Model.  
 
   ```csharp 
@@ -202,7 +201,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
   ```
 5.4 &nbsp; Add more properties, entities and mappings.  
 
-**6. Controllers**  
+#### 6. Controllers
 6.1 &nbsp; Create Query Criteria.  
 
   ```csharp 
