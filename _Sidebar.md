@@ -10,6 +10,7 @@
 * [[Configuration]]
   * [Sections](Configuration#sections)
 * [[Data]]
+* [[Logging]]
 * [[Eventing]]
 * [[Models]]
 * [[Services]]
