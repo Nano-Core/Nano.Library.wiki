@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Application]]
-  * [Start-Up](Application#start-up)
+  * [Startup](Application#start-up)
   * [Build and Run](Application#build+and+run)
   * [Under the Hood](Application#under+the+hood)
 * [[Configuration]]
