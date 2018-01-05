@@ -71,11 +71,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
 
           protected override void OnModelCreating(ModelBuilder modelBuilder)
           {
-              if (modelBuilder == null)
-                  throw new ArgumentNullException(nameof(modelBuilder));
-
               base.OnModelCreating(modelBuilder);
-         }
+          }
       }
   }
   ```
@@ -174,17 +171,14 @@ See default ```appsettings.json``` [**here**](App-Settings).
   using System;
   using Microsoft.EntityFrameworkCore.Metadata.Builders;
   using Nano.Data.Models.Mappings;
-  using NanoCore.Example.Models;
+  using Org.Service.Models;
 
   namespace Org.Service.Data.Models.Mappings
   {
       public class MyEntityMapping : DefaultEntityMapping<MyEntity>
       {
-          public override void Map(EntityTypeBuilder<ExampleEntity> builder)
+          public override void Map(EntityTypeBuilder<MyEntity> builder)
           {
-              if (builder == null)
-                  throw new ArgumentNullException(nameof(builder));
-
               base.Map(builder);
 
               builder
@@ -195,7 +189,18 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.3 Add more properties, entities and mappings.  
+5.3 Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` methid of the ```MyDbContext```, as shown below.  
+
+  ```csharp
+  protected override void OnModelCreating(ModelBuilder modelBuilder)
+  {
+      base.OnModelCreating(modelBuilder);
+
+      modelBuilder
+          .AddMapping<MyEntity, MyEntityMapping>()
+  }
+  ```
+5.4 Add more properties, entities and mappings.  
 
 **6. Controllers**  
 6.1 Create Query Criteria.  
