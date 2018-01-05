@@ -10,7 +10,6 @@ The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```,
 As mentioned, the ```DefaultApplication``` is responsible for initializing the Nano library and it's features into your application. The implementation is similar to the standard ```startup.cs```, and that class is expected by .NET to be located in the start-up project, why the ```DefaultApplication``` can't be used directly to run your service, as it's located within Nano.  
 Instead, a derived application / start-up class must be implemented. as shown below.
 ```csharp
-// Application Implementation.
 public class MyApplication : DefaultApplication 
 { 
 
