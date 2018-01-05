@@ -25,8 +25,8 @@ The app section defines application related settings (default values listed).
       ]
     },
     "Hosting": {
-      "Port": 5000
-      "Path": "app",
+      "Port": 5000,
+      "Path": "app"
     },
     "Switches": {
       "EnableSession": true,
