@@ -53,7 +53,7 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
 See default ```appsettings.json``` [**here**](App-Settings).  
 
 **3. Data**  
-3.1 Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
+3.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
   ```csharp
   using System;
