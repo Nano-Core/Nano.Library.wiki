@@ -3,11 +3,12 @@ Simply, follow the step-by-step guide below.
 
 
 #### 1. Solution
-1.1 &nbsp;&nbsp; Create a new .NET Core 2.0+ web project.  
-1.2 &nbsp;&nbsp; Add [NanoCore](https://www.nuget.org/packages/NanoCore/) Nuget package to the project.  
+
+1.1 &nbsp; Create a new .NET Core 2.0+ web project and solution.  
+1.2 &nbsp; Add [NanoCore](https://www.nuget.org/packages/NanoCore/) Nuget package to the project.  
 
 #### 2. Application
-2.1 &nbsp;&nbsp; Open ```Startup.cs```, and replace its contents with following.  
+2.1 &nbsp; Open ```Startup.cs```, and replace its contents with following.  
 
   ```csharp
   using Microsoft.Extensions.Configuration;
@@ -23,16 +24,28 @@ Simply, follow the step-by-step guide below.
       }
   }
   ```
-2.2 &nbsp;&nbsp; Next, open ```program.cs``` and replace the contents of the static ```Main()``` method, with the following.  
+2.2 &nbsp; Next, open ```program.cs``` and replace it's contents with the following.  
 
   ```csharp 
-  DefaultApplication 
-      .GetWebHostBuilder<MyApplication>() 
-      .ConfigureServices(x => 
-      { 
-      }) 
-      .Build() 
-      .Run(); 
+  using Microsoft.AspNetCore.Hosting;
+  using Nano.App;
+
+  namespace Org.Service
+  {
+      public class Program
+      {
+          public static void Main()
+          {
+              DefaultApplication
+                  .ConfigureApp<Application>()
+                  .ConfigureServices(x =>
+                  {
+                  })
+                  .Build()
+                  .Run();
+          }
+      }
+  }
   ```  
 
 
