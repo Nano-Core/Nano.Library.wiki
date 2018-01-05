@@ -4,6 +4,8 @@
   * [Sections](Configuration#sections)
 * [[Models]]
 * [[Services]]
+  * [Data Context](Services#data context)
+  * [Eventing](Services#eventing)
 * [[Controllers]]
   * [[Home (Default)]]
   * [[Criteria]]
