@@ -146,42 +146,38 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
       })
       .Build()
       .Run();
-```
+  ```
 **4. Eventing**  
-4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQ provider is used.
+4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQ provider is used.  
 
   ```csharp
   DefaultApplication
       .ConfigureApp<Application>()
       .ConfigureServices(x =>
       {
+          x.AddDataContext<MySqlDataProvider, MyDbContext>();
           x.AddEventing<EasyNetQProvider>();
       })
       .Build()
       .Run();
-```
-4.2 Create a 
+  ```
+4.2 Create a class for the exchange.  
 
+  ```csharp 
+  namespace Org.Service.Models.Events
+  {
+      public class MyEvent
+      {
+          public virtual string PropertyOne { get; set; }
+      }
+  }
+  ```
 
-4.2 The ```IEventingProvider``` is injected into controllers, and publishing an event can be done as follows.  
+4.2 The ```IEventingProvider``` is injected into controllers, and publishing an event can be done anywhere within the controller, as follows.  
+
   ```csharp
   this.Eventing.Publish(@event);
-         
-
-  DefaultApplication
-      .ConfigureApp<Application>()
-      .ConfigureServices(x =>
-      {
-          x.AddEventing<EasyNetQProvider>();
-      })
-      .Build()
-      .Run();
-```
-
-
-
-Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.  
-
+  ```
 **5. Models**  
 5.1 Create Model.  
 
