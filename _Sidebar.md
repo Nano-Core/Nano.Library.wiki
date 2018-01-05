@@ -1,4 +1,4 @@
-#### Basics
+#### Getting Started
 * [[Home]]
 * [[Quick Guide]]  
 #### The Library
