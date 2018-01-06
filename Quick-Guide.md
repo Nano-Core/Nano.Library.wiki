@@ -1,4 +1,5 @@
-Getting started with Nano is easy. Simply, follow the step-by-step guide below.  
+Getting started with Nano is easy.  
+Simply, follow the step-by-step guide below.  
 
 #### 1. Solution
 1.1 &nbsp; Create a solution.  
