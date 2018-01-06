@@ -245,8 +245,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
               : base(logger, service, eventing)
           { }
       }
-}
-```
+  }
+  ```
 6.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
 #### 7. Done
 7.1 &nbsp; The implementation is complete.  
