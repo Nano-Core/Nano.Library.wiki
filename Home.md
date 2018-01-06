@@ -1,4 +1,4 @@
-Nano is a .NET Core library, by combining and packaging the common practices.  
+Nano is a .NET Core library, combining and packaging common practices for building applications.  
 
 This project was inspired from the experience of continuously having to write similar mundane implementations over and over, for non-business related features. By applying well-known patterns and conventions, allowing customization through injection and configuration, Nano tries to solve this.  
 
