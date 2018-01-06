@@ -1,6 +1,14 @@
-Nano controllers 
+Nano controllers are groups of actions, accessible through http(s).  
 
-Implementations deriving from ```DefaultController<MyEntity, MyQueryCriteria>```, inherits a number of methods for basic management of the entity defines by the generic type paramter ```MyEntity```. 
+The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class implementation, is as shown defined by four generic type parameters. 
+* ```TService```, defines the underlying implementation of the ```IService``` interface. 
+* ```TEntity```, defines the entity of the controller.
+* ```TIdentity```, defines the identity type used by the entity related to finding entity by a unique identifier.
+* ```TCriteria```, defines the query criteria implementation related to querying the entity.  
+
+The implementation also contains a number of methods for managing the entity, as shown further below.
+
+Normally, controllers would not need to be derived directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>``` implementation, but instead from ```DefaultController<MyEntity, MyQueryCriteria>```, as shown below. This would use the ```DefaultService``` implementation, and expect identifiers of entities to be of type ```System.Guid```.  
 
 ```csharp 
 using Microsoft.Extensions.Logging;
