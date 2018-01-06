@@ -246,7 +246,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
 }
 ```
-6.3 &nbsp; Add more Criterias, Controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
+6.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
 #### 7. Done
 7.1 &nbsp; The implementation is complete.  
 7.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
