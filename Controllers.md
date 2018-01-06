@@ -53,6 +53,7 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 Use shadow properties to pass references for models being sent  to controllers as json. 
 
 
+
 Content Type Negotiation (Json, xml, html, text) 
 Xml, Json and Html Content-Type supported.  
 Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
