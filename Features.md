@@ -17,4 +17,5 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Database integration
 * Exception Handling (Logging) - http Status code  
 * Content Type Support (Json, xml, html, text) 
+* Security
 * and more 
