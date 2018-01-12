@@ -6,7 +6,7 @@
 * [[Application]]
   * [Startup](Application#start-up)
   * [Build and Run](Application#build-and-run)
-  * [Under the Hood](Application#under-the-hood)
+  * [Dependencies and Providers](Application#dependencies-and-providers)
 * [[Configuration]]
   * [Sections](Configuration#sections)
 * [[Data]]
