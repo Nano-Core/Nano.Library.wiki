@@ -9,28 +9,21 @@ This ranges from data context interface, logging, configuration, documentation, 
 
 #### Application (Nano)
 * Application - Startup class, ```startup.cs```. Derive from ```DefaultApplication```.
-* Controllers - Application http endpoints. Derive from ```DefaultController```.
+* Controllers - Application http endpoints, annotated model state validation. Derive from ```DefaultController```.
 * Services - Generic service interface interacting with the data context. Unit-of-work pattern, scoped transaction, annotated event publication.
 * Data Context - Repository implementation, storage integration (CRUD), model mapping registration. Derive from ```DefaultDbContext```.
 * Models - The entities of the application. Derive from ```DefaultEntity```.
 * Models Mappings - The mappings of models and their properties to the data context. Derive from ```DefaultEntityMapping```.
-* Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.
+* Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.  
 
-
-
-
-#### Features
-* Session Management 
-* Swagger Documentation 
-* Request / Response Compression (Gzip) 
-* Http Extensions  
-* Http Request Id Middleware 
-* Localization (Request, VIew, etc) 
-* Models, Controllers, Repositories (unit-of-work)
-* Model State validation 
-* Query Criteria Expressions.
-* Database integration
-* Exception Handling (Logging) - http Status code  
-* Content Type Support (Json, xml, html, text) 
-* Security
-* and more 
+#### Supported Aspects
+* Api Client - Adds api client (rpc) dependencies.
+* Api Versioning - Adds versioning, using request header.
+* Http Session - Adds session state.
+* Http Context Logging - Http context value logging.
+* Http Context Exception Handling - Return "500 internal server error" when exception is thrown. 
+* Http Localization - Requests and views.
+* Http Content Type - Support Xml, Json, Html and text.
+* Http Request Identifier - Add "RequestId" to http response header.
+* Http Request / Response Compression - Gzip compression.
+* Documentation - Swagger, Swashbuckle.
