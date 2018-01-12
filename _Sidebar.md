@@ -14,7 +14,7 @@
   * **[Logging](Configuration#logging)**
   * **[Eventing](Configuration#eventing)**
 * [[Data]]
-* [[Logging]]
+* **[[Logging]]**
 * [[Eventing]]
 * [[Models]]
 * [[Services]]
