@@ -8,7 +8,10 @@
   * [Build and Run](Application#build-and-run)
   * [Injected Dependencies](Application#injected-dependencies)
 * [[Configuration]]
-  * [Sections](Configuration#sections)
+  * [App](Configuration#app)
+  * [Data](Configuration#data)
+  * [Logging](Configuration#logging)
+  * [Eventing](Configuration#eventing)
 * [[Data]]
 * [[Logging]]
 * [[Eventing]]
