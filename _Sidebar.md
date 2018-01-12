@@ -6,7 +6,7 @@
 * [[Application]]
   * [Startup](Application#start-up)
   * [Build and Run](Application#build-and-run)
-  * [Injected Dependencies](Application#dependencies-and-providers)
+  * [Injected Dependencies](Application#injected-dependencies)
 * [[Configuration]]
   * [Sections](Configuration#sections)
 * [[Data]]
