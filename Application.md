@@ -40,29 +40,49 @@ public static void Main()
 ### Dependencies and Providers
 The method ```ConfgureApp<MyApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
 
+#### WebHostBuilder
 Frist, an instance of ```IConfiguration``` is created, registering settings from ```appsettings.{environment}.json``` or from defined environment variables. The created instance is associated with the ```WebHostBuilder```. Other hosting, environment and configuration related services are configured.
-* Using kestrel, ```UseKestrel()```
-* Setting content root, ```UseContentRoot(path)```
-* Setting environment, ```UseEnvironment(environment)```
-* Registering configuration instance, ```UseConfiguration(configuration)```, ```appsettings.{environment}.json```
-* Registering Urls, ```UseUrls(urls)```
-* Configuring shutdown timeout, ```UseShutdownTimeout(10)```
-* Enabling capture startup errors, ```CaptureStartupErrors(true)```
-
+* Using kestrel, ```.UseKestrel()```
+* Setting content root, ```.UseContentRoot(path)```
+* Setting environment, ```.UseEnvironment(environment)```
+* Registering configuration instance, ```.UseConfiguration(configuration)```
+* Registering url's, ```.UseUrls(urls)```
+* Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
+* Enabling capture startup errors, ```.CaptureStartupErrors(true)```
 
 #### Configure Services
-Up until now, the initializing does pretty much, as most web applications would normally do.  
+Second, service dependencies for Nano and third-party providers gets added to the ```IServiceCollection```.  
+* The ```IConfiguration``` is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
+* The ```IService``` interface is registered to resolved to the ```DefaultService``` implementation, and like-wise the ```IServiceSpatial``` interface to the ```DefaultServiceSpatial```.  
+* The ```BaseDbContext``` is resolves to ```DefaultDbContext``` implementation,  later overridden by a specific application data context, resulting in both  ```BaseDbContext``` and ```DefaultDbContext``` resolving to that. Optionally, the data context may be configured to use distributed memory cache, if enabled in configuration.  
+
+
+##### Logging
+
+##### Eventing
+
+
+
+Hosting and application:
+* Api Client, All classes deriving from ```BaseApi``` is registered with scoped life-cycle.
+* Api Versioning, 
+* Hosting Middleware (Exception, ContentType)
+* Mvc (QueryModelBinder, Json Serializer)
+* Controllers
+* View Components
+* Session (switch)
+* Documentation (switch)
+* Logging Middleware  (switch)
+* Trace Identifier Middleware (switch)
+* Localizations (switch)
+
+
+
+
 Following, Nano configures and registers dependencies for it's different services. Within the ```DefaultApplication.ConfigureApp<TApplication>()``` method, Nano dependencies and .NET Core extensions are registered, as shown below.
-```csharp
-ConfigureServices(x => 
-{ 
-  x.AddApp(configuration); 
-  x.AddData(configuration); 
-  x.AddConfig(configuration); 
-  x.AddLogging(configuration); 
-  x.AddEventing(configuration); 
-})
-```
+
+
+
 #### Use Application
 Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
 * Invoking ```UseApplication<MyApplication>(configuration)```
