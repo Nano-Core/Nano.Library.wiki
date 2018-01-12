@@ -1,6 +1,6 @@
 The library section covers the different parts and aspects of Nano.  
 
-### Index
+### The Library
 * [[Application]]
   * [Startup.cs](Application#start-upcs)
   * [Build and Run](Application#build-and-run)
