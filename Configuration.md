@@ -32,7 +32,7 @@ Application middleware, hosting, documentation and versioning are among the area
         80, 
         5000
       ],
-      "Path": "app"
+      "Path": "api"
     },
     "Switches": {
       "EnableSession": true,
