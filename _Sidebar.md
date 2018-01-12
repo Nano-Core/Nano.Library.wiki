@@ -4,7 +4,7 @@
 * [[Quick Guide]]  
 ##### The Library
 * [[Application]]
-  * [Startup](Application#start-up)
+  * [Startup.cs](Application#start-up.cs)
   * [Build and Run](Application#build-and-run)
   * [Injected Dependencies](Application#injected-dependencies)
 * [[Configuration]]
