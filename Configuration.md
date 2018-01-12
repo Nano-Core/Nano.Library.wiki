@@ -5,9 +5,9 @@ When building the ```WebHost```, the configuration is initialized and config opt
 When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of ```program.cs```, as explained in the [[Application]] page, the  ```appsettings.json``` is loaded into an instance of ```IConfiguration```, and services related to configuration are registered - ready to be injected throughout the application.  
 
 The config definition is grouped into sections, as described below.  
-A complete sample can be found [here](app-settings).  
+For a complete configuration sample, see [Appendix: appsettings.json](app-settings)
 
-#### App
+### App
 The app section defines application related settings.  
 Default values listed.  Only value that should be specified is ```Name```, which is used as part of routing and documentation.  
 
@@ -44,7 +44,7 @@ Application middleware, hosting, documentation and versioning are among the area
   }
 }
 ```  
-#### Data
+### Data
 This section defines the behavior of data storage in the application. Default values listed, except for ```ConnectionString``` that shows a template. Any valid connection-string is accepted.
 ```json
 {
@@ -55,7 +55,7 @@ This section defines the behavior of data storage in the application. Default va
   }
 }
 ```
-#### Logging
+### Logging
 This section defines how the logging provider is setup.  
 Default values listed, and the variables should be self-explanatory. Currently, the only supported ```Sinks``` are be ```Console```.
 ```json
@@ -75,7 +75,7 @@ Default values listed, and the variables should be self-explanatory. Currently, 
   }
 }
 ```
-#### Eventing
+### Eventing
 This section defines the behavior of message queuing.  
 The current supported providers are ```RabbitMQ```.
 
