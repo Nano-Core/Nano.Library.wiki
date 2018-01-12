@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Features]]
 * [[Quick Guide]]  
-##### The Library
+##### [[The Library]]
 * [[Application]]
   * [Startup.cs](Application#start-upcs)
   * [Build and Run](Application#build-and-run)
