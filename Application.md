@@ -42,12 +42,24 @@ public static void Main()
 At this point the application is implemented, buildable and runnable.  
 
 ### Injecting Providers
-To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers:
+To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
+* Data
+* Logging
+* Eventing
+
+Below snippet shows how each of the three provider types gets registered and configured. Nano extends ```IServiceCollection```, adding methods for registering each of the provider types. Notice, that the Data provider takes two generic parameters. 
+
+The example below shows an example of registering all three provider types.
+```csharp
+.ConfigureServices(x =>
+{
+    x.AddLogging<SerilogProvider>(); // Logging Provider
+    x.AddDataContext<MySqlProvider, MyDbContext>(); // Data Provider
+    x.AddEventing<EasyNetQProvider>(); // Eventing Provider
+})
+```
 
 
-* Data, ```x.AddLogging<SerilogProvider>();```
-* Logging, ```x.AddDataContext<MySqlProvider, MyDbContext>();```
-* Eventing, ```x.AddEventing<EasyNetQProvider>();```
 
 ### Nano Dependencies
 The method ```ConfgureApp<TApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
