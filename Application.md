@@ -57,7 +57,7 @@ Nano extends the ```IServiceCollection```, with methods for registering each pro
     x.AddEventing<EasyNetQProvider>(); // Eventing Provider
 })
 ```
-
+For a list of supported providers, see [Appendix: Supported Providers](supported-providers)
 
 
 ### Nano Dependencies
