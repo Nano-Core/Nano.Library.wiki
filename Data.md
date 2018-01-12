@@ -8,4 +8,12 @@ DefaultApplication
   .Run();
 ```
 
+```csharp
+.ConfigureServices(x =>
+{
+    x.AddLogging<SerilogProvider>(); // Logging Provider
+    x.AddDataContext<MySqlProvider, MyDbContext>(); // Data Provider
+    x.AddEventing<EasyNetQProvider>(); // Eventing Provider
+})
+```
 
