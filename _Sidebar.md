@@ -1,7 +1,7 @@
 #### [[Introduction]]
 * **[[Home]]**
-* [[Features]]
 * **[[Quick Guide]]**
+* [[Features and Aspects]]
 ##### [[The Library]]
 * **[[Application]]**
   * **[Start-Up](Application#start-up)**
