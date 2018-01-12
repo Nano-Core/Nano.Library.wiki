@@ -4,7 +4,6 @@ The majority of variables is associated with a default, and may be omitted. It's
 When building the ```WebHost```, the configuration is initialized and config option registered.  
 When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of ```program.cs```, as explained in the [[Application]] page, the  ```appsettings.json``` is loaded into an instance of ```IConfiguration```, and services related to configuration are registered - ready to be injected throughout the application.  
 
-### Sections
 The config definition is grouped into sections, as described below.  
 A complete sample can be found [here](app-settings).  
 
