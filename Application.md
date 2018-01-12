@@ -6,18 +6,22 @@ The abstract class ```BaseApplication``` defines the top-most application functi
 
 The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic type. It has concrete implementation of ```IApplication```.  
 
-
 ### Start-Up
-As mentioned, the ```DefaultApplication``` is responsible for initializing the Nano library and it's features into your application. The implementation is similar to the standard ```startup.cs```, and that class is expected by .NET to be located in the start-up project, why the ```DefaultApplication``` can't be used directly to run your service, as it's located within Nano.  
-Instead, a derived application / start-up class must be implemented. as shown below.
+The ```BaseApplication.ConfigureApp<TApplication>()``` is responsible for initializing the Nano library.  
+The generic type parameter ```TApplication```, defines the ```startup.cs``` type of your application. In Nano that is referred to as an application implementation. Since the location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly.  
+
+It's recommended to derive an application implementation from ```DefaultApplication```, and extend by overridding the usual configure methods for additional registrations and setup during application initialization, as shown below.
 ```csharp
 public class MyApplication : DefaultApplication 
 { 
+    public MyApplication(IConfiguration configuration)
+        : base(configuration)
+    {
 
+    }
 }
 ```
-Nothing more is needed.  
-Simply, your application implementation needs to be located in your assembly.  
+That's all. Nothing more required for the application implementation.  
 
 ### Build and Run
 After implementing your application, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Add the following to the static ```Main()``` method.
