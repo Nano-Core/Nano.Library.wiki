@@ -1,6 +1,6 @@
 #### [[Home]]
-* [[Getting Started]]
-* [[Features]]
+* [[Overview]]
+* [[Feature List]]
 * [[Quick Guide]]  
 ##### The Library
 * [[Application]]
