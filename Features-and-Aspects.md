@@ -19,11 +19,15 @@ This ranges from data context interface, logging, configuration, documentation, 
 #### Supported Aspects
 * Api Client - Adds api client (rpc) dependencies.
 * Api Versioning - Adds versioning, using request header.
+* Api Documentation - Swagger, Swashbuckle.
 * Http Session - Adds session state.
+* Http Static Files - Static web files.
+* Http Localization - Requests and views.
+* Http Forwarded Headers - Forward headers on redirect.
 * Http Context Logging - Http context value logging.
 * Http Context Exception Handling - Internal server error when exception is thrown. 
-* Http Localization - Requests and views.
 * Http Content Type - Support Xml, Json, Html and text.
+* Http Request Routing - Default routing.
 * Http Request Identifier - Add "RequestId" to http response header.
 * Http Request / Response Compression - Gzip compression.
-* Documentation - Swagger, Swashbuckle.
+* Build / Migrate Database - Deploy database and migration changes.
