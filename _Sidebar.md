@@ -1,4 +1,4 @@
-#### Introduction
+#### [[Introduction]]
 * [[Home]]
 * [[Features]]
 * [[Quick Guide]]  
