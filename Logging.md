@@ -29,3 +29,10 @@ Additionally, the static ```Serilog.Log.Logger``` implementation is registered a
   }
 }
 ```
+
+```csharp
+.ConfigureServices(x =>
+{
+    x.AddLogging<SerilogProvider>(); // Logging Provider
+})
+```
