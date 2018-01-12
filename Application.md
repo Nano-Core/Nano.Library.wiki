@@ -52,18 +52,13 @@ Frist, an instance of ```IConfiguration``` is created, registering settings from
 
 #### Configure Services
 Second, service dependencies for Nano and third-party providers gets added to the ```IServiceCollection```.  
-* The ```IConfiguration``` is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
+* The ```IApplication``` interface is registered to resolve to the application implementation.
+* The ```IConfiguration``` interface is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
 * The ```IService``` interface is registered to resolved to the ```DefaultService``` implementation, and like-wise the ```IServiceSpatial``` interface to the ```DefaultServiceSpatial```.  
-* The ```BaseDbContext``` is resolves to ```DefaultDbContext``` implementation,  later overridden by a specific application data context, resulting in both  ```BaseDbContext``` and ```DefaultDbContext``` resolving to that. Optionally, the data context may be configured to use distributed memory cache, if enabled in configuration.  
+* The ```BaseDbContext``` is resolves to ```DefaultDbContext``` implementation, optionally overridable by a specific type injection, resulting in both  ```BaseDbContext``` and ```DefaultDbContext``` resolving to that. Optionally, the data context may be configured to use distributed memory cache, if enabled in configuration.  
+* The ```IEventing``` is defaulted to resolve using ```NullEventing```, meaning disabling eventing. Optionally overridable by a specific type injection.  
 
-
-##### Logging
-
-##### Eventing
-
-
-
-Hosting and application:
+Hosting and application related dependencies
 * Api Client, All classes deriving from ```BaseApi``` is registered with scoped life-cycle.
 * Api Versioning, 
 * Hosting Middleware (Exception, ContentType)
@@ -71,20 +66,17 @@ Hosting and application:
 * Controllers
 * View Components
 * Session (switch)
-* Documentation (switch)
+* Swagger / Swashbuckle Documentation (switch)
 * Logging Middleware  (switch)
 * Trace Identifier Middleware (switch)
 * Localizations (switch)
-
-
-
-
-Following, Nano configures and registers dependencies for it's different services. Within the ```DefaultApplication.ConfigureApp<TApplication>()``` method, Nano dependencies and .NET Core extensions are registered, as shown below.
-
-
+* Build / Migrate Database
+* UseStaticFiles
+* UseForwardedHeaders
+* MVC MapRoute (Default)
+* UseExceptionHandler
+* UseStatusCodePagesWithRedirects
 
 #### Use Application
 Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
 * Invoking ```UseApplication<MyApplication>(configuration)```
-
-The method registers the hosting as well.
