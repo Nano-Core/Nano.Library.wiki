@@ -6,7 +6,7 @@ The abstract class ```BaseApplication``` defines the top-most application functi
 
 The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic type. It has concrete implementation of ```IApplication```.  
 
-### Start-Up
+### Start-Up.cs
 The ```BaseApplication.ConfigureApp<TApplication>()``` is responsible for initializing the Nano library.  
 The generic type parameter ```TApplication```, defines the ```startup.cs``` type of your application. In Nano that is referred to as an application implementation. Since the location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly.  
 
