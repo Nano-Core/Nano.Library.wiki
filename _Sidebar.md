@@ -4,7 +4,7 @@
 * [[Quick Guide]]  
 ##### [[The Library]]
 * [[Application]]
-  * [Startup.cs](Application#start-upcs)
+  * [Start-Up](Application#start-up)
   * [Build and Run](Application#build-and-run)
   * [Injecting Providers](Application#injecting-providers)
   * [Nano Dependencies](Application#nano-dependencies)
