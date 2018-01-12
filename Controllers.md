@@ -61,4 +61,4 @@ Working with web interfaces, use the controllers with Content-Type = "text/html"
 
 
 MAKE JSON REQUEST / RESPONSE EXAMPLES
-
+Document how to use shadow properties 
