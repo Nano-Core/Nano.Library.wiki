@@ -23,3 +23,10 @@ NOTE: The IEVentingProvider registration must be done after the data context reg
 
 
 IEventHandler implementations should not be placed in any shared assembly used by other nano-services, as they will get registered during application startup. 
+
+```csharp
+.ConfigureServices(x =>
+{
+    x.AddEventing<EasyNetQProvider>(); // Eventing Provider
+})
+```
