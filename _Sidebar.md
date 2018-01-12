@@ -8,11 +8,11 @@
   * **[Build and Run](Application#build-and-run)**
   * **[Injecting Providers](Application#injecting-providers)**
   * **[Nano Dependencies](Application#nano-dependencies)**
-* [[Configuration]]
-  * [App](Configuration#app)
-  * [Data](Configuration#data)
-  * [Logging](Configuration#logging)
-  * [Eventing](Configuration#eventing)
+* **[[Configuration]]**
+  * **[App](Configuration#app)**
+  * **[Data](Configuration#data)**
+  * **[Logging](Configuration#logging)**
+  * **[Eventing](Configuration#eventing)**
 * [[Data]]
 * [[Logging]]
 * [[Eventing]]
