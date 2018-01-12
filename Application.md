@@ -7,10 +7,7 @@ The abstract class ```BaseApplication``` defines the top-most application functi
 The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic type. It has concrete implementation of ```IApplication```.  
 
 ### Start-Up.cs
-The ```BaseApplication.ConfigureApp<TApplication>()``` is responsible for initializing the Nano library.  
-The generic type parameter ```TApplication```, defines the ```startup.cs``` type of your application. In Nano that is referred to as an application implementation. Since the location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly.  
-
-It's recommended to derive an application implementation from ```DefaultApplication```, and extend by overridding the usual configure methods for additional registrations and setup during application initialization, as shown below.
+It's recommended to derive an application implementation from ```DefaultApplication```, and extend by overridding the usual configure methods for additional dependency injections and setup, as shown below. Since the file location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly to startup a service.
 ```csharp
 public class MyApplication : DefaultApplication 
 { 
@@ -26,19 +23,33 @@ That's all. Nothing more required for the application implementation.
 ### Build and Run
 Next, the entry point of the application, usually the static method ```Main()``` from ```program.cs```, needs to build and run the application.
 
-After implementing the application ```MyApplication```, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Replace the contents of the method, with the following:
+After implementing the application ```MyApplication```, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. 
+
+The ```DefaultApplication.ConfigureApp<TApplication>()``` is responsible for initializing the Nano library and it's dependencies. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```). In Nano that is referred to as an application implementation. Replace the method body of ```Main()```, with the following:
 ```csharp
 public static void Main()
 {
     DefaultApplication
-        .ConfigureApp<Application>()
+        .ConfigureApp<MyApplication>()
+        .ConfigureServices(x =>
+        {
+            // Register Providers...
+        })
         .Build()
         .Run();
 }
 ```
+At this point the application is implemented, buildable and runnable.  
+To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above.  
+
+#### Provider Registrations
+Nano supports three types of providers:
+* Data, ```x.AddLogging<SerilogProvider>();```
+* Logging, ```x.AddDataContext<MySqlProvider, MyDbContext>();```
+* Eventing, ```x.AddEventing<EasyNetQProvider>();```
 
 ### Injected Dependencies
-The method ```ConfgureApp<MyApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
+The method ```ConfgureApp<TApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
 
 #### WebHostBuilder
 Frist, an instance of ```IConfiguration``` is created, registering settings from ```appsettings.{environment}.json``` or from defined environment variables. The created instance is associated with the ```WebHostBuilder```. Other hosting, environment and configuration related services are configured.
