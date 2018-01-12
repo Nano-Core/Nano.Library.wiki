@@ -40,10 +40,11 @@ public static void Main()
 }
 ```
 At this point the application is implemented, buildable and runnable.  
-To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above.  
 
-#### Provider Registrations
-Nano supports three types of providers:
+### Provider Registrations
+To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers:
+
+
 * Data, ```x.AddLogging<SerilogProvider>();```
 * Logging, ```x.AddDataContext<MySqlProvider, MyDbContext>();```
 * Eventing, ```x.AddEventing<EasyNetQProvider>();```
