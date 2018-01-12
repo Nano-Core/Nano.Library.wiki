@@ -21,7 +21,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Api Versioning - Adds versioning, using request header.
 * Http Session - Adds session state.
 * Http Context Logging - Http context value logging.
-* Http Context Exception Handling - Return "500 internal server error" when exception is thrown. 
+* Http Context Exception Handling - Internal server error when exception is thrown. 
 * Http Localization - Requests and views.
 * Http Content Type - Support Xml, Json, Html and text.
 * Http Request Identifier - Add "RequestId" to http response header.
