@@ -7,7 +7,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Logging - Logging provider and output sink.
 * Eventing - Message queuing. Publish / subscribe topology. 
 
-### Nano Classes
+#### Nano Classes
 * Application - Startup class, ```startup.cs```. Derive from ```DefaultApplication```.
 * Controllers - Application http endpoints. Derive from ```DefaultController```.
 * Services - Generic service interface interacting with the data context. Unit-of-work pattern, scoped transaction, annotated event publication.
