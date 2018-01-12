@@ -1,5 +1,5 @@
-##### Getting Started
-* [[Home]]
+##### Home
+* [[Introduction]]
 * [[Features]]
 * [[Quick Guide]]  
 ##### The Library
