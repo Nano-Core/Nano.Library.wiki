@@ -24,27 +24,31 @@ public class MyApplication : DefaultApplication
 That's all. Nothing more required for the application implementation.  
 
 ### Build and Run
-After implementing your application, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Add the following to the static ```Main()``` method.
+Next, the entry point of the application, usually the static method ```Main()``` from ```program.cs```, needs to build and run the application.
+
+After implementing the application ```MyApplication```, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. Replace the contents of the method, with the following:
 ```csharp
-DefaultApplication
-    .ConfgureApp<MyApplication>()
-    .Build()
-    .Run();
+public static void Main()
+{
+    DefaultApplication
+        .ConfigureApp<Application>()
+        .Build()
+        .Run();
+}
 ```
-The ```ConfgureApp<MyApplication>()``` method takes care of all the initialization, explained next.  
 
-Be aware, that deriving your application from ```BaseApplication<TConfig>``` instead of ```DefaultApplication```, bypasses all Nano Features and is NOT recommended, unless custom configuration provider is required.  
+### Dependencies and Providers
+The method ```ConfgureApp<MyApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
 
-### Under the hood
-When using the ```DefaultApplication``` as shown above, Nano silently initializes dependencies and features, commonly needed by service applications. But what is actually happening under the hood?  
-
-#### Web Host Builder
-To begin with, the ```IConfiguration``` instance is created, loading the ```appsettings.json``` and defined environmental variables, registered as singleton dependency. Next, a series of rudimentary .NET Core registrations are added to the ```WebHostBuilder```. These involves:
-* Using Kestrel, ```UseKestrel()```
+Frist, an instance of ```IConfiguration``` is created, registering settings from ```appsettings.{environment}.json``` or from defined environment variables. The created instance is associated with the ```WebHostBuilder```. Other hosting, environment and configuration related services are configured.
+* Using kestrel, ```UseKestrel()```
 * Setting content root, ```UseContentRoot(path)```
 * Setting environment, ```UseEnvironment(environment)```
+* Registering configuration instance, ```UseConfiguration(configuration)```, ```appsettings.{environment}.json```
+* Registering Urls, ```UseUrls(urls)```
 * Configuring shutdown timeout, ```UseShutdownTimeout(10)```
-* Enable capturing startup errors, ```CaptureStartupErrors(true)```
+* Enabling capture startup errors, ```CaptureStartupErrors(true)```
+
 
 #### Configure Services
 Up until now, the initializing does pretty much, as most web applications would normally do.  
