@@ -8,7 +8,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Eventing // Message queuing. Publish / subscribe topology. 
 
 ### Nano Classes
-* Application // Startup class (```startup.cs```).
+* Application // Startup class, ```startup.cs```.
 * Controllers // Application http endpoints.
 * Services // Generic service, unit-of-work pattern, scoped transaction, annotation eventing publication, 
 * Data Context // Repository implementation, storage integration (CRUD), model mapping registration.
