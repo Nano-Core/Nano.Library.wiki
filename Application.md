@@ -57,8 +57,7 @@ Nano extends the ```IServiceCollection```, with methods for registering each pro
     x.AddEventing<EasyNetQProvider>(); // Eventing Provider
 })
 ```
-For a list of supported providers, see [Appendix: Supported Providers](supported-providers)
-
+For a full list of supported providers, see [Appendix: Supported Providers](supported-providers).
 
 ### Nano Dependencies
 The method ```ConfgureApp<TApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
