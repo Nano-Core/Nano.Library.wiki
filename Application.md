@@ -37,7 +37,7 @@ public static void Main()
 }
 ```
 
-### Dependencies and Providers
+### Injected Dependencies
 The method ```ConfgureApp<MyApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
 
 #### WebHostBuilder
