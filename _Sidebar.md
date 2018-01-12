@@ -26,6 +26,6 @@
 * [[Advanced Features]]
   * [[Api]]
   * [[Service Inheritance]]
-#### Appendix
+#### [[Appendix]]
   * [[App Settings]]
   * [[Available Dependencies]]
