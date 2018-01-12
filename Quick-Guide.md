@@ -130,12 +130,12 @@ See default ```appsettings.json``` [**here**](App-Settings).
   }
   ```
 
-5.2 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
+5.3 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
 
   ```csharp
   this.Eventing.Publish(@event);
   ```
-5.3 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
+5.4 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
 
   ```csharp
   using System;
