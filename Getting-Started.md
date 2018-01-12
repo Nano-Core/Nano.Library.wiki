@@ -3,5 +3,5 @@ Read the below pages.
 
 ### Introduction
 * [[Home]]
-* [[Features]]
 * [[Quick Guide]]  
+* [[Feature Overview]]
