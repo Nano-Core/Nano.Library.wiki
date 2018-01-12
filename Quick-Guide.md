@@ -52,8 +52,22 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
 
 See default ```appsettings.json``` [**here**](App-Settings).  
 
-#### 3. Data
-3.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
+#### 3. Logging
+3.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```ILoggingProvider```. In this case the Serilog provider is used.
+
+  ```csharp
+  DefaultApplication
+      .ConfigureApp<Application>()
+      .ConfigureServices(x =>
+      {
+          x.AddLogging<SerilogProvider>();
+      })
+      .Build()
+      .Run();
+  ```
+
+#### 4. Data
+4.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
   ```csharp
   using System;
@@ -76,33 +90,35 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-3.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```MyDbContext```. In this case the MySQL provider is used alongside the data context.
+4.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```MyDbContext```. In this case the MySQL provider is used alongside the data context.
 
   ```csharp
   DefaultApplication
       .ConfigureApp<Application>()
       .ConfigureServices(x =>
       {
-          x.AddDataContext<MySqlDataProvider, MyDbContext>();
+          x.AddLogging<SerilogProvider>();
+          x.AddDataContext<MySqlProvider, MyDbContext>();
       })
       .Build()
       .Run();
   ```
-#### 4. Eventing
-4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
+#### 5. Eventing
+5.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
 
   ```csharp
   DefaultApplication
       .ConfigureApp<Application>()
       .ConfigureServices(x =>
       {
-          x.AddDataContext<MySqlDataProvider, MyDbContext>();
+          x.AddLogging<SerilogProvider>();
+          x.AddDataContext<MySqlProvider, MyDbContext>();
           x.AddEventing<EasyNetQProvider>();
       })
       .Build()
       .Run();
   ```
-4.2 &nbsp; Create a class for the exchange.  
+5.2 &nbsp; Create a class for the exchange.  
 
   ```csharp 
   namespace Org.Service.Models.Events
@@ -114,12 +130,12 @@ See default ```appsettings.json``` [**here**](App-Settings).
   }
   ```
 
-4.2 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
+5.2 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
 
   ```csharp
   this.Eventing.Publish(@event);
   ```
-4.3 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
+5.3 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
 
   ```csharp
   using System;
@@ -148,8 +164,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-#### 5. Models
-5.1 &nbsp; Create Model.  
+#### 6. Models
+6.1 &nbsp; Create Model.  
 
   ```csharp 
   using System.ComponentModel.DataAnnotations;
@@ -165,7 +181,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.2 &nbsp; Create Model Mapping.  
+6.2 &nbsp; Create Model Mapping.  
 
   ```csharp 
   using System;
@@ -189,7 +205,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-5.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` method of the ```MyDbContext```, as shown below.  
+6.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` method of the ```MyDbContext```, as shown below.  
 
   ```csharp
   protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -200,10 +216,10 @@ See default ```appsettings.json``` [**here**](App-Settings).
           .AddMapping<MyEntity, MyEntityMapping>()
   }
   ```
-5.4 &nbsp; Add more properties, entities and mappings.  
+6.4 &nbsp; Add more properties, entities and mappings.  
 
-#### 6. Controllers
-6.1 &nbsp; Create Query Criteria.  
+#### 7. Controllers
+7.1 &nbsp; Create Query Criteria.  
 
   ```csharp 
   using DynamicExpression;
@@ -227,7 +243,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-6.2 &nbsp; Create Controller.  
+7.2 &nbsp; Create Controller.  
 
   ```csharp 
   using Microsoft.Extensions.Logging;
@@ -247,7 +263,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-6.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
-#### 7. Done
-7.1 &nbsp; The implementation is complete.  
-7.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
+7.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
+
+#### 8. Done
+8.1 &nbsp; The implementation is complete.  
+8.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
