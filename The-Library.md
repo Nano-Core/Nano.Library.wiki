@@ -1,10 +1,11 @@
 This section covers the different parts and aspects of the Nano library implementation.  
 
-### The Library
+##### [[The Library]]
 * [[Application]]
-  * [Startup.cs](Application#start-upcs)
+  * [Start-Up](Application#start-up)
   * [Build and Run](Application#build-and-run)
-  * [Injected Dependencies](Application#injected-dependencies)
+  * [Injecting Providers](Application#injecting-providers)
+  * [Nano Dependencies](Application#nano-dependencies)
 * [[Configuration]]
   * [App](Configuration#app)
   * [Data](Configuration#data)
