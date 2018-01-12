@@ -28,7 +28,7 @@ Additionally, the static ```Serilog.Log.Logger``` implementation is registered a
   }
 }
 ```
-#### Registration
+#### Dependency Injection
 ```csharp
 .ConfigureServices(x =>
 {
