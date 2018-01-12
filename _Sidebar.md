@@ -27,8 +27,8 @@
 * [[Advanced Features]]
   * [[Api]]
   * [[Service Inheritance]]
-#### [[Appendix]]
-  * [[App Settings]]
-  * [Sample Application](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example/NanoCore.Example)
-  * [[Supported Providers]]
+#### **[[Appendix]]**
+  * **[[App Settings]]**
+  * **[Sample Application](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example/NanoCore.Example)**
+  * **[[Supported Providers]]**
   * [[Available Dependencies]]
