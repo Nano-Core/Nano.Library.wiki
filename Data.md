@@ -3,8 +3,27 @@ Following invoking the ```ConfigureApp()``` method, dependencies for the data pr
 
 
 #### Data Context
+```csharp
+using System;
+using Microsoft.EntityFrameworkCore;
+using Nano.Data.Models.Mappings.Extensions;
+using Nano.Services.Data;
+  
+namespace Org.Service.Data
+{
+    public class MyDbContext : DefaultDbContext
+    {
+        public MyDbContext(DbContextOptions options)
+            : base(options)
+        {  }
 
-
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
+        }
+    }
+}
+```
 #### Configuration
 ```json
 {
