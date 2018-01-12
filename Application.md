@@ -41,7 +41,7 @@ public static void Main()
 ```
 At this point the application is implemented, buildable and runnable.  
 
-### Provider Registrations
+### Providers
 To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers:
 
 
@@ -49,7 +49,7 @@ To finalize the application entry point implementation, provider dependencies ne
 * Logging, ```x.AddDataContext<MySqlProvider, MyDbContext>();```
 * Eventing, ```x.AddEventing<EasyNetQProvider>();```
 
-### Injected Dependencies
+### Nano Dependencies
 The method ```ConfgureApp<TApplication>()```, takes care of registering all required dependencies and initialize all provider configurations. But what is actually happening under the hood?  
 
 #### WebHostBuilder
