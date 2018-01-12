@@ -6,7 +6,7 @@
 * [[Application]]
   * [Startup.cs](Application#start-upcs)
   * [Build and Run](Application#build-and-run)
-  * [Providers](Application#provider-egistrations)
+  * [Inject Providers](Application#provider-registrations)
   * [Nano Dependencies](Application#injected-dependencies)
 * [[Configuration]]
   * [App](Configuration#app)
