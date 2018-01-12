@@ -6,7 +6,7 @@
 * [[Application]]
   * [Startup.cs](Application#start-upcs)
   * [Build and Run](Application#build-and-run)
-  * [Injected Dependencies](Application#injected-dependencies)
+  * [Dependencies](Application#injected-dependencies)
 * [[Configuration]]
   * [App](Configuration#app)
   * [Data](Configuration#data)
