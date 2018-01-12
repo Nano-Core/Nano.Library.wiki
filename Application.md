@@ -77,7 +77,7 @@ Hosting and application related dependencies
 * UseExceptionHandler
 * UseStatusCodePagesWithRedirects
 
-For a full list of available dependencies, see [Appendix: Available Dependencies](Application#available-dependencies)
+For a full list of available dependencies, see [Appendix: Available Dependencies](available-dependencies)
 #### Use Application
 Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
 * Invoking ```UseApplication<MyApplication>(configuration)```
