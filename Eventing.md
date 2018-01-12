@@ -19,3 +19,7 @@ Publish: Overload Controller methods, or add new methods to default controllers 
 Subscribe: Register IEventHandler<TEvent> implementations when configuring services in the Application. Implement the required Callback method, to handle consumption of the message received. 
 
 NOTE: The IEVentingProvider registration must be done after the data context registration, otherwise support for annotated eventing will be omitted. Basically  
+
+
+
+IEventHandler implementations should not be placed in any shared assembly used by other nano-services, as they will get registered during application startup. 
