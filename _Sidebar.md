@@ -31,4 +31,4 @@
   * **[[App Settings]]**
   * **[Sample Application](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example/NanoCore.Example)**
   * **[[Supported Providers]]**
-  * [[Available Dependencies]]
+  * [[Injected Dependencies]]
