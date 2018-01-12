@@ -20,14 +20,6 @@ If no values are specified the values shown here will be used as default values 
     "Hosting": {
       "Path": "api",
       "Ports": [ 80, 5000 ]
-    },
-    "Switches": {
-      "EnableSession": true,
-      "EnableDocumentation": true,
-      "EnableGzipCompression": true,
-      "EnableHttpContextExtension": true,
-      "EnableHttpRequestIdentifier": true,
-      "EnableHttpRequestLocalization": true
     }
   },
   "Data": {
