@@ -23,7 +23,7 @@
 * [[Controllers]]
   * [[Routing]]
   * [[Query Criteria]]
-* [[Views]]
+* **[[Views]]**
 * [[Advanced Features]]
   * [[Api]]
   * [[Service Inheritance]]
