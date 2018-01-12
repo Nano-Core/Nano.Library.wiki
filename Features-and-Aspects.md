@@ -7,18 +7,17 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Logging // Logging provider and output sink.
 * Eventing // Message queuing. Publish / subscribe topology. 
 
-### 
-* Application // Startup class.
-* Controllers // Application endpoints.
+### Nano Classes
+* Application // Startup class (```startup.cs```).
+* Controllers // Application http endpoints.
 * Services // Generic service, unit-of-work pattern, scoped transaction, annotation eventing publication, 
-* Data Context // Repository implementation, storage integration (CRUD)
-
-
+* Data Context // Repository implementation, storage integration (CRUD), model mapping registration.
+* Models // The entities of the application.
+* Models Mappings // The mappings of models and their properties to the data context.
+* Query Criteria // The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation.
+* 
 
 #### Features
-* Logging 
-* Data Context 
-* Eventing (message queuing) 
 * Session Management 
 * Swagger Documentation 
 * Request / Response Compression (Gzip) 
