@@ -47,9 +47,8 @@ To finalize the application entry point implementation, provider dependencies ne
 * Logging
 * Eventing
 
-Below snippet shows how each of the three provider types gets registered and configured. Nano extends ```IServiceCollection```, adding methods for registering each of the provider types. Notice, that the Data provider takes two generic parameters. 
-
-The example below shows an example of registering all three provider types.
+The snippet below, shows how each of the different provider types gets registered and configured in Nano.  
+Nano extends the ```IServiceCollection```, with methods for registering each provider type. Notice, that the data provider accepts a second generic parameter - the data context of entity framework core (see [[Data]] for details).  
 ```csharp
 .ConfigureServices(x =>
 {
