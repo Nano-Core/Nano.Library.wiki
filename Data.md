@@ -2,11 +2,14 @@ Nano uses Entity Framework Core for object-relation mapping and data context int
 Following invoking the ```ConfigureApp()``` method, dependencies for the data provider and data context must be registered, unless no data storage is required by the application.  
 
 #### Configuration
-```csharp
-DefaultApplication
-  .ConfgureApp<MyApplication>()
-  .Build()
-  .Run();
+```json
+{
+  "Data": {
+    "BatchSize": "25",
+    "UseMemoryCache": true,
+    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
+  }
+}
 ```
 #### Dependency Injection
 ```csharp
