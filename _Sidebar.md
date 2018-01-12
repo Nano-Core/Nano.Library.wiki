@@ -1,4 +1,4 @@
-#### Getting Started
+#### Intro
 * [[Home]]
 * [[Features]]
 * [[Quick Guide]]  
