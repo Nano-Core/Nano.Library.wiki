@@ -3,11 +3,11 @@
 * [[Features]]
 * [[Quick Guide]]  
 ##### [[The Library]]
-* [[Application]]
-  * [Start-Up](Application#start-up)
-  * [Build and Run](Application#build-and-run)
-  * [Injecting Providers](Application#injecting-providers)
-  * [Nano Dependencies](Application#nano-dependencies)
+* **[[Application]]**
+  * **[Start-Up](Application#start-up)**
+  * **[Build and Run](Application#build-and-run)**
+  * **[Injecting Providers](Application#injecting-providers)**
+  * **[Nano Dependencies](Application#nano-dependencies)**
 * [[Configuration]]
   * [App](Configuration#app)
   * [Data](Configuration#data)
