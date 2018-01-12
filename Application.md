@@ -6,7 +6,7 @@ The abstract class ```BaseApplication``` defines the top-most application functi
 
 The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic type. It has concrete implementation of ```IApplication```.  
 
-### Start-Up.cs
+### Start-Up
 It's recommended to derive an application implementation from ```DefaultApplication```, and extend by overridding the usual configure methods for additional dependency injections and setup, as shown below. Since the file location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly to startup a service.
 ```csharp
 public class MyApplication : DefaultApplication 
