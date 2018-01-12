@@ -2,12 +2,12 @@ Providers are application scoped dependencies, that are common for all applicati
 
 Nano Supports the following provider types and implementations:  
 #### Data  
-* MySql
-* SqlServer
+* ```MySqlProvider```
+* ```SqlServerProvider```
 
 #### Logging
-* Serilog  
+* ```SerilogProvider```
 
 #### Eventing
-* RabbitMq
-* GooglePubSub
+* ```RabbitMqProvider```
+* ```GooglePubSubProvider```
