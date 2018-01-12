@@ -1,4 +1,4 @@
-The library section covers the different parts and aspects of Nano.  
+This section covers the different parts and aspects of the Nano library implementation.  
 
 ### The Library
 * [[Application]]
