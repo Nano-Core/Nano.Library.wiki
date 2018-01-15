@@ -52,3 +52,5 @@ The audit implementation is based on the [EntityFramework Plus](https://github.c
 * Annotations, Include / Exclude
 * Includes all ```IEntity``` types and all properties by default
 
+
+#### Migration
