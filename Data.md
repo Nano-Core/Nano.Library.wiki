@@ -42,4 +42,9 @@ namespace Org.Service.Data
 })
 ```
 #### Audit
-https://github.com/zzzprojects/EntityFramework-Plus
+By enabling ```UseAudit``` in appsettings data section, audit tracking is enabled for all entities deriving from ```IEntity```. Two tables are created (even if audit is disabled) to store changes to entities.
+* ```__EFAudit```
+* ```__EFAuditProperties```
+The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
+
+The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus).
