@@ -49,3 +49,6 @@ By enabling ```UseAudit``` in appsettings data section, audit tracking is enable
 The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
 
 The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus).
+* Annotations, Include / Exclude
+* Includes all ```IEntity``` types and all properties by default
+
