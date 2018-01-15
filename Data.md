@@ -52,5 +52,7 @@ The audit implementation is based on the [EntityFramework Plus](https://github.c
 * Annotations, Include / Exclude
 * Includes all ```IEntity``` types and all properties by default
 
+Auditting is by default enabled for all Nano entities, but are saved asynchronously as background tasks when data context saves changes, and as a result doesn't impact the responsiveness of the application, but could increases server ressource usage slightly.
+
 
 #### Migration
