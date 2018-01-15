@@ -54,6 +54,11 @@ Use shadow properties to pass references for models being sent  to controllers a
 
 
 
+#### Serialization
+When passing requests with entities as json body, they are deserialized, but remain disconnected from the data context. That means passing a nested navigational reference, always result in that entity being created, and set as foreign-key reference on it's parent. Setting the foreign-key, simply requires setting the shadow property of the reference, ```{PropertyName}Id```. It's recommended to use the controller actions atomically (if possible).  
+
+
+When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
 Content Type Negotiation (Json, xml, html, text) 
 Xml, Json and Html Content-Type supported.  
 Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
