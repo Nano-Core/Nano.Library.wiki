@@ -5,7 +5,7 @@
 ##### [[The Library]]
 * **[[Application]]**
   * **[Start-Up](application-start-up)**
-  * **[Build and Run](Application#build-and-run)**
+  * **[Build and Run](application-build-and-run)**
   * **[Injecting Providers](Application#injecting-providers)**
   * **[Nano Dependencies](Application#nano-dependencies)**
 * **[[Configuration]]**
