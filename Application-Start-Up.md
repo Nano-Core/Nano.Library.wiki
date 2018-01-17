@@ -19,4 +19,4 @@ namespace Org
     }
 }
 ```
-That's all. Nothing more required.
+That's all.
