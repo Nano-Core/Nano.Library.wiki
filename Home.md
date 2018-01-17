@@ -8,5 +8,3 @@ We recommend, starting out by implementing a simple Nano-Service. Follow our [Qu
 Continue on to _The Library_ section, and get familiarized with the inner-workings of Nano. Achieve an in-depths understanding of the aspects of Nano, and learn how to extend, override and inherit from base abstractions and default implementations.  
 
 Use the [Appendix](Appendix) to lookup specific aspects and supported facets of Nano.  
-
-Enjoy!
