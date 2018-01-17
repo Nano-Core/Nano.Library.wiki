@@ -1,4 +1,3 @@
-### Injecting Providers
 To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
 * Data
 * Logging
