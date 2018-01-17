@@ -1,10 +1,10 @@
-The application part of Nano, covers initializing the service and hosting the web-process.  
+The application part, involves defining, building and executing the ```WebHost```.  
 
-The interface ```IApplication``` defines an application, and is registered as singleton dependency when building the ```WebHost```.  
+The interface ```IApplication``` defines an application, registered as singleton dependency when building the ```WebHost```.  
 
-The abstract class ```BaseApplication``` defines the top-most application functionality, it has an abstract implementation  of ```IApplication``` interface, and contains an important static method ```ConfigureApp<TApplication>()```, that initializes the Nano library's providers and dependencies.  
+The class ```BaseApplication``` is a base abstract implementation of ```IApplication```. Most importantly, it contains a static method ```ConfigureApp<TApplication>()```, that initializes all providers and dependencies required. The ```appsettings``` configuration file allows for control the registered services and their behavior. More about that later...  
 
-The ```DefaultApplication``` derives from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic type. It has concrete implementation of ```IApplication```.  
+The ```DefaultApplication``` derives directly from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic parameter type. It has concrete implementations of all members from ```IApplication``` / ```ConfigureApp<TApplication>()```.  
 
 ### Start-Up
 It's recommended to derive an application implementation from ```DefaultApplication```, and extend by overridding the usual configure methods for additional dependency injections and setup, as shown below. Since the file location is expected to be in the executing assembly, nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly to startup a service.
