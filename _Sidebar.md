@@ -6,7 +6,7 @@
 * **[[Application]]**
   * **[Start Up](application-start-up)**
   * **[Entry Point](application-build-and-run)**
-  * **[Configure App](application-build-and-run)**
+  * **[Configure App](application-configure-app)**
   * **[Injecting Providers](application-injecting-providers)**
 * **[[Configuration]]**
   * **[App](Configuration#app)**
