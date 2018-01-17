@@ -30,7 +30,7 @@ For further details of the services configured and dependencies registered by Na
 
 #### ```.ConfigureApp<MyApplication>()```
 
-#### WebHostBuilder
+#### Hosting
 Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
 
 Other hosting, environment and configuration related services are configured as shown below.
@@ -42,7 +42,7 @@ Other hosting, environment and configuration related services are configured as 
 * Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
 
-#### Configure Services
+#### Nano Dependencies
 Second, service dependencies for Nano and third-party providers gets added to the ```IServiceCollection```.  
 * The ```IApplication``` interface is registered to resolve to the application implementation.
 * The ```IConfiguration``` interface is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
@@ -50,6 +50,7 @@ Second, service dependencies for Nano and third-party providers gets added to th
 * The ```BaseDbContext``` is resolves to ```DefaultDbContext``` implementation, optionally overridable by a specific provider injection, resulting in both  ```BaseDbContext``` and ```DefaultDbContext``` resolving to that. Optionally, the data context may be configured to use distributed memory cache, if enabled in configuration.  
 * The ```IEventing``` is defaulted to resolve using ```NullEventing```, meaning disabling eventing. Optionally overridable by a specific type injection.  
 
+Feature Dependencies
 Hosting and application related dependencies
 * Api Client, All classes deriving from ```BaseApi``` is registered with scoped life-cycle.
 * Api Versioning, 
