@@ -4,7 +4,7 @@
 * **[[Feature Overview]]**
 ##### [[The Library]]
 * **[[Application]]**
-  * **[Start-Up](Application#start-up)**
+  * **[Start-Up](application-start-up)**
   * **[Build and Run](Application#build-and-run)**
   * **[Injecting Providers](Application#injecting-providers)**
   * **[Nano Dependencies](Application#nano-dependencies)**
