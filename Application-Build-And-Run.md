@@ -22,16 +22,17 @@ namespace Org
     }
 }
 ```
-The invocation to ```.ConfigureApp<TApplication>()``` initializes a ```WebHostBuilder``` with dependencies registered and configured according to configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
+The method ```ConfigureApp<TApplication>()``` is responsible for defining hosting, environment, application, services, dependencies and so on. It's not recommended to bypass it!  
+
+A ```WebHostBuilder``` is returned, having dependencies registered and services configured, based on the configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
 
 At this point the application is defined, built and running.  
-For details of the services configured and dependencies registered by Nano, continue reading...  
 
-#### ```.ConfigureApp<MyApplication>()```
-
-#### Hosting
+#### ```ConfigureApp<TApplication>()```
+##### Configuration
 Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
 
+##### Hosting and Environment 
 Other hosting, environment and configuration related services are configured as shown below.
 * Using kestrel, ```.UseKestrel()```
 * Setting content root, ```.UseContentRoot(path)```
@@ -41,36 +42,5 @@ Other hosting, environment and configuration related services are configured as 
 * Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
 
-#### Nano Dependencies
-* The ```IApplication``` interface is registered to resolve to the application implementation.
-* The ```IConfiguration``` interface is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
-* The ```IService``` interface is registered to resolved to the ```DefaultService``` implementation, and like-wise the ```IServiceSpatial``` interface to the ```DefaultServiceSpatial```.  
-* The ```BaseDbContext``` is resolves to ```DefaultDbContext``` implementation, optionally overridable by a specific provider injection, resulting in both  ```BaseDbContext``` and ```DefaultDbContext``` resolving to that. Optionally, the data context may be configured to use distributed memory cache, if enabled in configuration.  
-* The ```IEventing``` is defaulted to resolve using ```NullEventing```, meaning disabling eventing. Optionally overridable by a specific type injection.  
-
-#### Feature Dependencies
-* Api Client, All classes deriving from ```BaseApi``` is registered with scoped life-cycle.
-* Api Versioning, 
-* Hosting Middleware (Exception, ContentType)
-* Mvc (QueryModelBinder, Json Serializer)
-* Controllers
-* View Components
-* Session (switch)
-* Swagger / Swashbuckle Documentation (switch)
-* Logging Middleware  (switch)
-* Trace Identifier Middleware (switch)
-* Localizations (switch)
-* Build / Migrate Database
-* UseStaticFiles
-* UseForwardedHeaders
-* MVC MapRoute (Default)
-* UseExceptionHandler
-* UseStatusCodePagesWithRedirects
-
-For a full list of available dependencies, see [Appendix: Injected Dependencies](injected-dependencies)
-
-#### ```.ConfigureServices(...)```
-
-#### Use Application
-Finally, Nano injects the service application implementation as the startup class of the ```WebHost```, by:
-* Using Startup, ```.UseStartup<TApplication>()``
+##### Service Dependencies
+Application parts belonging to both Nano and to various third-party service providers, gets injected and configured. A full overview of available services and dependencies is available here: [Appendix: Injected Dependencies](injected-dependencies).
