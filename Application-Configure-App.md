@@ -1,5 +1,3 @@
-
-### ```ConfigureApp<TApplication>()```
 #### Configuration
 Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
 
