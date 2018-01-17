@@ -25,8 +25,7 @@ namespace Org
 The invocation to ```.ConfigureApp<TApplication>()``` initializes a ```WebHostBuilder``` with dependencies registered and configured according to configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
 
 At this point the application is defined, built and running.  
-
-For further details of the services configured and dependencies registered by Nano, continue reading...  
+For details of the services configured and dependencies registered by Nano, continue reading...  
 
 #### ```.ConfigureApp<MyApplication>()```
 
