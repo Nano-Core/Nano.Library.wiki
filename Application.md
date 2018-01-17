@@ -15,36 +15,48 @@ The file location of the startup class, must be in the executing assembly, why n
 using Microsoft.Extensions.Configuration;
 using Nano.App;
 
-public class MyApplication : DefaultApplication 
-{ 
-    public MyApplication(IConfiguration configuration)
-        : base(configuration)
-    {
+namespace Org
+{
+    public class MyApplication : DefaultApplication 
+    { 
+        public MyApplication(IConfiguration configuration)
+            : base(configuration)
+        {
 
+        }
     }
 }
 ```
-That's all. Nothing more required for the application implementation.  
+That's all. Nothing more required.  
 
 ### Build and Run
-Next, the entry point of the application, usually the static method ```Main()``` from ```program.cs```, needs to build and run the application.
-
-After implementing the application ```MyApplication```, the ```program.cs``` class must be altered to initialize and execute your service, and the Nano features. 
-
-The ```DefaultApplication.ConfigureApp<TApplication>()``` is responsible for initializing the Nano library and it's dependencies. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```). In Nano that is referred to as an application implementation. Replace the method body of ```Main()```, with the following:
+Next, the entry point of the application.  
+Replace the contents of the ```program.cs``` file, with the following.
 ```csharp
-public static void Main()
+using Microsoft.AspNetCore.Hosting;
+using Nano.App;
+
+namespace Org
 {
-    DefaultApplication
-        .ConfigureApp<MyApplication>()
-        .ConfigureServices(x =>
+    public class Program
+    {
+        public static void Main()
         {
-            // Register Providers...
-        })
-        .Build()
-        .Run();
+            DefaultApplication
+                .ConfigureApp<MyApplication>()
+                .ConfigureServices(x =>
+                {
+                    // Register Providers...
+                })
+                .Build()
+                .Run();
+        }
+    }
 }
 ```
+The invocation to ```.ConfigureApp<TApplication>()``` initializes a ```WebHostBuilder``` with dependencies registered and configured according to configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).
+
+
 At this point the application is implemented, buildable and runnable.  
 
 ### Injecting Providers
