@@ -6,7 +6,7 @@
 * **[[Application]]**
   * **[Start-Up](application-start-up)**
   * **[Build and Run](application-build-and-run)**
-  * **[Injecting Providers](Application#injecting-providers)**
+  * **[Injecting Providers](application-injecting-providers)**
   * **[Nano Dependencies](Application#nano-dependencies)**
 * **[[Configuration]]**
   * **[App](Configuration#app)**
