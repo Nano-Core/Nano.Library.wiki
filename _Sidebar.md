@@ -4,8 +4,9 @@
 * **[[Feature Overview]]**
 ##### [[The Library]]
 * **[[Application]]**
-  * **[Start-Up](application-start-up)**
-  * **[Build and Run](application-build-and-run)**
+  * **[Start Up](application-start-up)**
+  * **[Entry Point](application-build-and-run)**
+  * **[Configure App](application-build-and-run)**
   * **[Injecting Providers](application-injecting-providers)**
 * **[[Configuration]]**
   * **[App](Configuration#app)**
