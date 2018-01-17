@@ -1,4 +1,4 @@
-This section covers an introduction to the Nano library and it's features.  
+This section covers an introductory walk-through of Nano.  
 
 ### Getting Started
 * **[[Home]]**
