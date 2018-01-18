@@ -4,7 +4,7 @@ Adding eventing annotations to model implementations, provides a way of synchron
 
 ### Eventing Provider
 Next, choose an implementation of ```IEventingProvider```.  
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
+The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the eventing provider implementation.  
 
 Nano currently supports the following provider types:
 * ```EasyNetQProvider```
