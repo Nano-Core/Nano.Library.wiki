@@ -20,8 +20,6 @@
 * [[Models]]
   * [Mappings](models-mappings)
 * [[Services]]
-  * [Data](Services#data)
-  * [Eventing](Services#eventing)
 * [[Controllers]]
   * [[Routing]]
   * [[Query Criteria]]
