@@ -18,6 +18,7 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * [[Models]]
+  * [Audit](models-audit)
   * [Mappings](models-mappings)
 * **[[Services]]**
   * **[Operations](services-operations)**
