@@ -1,9 +1,4 @@
-All logging is handled by ```Serilog```.  
-It's behavior is controlled solely through configuration in ```appsettings```.  
-
-Logging is automatically configured and initialized during application startup, and the necessary logging interfaces gets registered in the service collection.  
-
-
+Nano registers logging dependencies for the logging provider, and all logging is achieved through the registered interfaces ```ILogger``` and ```ILogger<T>```.  
 
 
 ### Logging Provider
