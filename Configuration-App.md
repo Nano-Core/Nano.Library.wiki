@@ -2,30 +2,28 @@ The ```App``` section defines configuration for hosting, environment and applica
 
 The section of the configuration is loaded into and instance of ```AppOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Config Section
+### App Section
 The ```App``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
 ```json
-{
- "App": {
-    "Name": "Application",
-    "Summary": null,
-    "Version": "1.0.0",
-    "License": {
-      "Name": null,
-      "Url": null
-    },
-    "Hosting": {
-      "Root": "api",
-      "Ports": [
-      ]
-    },
-    "Cultures": {
-      "Default": "en-US",
-      "Supported": [
-        "en-US"
-      ]
-    }
+"App": {
+  "Name": "Application",
+  "Summary": null,
+  "Version": "1.0.0",
+  "License": {
+    "Name": null,
+    "Url": null
+  },
+  "Hosting": {
+    "Root": "api",
+    "Ports": [
+    ]
+  },
+  "Cultures": {
+    "Default": "en-US",
+    "Supported": [
+      "en-US"
+    ]
   }
 }
 ```
