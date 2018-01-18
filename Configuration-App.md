@@ -30,6 +30,7 @@ The cultures supported by the application for requests and user-interface.
 * **```Supported```**: Other supported locales.  
 
 ### Config Section
+The ```App``` section of the ```appsettings.json configuration file is shown below.  
 Default values listed.  
 ```json
 {
