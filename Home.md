@@ -1,5 +1,5 @@
 Welcome to our Wiki.  
-In these pages you will find documentation, guides and examples related to understanding and consuming Nano.  
+In these pages you will find documentation, guides and examples to assist in comprehending and consuming Nano.  
 
 ##### Dont hesitate to ask...
 Providing meaningful documentation, that accurately covers and explains the possibilities of Nano is of high priority. Should you notice any inconsistencies or are you experiencing any difficulties in understanding the content or using the library, don't hesitate to ask or report an issue.  
