@@ -12,7 +12,7 @@
   * **[App](configuration-app)**
   * **[Data](configuration-data)**
   * **[Logging](configuration-logging)**
-  * **[Eventing Annotation](configuration-eventing-annotation)**
+  * **[Eventing](configuration-eventing)**
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
@@ -20,7 +20,7 @@
 * [[Models]]
   * [Audit](models-audit)
   * [Mappings](models-mappings)
-  * [Eventing](models-eventing)
+  * [Eventing Annotation](models-eventing-annotation)
 * **[[Services]]**
   * **[Operations](services-operations)**
 * [[Controllers]]
