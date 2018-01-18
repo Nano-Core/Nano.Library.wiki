@@ -1,15 +1,21 @@
-Nano uses ```EntityFrameworkCore``` 
+Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
 
-for managing data in the application.  
-
-
-data context for the applicationmodel mapping and .  
-
-Following invoking the ```ConfigureApp()``` method, dependencies for the data provider and data context must be registered, unless no data storage is required by the application.  
+* [[Data Context]]
+* [[Data Provider]]
+* [[Data Configure]]
+* [[Data Dependencies]]
 
 
-#### Data Context
-First, implement a data context class deriving from ```DefaultDbContext```, as shown below.  
+### Data Context
+First, implement a data context class deriving from ```DefaultDbContext```.  
+
+Since, Nano extend the functionality of ```EntityFrameworkCore```, by deriving a data context implementation from ```DbContext```, it's important derive your data context implementation from ```DefaultDbContext```.  
+
+When implementing models, a mapping must be implemented as well, and associated like this
+```builder.AddMapping<MyEntity, MyEntityMapping>()``` in the ```OnModelCreating(builder)```. See [[Models Mappings]] for further details.  
+
+Through the model mapping implementations, models will be mapped to tables, and model properties to columns, in the database.  
+
 ```csharp
 using System;
 using Microsoft.EntityFrameworkCore;
@@ -33,39 +39,48 @@ namespace Org.Data
     }
 }
 ```
-No more than the above is required.  
-Later model implementations will be mapped to tables, and properties to columns, in the database.
 
-#### Dependency Injection
+### Data Provider
+Next, choose an implementation of ```IDataProvider```.  
+The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provoder.  
+
+Nano currently supports the following three provider types
+* ```MySqlProvider```
+* ```InMemoryProvider```
+* ```SqlServerProvider```
+
+### Data Configure
+Last, the data context and data provider must be registered as dependencies.  
+The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
+ 
 ```csharp
-.ConfigureServices(x =>
+using Microsoft.AspNetCore.Hosting;
+using Nano.App;
+using Nano.App.Extensions;
+using Nano.Data.Providers.MySql;
+using NanoCore.Example.Data;
+
+namespace Org
 {
-    x.AddDataContext<MySqlProvider, MyDbContext>(); // Data Provider
-})
+    public class Program
+    {
+        public static void Main()
+        {
+            BaseApplication
+                .ConfigureApp<MyApplication>()
+                .ConfigureServices(x =>
+                {
+                    x.AddDataContext<MySqlProvider, MyDbContext>();
+                })
+                .Build()
+                .Run();
+        }
+    }
+}
 ```
-#### Audit
-By enabling ```UseAudit``` in appsettings data section, audit tracking is enabled for all entities deriving from ```IEntity```. Two tables are created (even if audit is disabled) to store changes to entities.
-* ```__EFAudit```
-* ```__EFAuditProperties```
 
-The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
-
-The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus).
-* Annotations, Include / Exclude
-* Includes all ```IEntity``` types and all properties by default
-
-Auditting is by default enabled for all Nano entities, but are saved asynchronously as background tasks when data context saves changes, and as a result doesn't impact the responsiveness of the application, but could increases server ressource usage slightly.
-
-
-#### Migration
-
-
-
-DbContext
-BaseDbContext
-DefaultDbContext
-AddDistributedMemoryCache
-Audit / Transaction log
-Create Database
-Migrate Database
-Supported providers
+### Data Dependencies
+When configuring the data dependencies, the following interfaces is registered in the ```IServiceCollection```.
+* DbContext
+* BaseDbContext
+* DefaultDbContext
