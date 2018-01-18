@@ -6,14 +6,12 @@ The section of the configuration is loaded into and instance of ```DataOptions``
 The ```Data``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
 ```json
-{
- "Data": {
-    "BatchSize": "25",
-    "UseAudit": true,
-    "UseMemoryCache": true,
-    "UseSoftDeletetion": true, 
-    "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
-  },
+"Data": {
+  "BatchSize": "25",
+  "UseAudit": true,
+  "UseMemoryCache": true,
+  "UseSoftDeletetion": true, 
+  "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
 }
 ```
 **```BatchSize```**  
