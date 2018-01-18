@@ -20,10 +20,12 @@ Used with swagger-gen documentation.
 * **```Url```**: Reference to the license of the application.  
 
 **```Hosting```**  
+The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will listen and responding to. Multiple ports supported (Array).  
 
 **```Cultures```**  
+The cultures supported by the application for requests and user-interface.  
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
 
