@@ -12,13 +12,13 @@ Simply, follow the step-by-step guide below.
 
 
 
-#### 1. Solution
+### 1. Solution
 1.1 &nbsp; Create a solution.  
 1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
 1.3 &nbsp; Optionally, add docker-compose project (recommended).  
 1.4 &nbsp; Add [NanoCore Nuget package](https://www.nuget.org/packages/NanoCore/) to the project.  
 
-#### 2. Application
+### 2. Application
 2.1 &nbsp; Open ```Startup.cs```, and replace its contents with following.  
 
   ```csharp
@@ -63,7 +63,7 @@ Alter the values accordingly, see [Configuration](Configuration) for details abo
 
 See default ```appsettings.json``` [**here**](App-Settings).  
 
-#### 3. Logging
+### 3. Logging
 3.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```ILoggingProvider```. In this case the Serilog provider is used.
 
   ```csharp
@@ -77,7 +77,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Run();
   ```
 
-#### 4. Data
+### 4. Data
 4.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
   ```csharp
@@ -114,7 +114,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Build()
       .Run();
   ```
-#### 5. Eventing
+### 5. Eventing
 5.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
 
   ```csharp
@@ -175,7 +175,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-#### 6. Models
+### 6. Models
 6.1 &nbsp; Create Model.  
 
   ```csharp 
@@ -229,7 +229,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
   ```
 6.4 &nbsp; Add more properties, entities and mappings.  
 
-#### 7. Controllers
+### 7. Controllers
 7.1 &nbsp; Create Query Criteria.  
 
   ```csharp 
@@ -276,6 +276,6 @@ See default ```appsettings.json``` [**here**](App-Settings).
   ```
 7.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
 
-#### 8. Done
+### 8. Done
 8.1 &nbsp; The implementation is complete.  
 8.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
