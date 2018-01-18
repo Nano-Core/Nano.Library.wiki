@@ -10,6 +10,7 @@ Nano currently supports the following provider types:
 
 ### Logging Configuration
 Last, the logging provider must be registered as a dependency.  
+
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```SerilogProvider``` as logging provider.  
  
 ```csharp
