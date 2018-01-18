@@ -25,7 +25,7 @@
   * [[Routing]]
   * [[Query Criteria]]
 * **[[Views]]**
-* [[Api (rpc)]]
+* [[Api]]
 #### **[[Appendix]]**
 * **[[App Settings]]**
 * **[Sample Application](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example/NanoCore.Example)**
