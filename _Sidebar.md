@@ -20,6 +20,7 @@
 * [[Models]]
   * [Mappings](models-mappings)
 * **[[Services]]**
+  * **[Operations](services-operations)**
 * [[Controllers]]
   * [[Routing]]
   * [[Query Criteria]]
