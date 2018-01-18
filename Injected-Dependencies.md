@@ -20,3 +20,14 @@ The following interfaces are registered in Nano, and available for injection thr
 * ```Nano.Web.Middleware.HttpLoggingContextMiddleware```
 * ```Nano.Web.Middleware.HttpExceptionHandlingMiddleware```
 * ```Nano.Web.Middleware.HttpRequestIdentifierMiddleware```
+
+
+  ```csharp
+  var settings = new JsonSerializerSettings
+  {
+      NullValueHandling = NullValueHandling.Ignore,
+      ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
+      PreserveReferencesHandling = PreserveReferencesHandling.None,
+      ContractResolver = new DefaultEntityContractResolver()
+  };
+  ```
