@@ -13,9 +13,10 @@
   * **[Data](configuration-data)**
   * **[Logging](configuration-logging)**
   * **[Eventing](configuration-eventing)**
-* **[[Data]]**
-* [[Logging]]
-* [[Eventing]]
+* **[[Providers]]**
+  * **[[Data]]**
+  * [[Logging]]
+  * [[Eventing]]
 * [[Models]]
   * [Mappings](models-mappings)
 * [[Services]]
