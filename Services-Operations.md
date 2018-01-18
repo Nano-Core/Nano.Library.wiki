@@ -36,8 +36,8 @@ Updates the provided array of entities.
 Updates the entities satisfying the provided criteria, and updates all entities with the property values of the provided update entity.  
 ```void UpdateMany<IEntityUpdatable>(criteria, update);```  
 
-Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided update entity.  
-```void UpdateMany<IEntityUpdatable>(selectExpr, update);```  
+Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
+```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
 
 ### Add or Update
 Adds or updates the provided entity.  
