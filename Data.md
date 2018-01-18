@@ -24,16 +24,6 @@ namespace Org.Service.Data
     }
 }
 ```
-#### Configuration
-```json
-{
-  "Data": {
-    "BatchSize": "25",
-    "UseMemoryCache": true,
-    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
-  }
-}
-```
 #### Dependency Injection
 ```csharp
 .ConfigureServices(x =>
