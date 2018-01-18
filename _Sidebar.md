@@ -8,11 +8,11 @@
   * **[Entry Point](application-build-and-run)**
   * **[Configure App](application-configure-app)**
   * **[Injecting Providers](application-injecting-providers)**
-* **[[Configuration]]**
-  * **[App](configuration-app)**
-  * **[Data](configuration-data)**
-  * **[Logging](configuration-logging)**
-  * **[Eventing](configuration-eventing)**
+* **[[Configuration]]
+  * [App](configuration-app)
+  * [Data](configuration-data)
+  * [Logging](configuration-logging)
+  * [Eventing](configuration-eventing)
 * [[Data]]
 * **[[Logging]]**
 * [[Eventing]]
