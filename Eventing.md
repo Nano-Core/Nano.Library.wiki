@@ -49,26 +49,3 @@ When configuring the eventing dependencies, the following interfaces are registe
 * ```Nano.Eventing.Interfaces.IEventingHandler<>```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
-
-
-
-
-***
-
-
-Custom Event publish / subscribe: 
-Publish: Overload Controller methods, or add new methods to default controllers and use the IEventingProvider through dependency injection and publish the custom event. 
-
-
-### Eventing Annotations
-Add Publish attribute to class / method and a standard Foreign Key event will be published with { Id, Type, } 
-Add Subscribe attribute to class / method to automatically subscribe to these published event.  
-NOTE: The IEVentingProvider registration must be done after the data context registration, otherwise support for annotated eventing will be omitted. Basically  
-
-
-
-
-### Event Handlers
-Subscribe: Register IEventHandler<TEvent> implementations when configuring services in the Application. Implement the required Callback method, to handle consumption of the message received. 
-
-IEventHandler implementations should not be placed in any shared assembly used by other nano-services, as they will get registered during application startup. 
