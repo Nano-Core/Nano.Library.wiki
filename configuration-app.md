@@ -1,7 +1,7 @@
 The app section defines application related settings.  
 Default values listed.  Only value that should be specified is ```Name```, which is used as part of routing and documentation.  
 
-Application middleware, hosting, documentation and versioning are among the areas configured from the app section.
+### Config Section
 ```json
 {
   "App": {
@@ -17,21 +17,39 @@ Application middleware, hosting, documentation and versioning are among the area
       ]
     },
     "Hosting": {
+      "Root": "api"
       "Ports": [
         80, 
         5000
-      ],
-      "Path": "api"
-    },
-    "Switches": {
-      "EnableSession": true,
-      "EnableDocumentation": true,
-      "EnableGzipCompression": true,
-      "EnableHttpContextLogging": true,
-      "EnableHttpContextIdentifier": true,
-      "EnableHttpContextLocalization": true
+      ]
     }
   }
 }
 ```
+**Name**:  
+The name of the application.  
+Used by routing for base path of all controllers. Format: ```http://0.0.0.0/{root}/{name}```.  
+Also Used with api-doc.  
+
+**Version**: 
+The current version of the application. Used with api-doc.  
+
+**Description**: 
+A summary description of the application. Used with api-doc.  
+
+**TermsUrl**:
+A link to the terms of service covered by the application. Used with api-doc.  
+
+**LicenseUrl**:
+A link to the license associated with the application. Used with api-doc.  
+
+**Cultures** 
+* **Default**: The default locale.
+* **Supported**: Other supported locales.
+
+**Hosting** 
+* **Root**: The root path of application routing. ```http://0.0.0.0/{root}/```.  
+* **Ports** The ports that the application will listen and responding to. Multiple ports supported.
+   
+
 
