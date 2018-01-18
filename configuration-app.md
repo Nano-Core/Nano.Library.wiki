@@ -22,7 +22,7 @@ Used with swagger-gen documentation.
 **```Hosting```**  
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
-* **```Ports```** The ports that the application will listen and respond to.  
+* **```Ports```** The ports that the application will be configured to listen and respond to.  
 
 **```Cultures```**  
 The cultures supported by the application for requests and user-interface.  
