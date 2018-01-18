@@ -38,7 +38,7 @@ namespace Org.Data
 Next, choose an implementation of ```IDataProvider```.  
 The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provider implementation.  
 
-Nano currently supports the following three provider types
+Nano currently supports the following provider types:
 * ```MySqlProvider```
 * ```InMemoryProvider```
 * ```SqlServerProvider```
