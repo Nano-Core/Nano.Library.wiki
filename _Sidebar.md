@@ -20,6 +20,7 @@
 * [[Models]]
   * [Audit](models-audit)
   * [Mappings](models-mappings)
+  * [Eventing](models-eventing)
 * **[[Services]]**
   * **[Operations](services-operations)**
 * [[Controllers]]
