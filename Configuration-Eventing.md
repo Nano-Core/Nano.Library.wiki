@@ -2,7 +2,23 @@ This ```Eventing``` section defines the behavior of eventing (message queueing) 
 
 The section of the configuration is loaded into and instance of ```EventingOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Variables
+### Config Section
+The ```Eventing``` section of the ```appsettings.json``` configuration file is shown below.  
+Default values listed.  
+```json
+"Eventing": {
+  "Host": null,
+  "VHost": null,
+  "Port": 5672,
+  "AuthenticationCredential": {
+    "Username": null,
+    "Password": null
+  },
+  "UseSsl": false,
+  "Timeout": 30,
+  "Heartbeat": 0
+}
+```
 **```Host```**  
 The url or ipaddress of the eventing host.  
 
@@ -25,24 +41,4 @@ The connection timeout.
 
 **```Heartbeat```**  
 The number of seconds between application sending heartbeat to eventing provider.  
-A value of zero means disabled.
-
-### Config Section
-The ```Eventing``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed.  
-```json
-{
-  "Eventing": {
-    "Host": null,
-    "VHost": null,
-    "Port": 5672,
-    "AuthenticationCredential": {
-      "Username": null,
-      "Password": null
-    },
-    "UseSsl": false,
-    "Timeout": 30,
-    "Heartbeat": 0
-  }
-}
-```
+A value of zero means disabled.  
