@@ -5,8 +5,3 @@ The ```IService``` interface contains methods for getting, querying, adding, upd
 The ```DefaultService``` derives from ```BaseService<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
 
 The services acts as repositories and follow the ```UnitOfWork``` pattern.  
-
-### Service Dependencies
-The  
-
-### Service Operations
