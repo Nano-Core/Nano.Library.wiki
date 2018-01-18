@@ -24,39 +24,50 @@ Method: ```IEntity Get<IEntity>(key);```
 Finds all entities satisfying the pagination and ordering of the query.  
 Method: ```IEnumerable<IEntity> GetAll<IEntity>(query);```  
 
-**Get All**  
+**Get Many**  
 Finds all entities with a key in the provided keys array.  
 Method: ```IEnumerable<IEntity> GetMany<IEntity>(keys);```  
 
-**Get All**  
+Finds all entities satisfying the expression.  
+Method: ```IEnumerable<IEntity> GetMany<IEntity>(expression);```  
+
 Finds all entities satisfying the criteria, pagination and ordering of the queryCriteria.  
 Method: ```IEnumerable<IEntity> GetMany<IEntity, IQueryCriteria>(queryCriteria);```  
 
-  
+**Add**  
+Adds the provided entity.  
+Method: ```EntityCreatable Add<IEntityCreatable>(entity);```  
+
+**Add Many**  
+Adds the provided array of entities.  
+Method: ```void AddMany<IEntityCreatable>(entities);```  
+
+**Update**  
+Updates the provided entity.  
+Method: ```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
+
+**Update Many**  
+Updates the provided array of entities.  
+Method: ```void UpdateMany<IEntityUpdatable>(entities);```  
+
+Updates the entities satisfying the provided selectExpr, and updates all entities with the passed updateExpr.  
+Method: ```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
+
+**Delete**  
+Deletes the provided entity.  
+Method: ```IEntityDeletableDelete<IEntityDeletable>(entity);```  
+
+**Delete Many**  
+Deletes the provided array of entities.  
+Method: ```void DeleteMany<IEntityDeletable>(entities);```  
+
+Deletes all the entities satisfying the provided expression.  
+Method: ```void DeleteMany<IEntityDeletable>(expression);```  
 
 
-        Task<IEnumerable<TEntity>> GetMany<TEntity>(Expression<Func<TEntity, bool>> expression, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntity;
 
-        Task<TEntity> Add<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityCreatable;
 
-        Task AddMany<TEntity>(IEnumerable<TEntity> entities, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityCreatable;
-
-        Task Update<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityUpdatable;
-
-        Task UpdateMany<TEntity>(IEnumerable<TEntity> entities, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityUpdatable;
-
-        Task AddOrUpdate<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
+ IEntityCreatable AddOrUpdate<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
             where TEntity : class, IEntityCreatable, IEntityUpdatable;
-
-        Task Delete<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityDeletable;
-
-        Task DeleteMany<TEntity>(IEnumerable<TEntity> entities, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityDeletable;
 
  
