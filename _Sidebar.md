@@ -2,7 +2,7 @@
 * **[[Home]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
-##### [[The Library]]
+### [[The Library]]
 * **[[Application]]**
   * **[Start Up](application-start-up)**
   * **[Build & Run](application-build-and-run)**
