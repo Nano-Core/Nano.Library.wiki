@@ -16,7 +16,7 @@
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
-  * [[Eventing]]
+  * **[[Eventing]]**
 * [[Models]]
   * [Mappings](models-mappings)
 * [[Services]]
