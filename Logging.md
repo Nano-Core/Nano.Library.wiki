@@ -39,7 +39,7 @@ namespace Org
 ```
 
 ### Logging Dependencies
-When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+When configuring the logging dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
 * ```Nano.Logging.LoggingOptions```
 * ```Microsoft.Extensions.Logging.ILogger```
 * ```Microsoft.Extensions.Logging.ILogger<>```
