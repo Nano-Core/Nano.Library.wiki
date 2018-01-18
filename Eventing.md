@@ -48,6 +48,7 @@ When configuring the eventing dependencies, the following interfaces are registe
 * ```Nano.Eventing.Interfaces.IEventingProvider```
 * ```Nano.Eventing.Interfaces.IEventingHandler<>```  
 
-**NOTE:** By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider.  
-
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
+
+### Null Eventing
+By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider.  
