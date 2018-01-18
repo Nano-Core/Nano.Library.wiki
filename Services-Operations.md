@@ -4,59 +4,52 @@ Each operation requires a model to implementing an interface for allowing to use
 
 The generic parameters below is shown with the lowest delimeter required by the methods generic type constraints.
 
-**Get**  
+### Get  
 Finds the entity with the provided unique key.  
-Method: ```IEntity Get<IEntity>(key);```  
+```IEntity Get<IEntity>(key);```  
 
-**Get All**  
 Finds all entities satisfying the pagination and ordering of the query.  
-Method: ```IEnumerable<IEntity> GetAll<IEntity>(query);```  
+```IEnumerable<IEntity> GetAll<IEntity>(query);```  
 
-**Get Many**  
 Finds all entities with a key in the provided keys array.  
 Method: ```IEnumerable<IEntity> GetMany<IEntity>(keys);```  
 
 Finds all entities satisfying the expression.  
-Method: ```IEnumerable<IEntity> GetMany<IEntity>(expression);```  
+```IEnumerable<IEntity> GetMany<IEntity>(expression);```  
 
 Finds all entities satisfying the criteria, pagination and ordering of the queryCriteria.  
-Method: ```IEnumerable<IEntity> GetMany<IEntity, IQueryCriteria>(queryCriteria);```  
+```IEnumerable<IEntity> GetMany<IEntity, IQueryCriteria>(queryCriteria);```  
 
-**Add**  
+### Add  
 Adds the provided entity.  
-Method: ```EntityCreatable Add<IEntityCreatable>(entity);```  
+```EntityCreatable Add<IEntityCreatable>(entity);```  
 
-**Add Many**  
 Adds the provided array of entities.  
-Method: ```void AddMany<IEntityCreatable>(entities);```  
+```void AddMany<IEntityCreatable>(entities);```  
 
-**Update**  
+### Update
 Updates the provided entity.  
-Method: ```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
+```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
 
-**Update Many**  
 Updates the provided array of entities.  
-Method: ```void UpdateMany<IEntityUpdatable>(entities);```  
+```void UpdateMany<IEntityUpdatable>(entities);```  
 
 Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
-Method: ```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
+```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
 
-**Add or Update**  
+### Add or Update
 Adds or updates the provided entity.  
-Method: ```IEntityCreatableOrUpdatable AddOrUpdate<IEntityCreatableAndUpdatable>(entity);```  
+```IEntityCreatableOrUpdatable AddOrUpdate<IEntityCreatableAndUpdatable>(entity);```  
 
-
-**Add or Update Many**  
 Adds or updates the provided array of entities.  
-Method: ```void AddOrUpdateMany<IEntityCreatableAndUpdatable>(entities);```  
+```void AddOrUpdateMany<IEntityCreatableAndUpdatable>(entities);```  
 
-**Delete**  
+### Delete
 Deletes the provided entity.  
-Method: ```IEntityDeletableDelete<IEntityDeletable>(entity);```  
+```IEntityDeletableDelete<IEntityDeletable>(entity);```  
 
-**Delete Many**  
 Deletes the provided array of entities.  
-Method: ```void DeleteMany<IEntityDeletable>(entities);```  
+```void DeleteMany<IEntityDeletable>(entities);```  
 
 Deletes all the entities satisfying the provided expression.  
-Method: ```void DeleteMany<IEntityDeletable>(expression);```  
+```void DeleteMany<IEntityDeletable>(expression);```  
