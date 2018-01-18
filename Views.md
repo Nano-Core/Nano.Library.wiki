@@ -1,3 +1,2 @@
-Currently, views are not including in the Nano library.  
-
+Currently, views are not included.  
 Future releases of Nano will include generic web views to manage model data.
