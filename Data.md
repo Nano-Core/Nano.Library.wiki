@@ -72,6 +72,7 @@ namespace Org
     }
 }
 ```
+NOTE: The data context and provider should be invoked after logging configuration and before eventing configuration.
 
 ### Data Dependencies
 When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
