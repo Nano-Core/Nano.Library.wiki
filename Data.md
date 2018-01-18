@@ -52,7 +52,7 @@ using Microsoft.AspNetCore.Hosting;
 using Nano.App;
 using Nano.App.Extensions;
 using Nano.Data.Providers.MySql;
-using NanoCore.Example.Data;
+using Org.Data;
 
 namespace Org
 {
