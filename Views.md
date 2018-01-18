@@ -1,2 +1,2 @@
 Currently, views are not included.  
-Future releases of Nano will include generic web views to manage model data.
+Future version might include generic razor views for simple data management.
