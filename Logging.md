@@ -44,4 +44,4 @@ When configuring the data dependencies, the following interfaces are registered 
 * ```Microsoft.Extensions.Logging.ILoggerFactory```
 * ```Nano.Logging.Interfaces.ILoggingProvider```
 
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies) 
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
