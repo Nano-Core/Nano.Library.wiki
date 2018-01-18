@@ -1,54 +1,67 @@
-The app section defines application related settings.  
-Default values listed.  Only value that should be specified is ```Name```, which is used as part of routing and documentation.  
+The ```App``` section of the configuration is loaded into and instance of ```AppOptions```.  
+It's added to the ```IServiceCollection``` and injected into the ```IApplication``` implementation on startup.
+
+
 
 ### Config Section
+The app section should look as below.  
+Default values listed.  
 ```json
 {
-  "App": {
+ "App": {
     "Name": "Application",
+    "Summary": null,
     "Version": "1.0.0",
-    "Description": null,
-    "TermsUrl": null,
-    "LicenseUrl": null,
-    "Cultures": {
-      "Default": "en-US",
-      "Supported": [
-        "en-US"
-      ]
+    "License": {
+      "Name": null,
+      "Url": null
     },
     "Hosting": {
       "Root": "api",
       "Ports": [
         80
       ]
+    },
+    "Cultures": {
+      "Default": "en-US",
+      "Supported": [
+        "da-DK",
+        "en-US"
+      ]
+    },
+    "Documentation": {
+      "Name": null,
+      "Terms": null,
+      "Description": null,
+      "License": {
+        "Name": null,
+        "Url": null
+      }
     }
   }
 }
 ```
-**Name**:  
+### Config Variables
+**```Name```**  
 The name of the application.  
-Used by routing for base path of all controllers. Format: ```http://0.0.0.0/{root}/{name}```.  
-Also Used with api-doc.  
+Used with swagger-gen documentation.  
 
-**Version**: 
-The current version of the application. Used with api-doc.  
+**```Summary```**:  
+A summary description of the application.  
+Used with swagger-gen documentation.  
 
-**Description**: 
-A summary description of the application. Used with api-doc.  
+**```Version```**  
+The current version of the application.  
+Used with swagger-gen documentation.  
 
-**TermsUrl**:
-A link to the terms of service covered by the application. Used with api-doc.  
+**```License```**:  
+* **```Name```**: The name of the license. Used with swagger-gen documentation.  
+* **```Url```**: Reference to the license of the application. Used with swagger-gen documentation.  
 
-**LicenseUrl**:
-A link to the license associated with the application. Used with api-doc.  
+**```Hosting```**  
+* **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
+* **```Ports```** The ports that the application will listen and responding to. Multiple ports supported (Array).  
 
-**Cultures** 
-* **Default**: The default locale.
-* **Supported**: Other supported locales.
-
-**Hosting** 
-* **Root**: The root path of application routing. ```http://0.0.0.0/{root}/```.  
-* **Ports** The ports that the application will listen and responding to. Multiple ports supported.
-   
-
-
+**```Cultures```**  
+* **```Default```**: The default locale.  
+* **```Supported```**: Other supported locales.  
