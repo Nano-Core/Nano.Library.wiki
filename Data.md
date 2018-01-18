@@ -56,3 +56,4 @@ AddDistributedMemoryCache
 Audit / Transaction log
 Create Database
 Migrate Database
+Supported providers
