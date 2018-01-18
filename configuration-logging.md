@@ -22,7 +22,7 @@ Default values listed.
 ```json
 {
   "Logging": {
-    "LogLevel": "Debug",
+    "LogLevel": "Information",
     "Sinks": [
       "Console"
     ],
