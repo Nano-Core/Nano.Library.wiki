@@ -1,3 +1,6 @@
+When 
+
+
 #### Feature Dependencies
 * Api Client, All classes deriving from ```BaseApi``` is registered with scoped life-cycle.
 * Api Versioning, 
