@@ -50,8 +50,17 @@ Method: ```IEntityUpdatable Update<IEntityUpdatable>(entity);```
 Updates the provided array of entities.  
 Method: ```void UpdateMany<IEntityUpdatable>(entities);```  
 
-Updates the entities satisfying the provided selectExpr, and updates all entities with the passed updateExpr.  
+Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
 Method: ```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
+
+**Add or Update**  
+Adds or updates the provided entity.  
+Method: ```IEntityCreatableOrUpdatable AddOrUpdate<IEntityCreatableAndUpdatable>(entity);```  
+
+
+**Add or Update Many**  
+Adds or updates the provided array of entities.  
+Method: ```void AddOrUpdateMany<IEntityCreatableAndUpdatable>(entities);```  
 
 **Delete**  
 Deletes the provided entity.  
@@ -63,11 +72,3 @@ Method: ```void DeleteMany<IEntityDeletable>(entities);```
 
 Deletes all the entities satisfying the provided expression.  
 Method: ```void DeleteMany<IEntityDeletable>(expression);```  
-
-
-
-
- IEntityCreatable AddOrUpdate<TEntity>(TEntity entity, CancellationToken cancellationToken = default)
-            where TEntity : class, IEntityCreatable, IEntityUpdatable;
-
- 
