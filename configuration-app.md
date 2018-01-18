@@ -14,6 +14,7 @@ The current version of the application.
 Used with swagger-gen documentation.  
 
 **```License```**:  
+The license information associated with the application.  
 Used with swagger-gen documentation.  
 * **```Name```**: The name of the license.   
 * **```Url```**: Reference to the license of the application.  
