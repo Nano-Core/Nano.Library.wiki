@@ -8,7 +8,6 @@
   * **[Build & Run](application-build-and-run)**
   * **[Configure App](application-configure-app)**
   * **[Injecting Providers](application-injecting-providers)**
-  * **[Registered Middleware](application-registered-middleware)**
 * **[[Configuration]]**
   * **[App](configuration-app)**
   * **[Data](configuration-data)**
