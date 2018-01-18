@@ -1,8 +1,8 @@
 The ```Data``` section of the configuration is loaded into and instance of ```DataOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Variables
 This section defines the behavior of data storage in the application.  
 
+### Variables
 **```BatchSize```**  
 The number of rows returned by data provider in each package.  
 
