@@ -5,7 +5,7 @@ Default values listed.  Only value that should be specified is ```Name```, which
 ```json
 {
   "App": {
-    "Name": null,
+    "Name": "Application",
     "Version": "1.0.0",
     "Description": null,
     "TermsUrl": null,
