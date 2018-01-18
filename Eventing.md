@@ -30,3 +30,6 @@ IEventHandler implementations should not be placed in any shared assembly used b
     x.AddEventing<EasyNetQProvider>(); // Eventing Provider
 })
 ```
+
+
+### Event Handlers
