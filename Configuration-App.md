@@ -45,7 +45,6 @@ Default values listed.
     "Hosting": {
       "Root": "api",
       "Ports": [
-        80
       ]
     },
     "Cultures": {
