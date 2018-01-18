@@ -9,5 +9,5 @@ Nano Supports the following provider types and implementations:
 * ```SerilogProvider```
 
 #### Eventing
-* ```RabbitMqProvider```
+* ```EasyNetQProvider```
 * ```GooglePubSubProvider```
