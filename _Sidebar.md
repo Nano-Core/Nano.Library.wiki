@@ -10,8 +10,8 @@
   * **[Injecting Providers](application-injecting-providers)**
 * **[[Configuration]]**
   * **[App](configuration-app)**
-  * [Data](configuration-data)
-  * [Logging](configuration-logging)
+  * **[Data](configuration-data)**
+  * **[Logging](configuration-logging)**
   * [Eventing](configuration-eventing)
 * [[Data]]
 * **[[Logging]]**
