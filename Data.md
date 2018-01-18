@@ -36,6 +36,7 @@ namespace Org.Data
 
 ### Data Provider
 Next, choose an implementation of ```IDataProvider```.  
+
 The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provider implementation.  
 
 Nano currently supports the following provider types:
@@ -45,8 +46,10 @@ Nano currently supports the following provider types:
 
 ### Data Configuration
 Last, the data context and data provider must be registered as dependencies.  
+
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
- 
+
+NOTE: The data context and provider should be invoked after logging configuration and before eventing configuration.  
 ```csharp
 using Microsoft.AspNetCore.Hosting;
 using Nano.App;
@@ -72,7 +75,6 @@ namespace Org
     }
 }
 ```
-NOTE: The data context and provider should be invoked after logging configuration and before eventing configuration.
 
 ### Data Dependencies
 When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
