@@ -14,4 +14,6 @@ Other hosting, environment and configuration related services are configured as 
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
 
 ### Service Dependencies
-Application parts belonging to both Nano and to various third-party service providers, gets injected and configured. A full overview of available services and dependencies is available here: [Appendix: Injected Dependencies](injected-dependencies).
+Application parts belonging to both Nano and to various third-party service providers, gets injected and configured.  
+
+A full overview of available services and dependencies is available here: [Appendix: Injected Dependencies](injected-dependencies).
