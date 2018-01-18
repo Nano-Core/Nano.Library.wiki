@@ -85,4 +85,16 @@ When configuring the data dependencies, the following interfaces are registered 
 * ```Nano.Services.Interfaces.IServiceSpatial```
 * ```Nano.Services.Data.DefaultDbContext```
 
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
+
+### Data Features
+
+#### Create Database
+#### Migrate
+Standard Entity Framework Core Migration
+https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/
+
+
+#### Caching
+Distributed Memory Cache
+L2 Cache
