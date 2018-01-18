@@ -1,6 +1,17 @@
 Getting started with Nano is easy.  
 Simply, follow the step-by-step guide below.  
 
+1. [Solution](quick-guide#1-solution)
+2. [Application](quick-guide#2-application)
+3. [Logging](quick-guide#3-logging)
+4. [Data](quick-guide#4-data)
+5. [Eventing](quick-guide#5-eventing)
+6. [Models](quick-guide#2-models)
+7. [Controllers](quick-guide#7-controllers)
+8. [Done](quick-guide#8-done)
+
+
+
 #### 1. Solution
 1.1 &nbsp; Create a solution.  
 1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
