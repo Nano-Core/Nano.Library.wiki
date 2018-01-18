@@ -2,13 +2,16 @@ The ```App``` section of the configuration is loaded into and instance of ```App
 
 ### Variables
 **```Name```**  
-The name of the application. Used with swagger-gen documentation.  
+The name of the application.  
+Used with swagger-gen documentation.  
 
 **```Summary```**:  
-A summary description of the application. Used with swagger-gen documentation.  
+A summary description of the application.  
+Used with swagger-gen documentation.  
 
 **```Version```**  
-The current version of the application. Used with swagger-gen documentation.  
+The current version of the application.  
+Used with swagger-gen documentation.  
 
 **```License```**:  
 * **```Name```**: The name of the license. Used with swagger-gen documentation.  
