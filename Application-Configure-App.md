@@ -25,7 +25,7 @@ Many application parts belonging to both Nano and to various third-party service
 * Http Forward Headers, ```.UseForwardedHeaders()```.
 * Http Context Logging , ```.AddHttpContextLoggingMiddleware()```.
 * Http Request Identifier, ```.AddHttpRequestIdentifierMiddleware()```.
-* Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```. ```json```, ``html````, ```xml```. ```text```.
+* Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```. Supported formats: ```json``` - ```html``` - ```xml``` - ```text```.
 * Mvc Route Mapping (default), ```.MapRoute(...)``` - ```/{controller=Home}/{action=Index}/{id?}```.
 * Mvc Entity Identity Json Serializer, ```DefaultEntityContractResolver```.
 * Mvc Query Criteria Model Binder Provider, ```QueryModelBinderProvider```. Model binding for ```Query<TCriteria>```.
