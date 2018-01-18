@@ -25,7 +25,7 @@
 * [[Controllers]]
   * [[Routing]]
   * [[Query Criteria]]
-* **[[Views]]**
+* [[Views]]
 * [[Api]]
 #### **[[Appendix]]**
 * **[[App Settings]]**
