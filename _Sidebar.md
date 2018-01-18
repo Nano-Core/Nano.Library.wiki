@@ -12,7 +12,7 @@
   * **[App](configuration-app)**
   * **[Data](configuration-data)**
   * **[Logging](configuration-logging)**
-  * **[Eventing](configuration-eventing)**
+  * **[Eventing Annotation](configuration-eventing-annotation)**
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
