@@ -1,8 +1,7 @@
-The ```BaseService<TContext>``` implementation contains the following methods:
+The ```BaseService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
 
-Each operation requires a model to implementing an interface for allowing to use the method. For ```IEntityCreatable``` is required for a model to be passed to the ```IService.Add(...)```. ```DefaultEntity``` implements all required interfaces, which ```IEntityCreatable```, ```IEntityUpdatable``` and ```IEntityDeletable```. That way it's possible to implement read-only models.  
-
-The generic parameters below is shown with the lowest delimeter required by the methods generic type constraints.
+The method samples shown below, are defined using the lowest denominating generic type constraint.  
+See [[Models]] for further details.  
 
 ### Get  
 Finds the entity with the provided unique key.  
