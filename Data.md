@@ -1,12 +1,5 @@
 Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
 
-Implementing and configuring data management is covered by the following:
-* [Data Context](data#data-context)
-* [Data Provider](data#data-provider)
-* [Data Configuration](data#data-configuration)
-* [Data Dependencies](data#data-dependencies)
-
-
 ### Data Context
 First, implement a data context class deriving from ```DefaultDbContext```.  
 
