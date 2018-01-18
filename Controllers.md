@@ -69,3 +69,21 @@ MAKE JSON REQUEST / RESPONSE EXAMPLES
 Document how to use shadow properties 
 
 #### Home Controller
+
+        /// Index.
+        public virtual IActionResult Index() // return Ok();
+
+        /// Error.
+        Error([FromRoute][FromQuery]string code) // return View(code)
+
+        /// Ping.
+        [HttpGet] [ActionName("Ping")] public virtual IActionResult GetPing() // return Ok();
+
+        /// Get Options.
+        [HttpOptions] ActionName("Options")] GetOptions() // return Ok();
+
+        /// Get Version. Returns the Api version requested.
+        [HttpGet] [ActionName("Version")] GetVersion() // this.Ok(this.HttpContext.GetRequestedApiVersion())
+
+        /// Sets the language of the consumer.
+        [HttpGet] [HttpPost] [ActionName("Language")] SetLanguage([FromQuery][FromHeader(Name = "Accept-Language")][Required]string code, string returnUrl)
