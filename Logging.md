@@ -3,58 +3,51 @@ It's behavior is controlled solely through configuration in ```appsettings```.
 
 Logging is automatically configured and initialized during application startup, and the necessary logging interfaces gets registered in the service collection.  
 
-#### Registered Interfaces
+
+
+
+### Logging Provider
+Next, choose an implementation of ```ILoggingProvider```.  
+The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
+
+Nano currently supports the following provider types:
+* ```SerilogProvider```
+
+### Logging Configuration
+Last, the logging provider must be registered as a dependency.  
+The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```SerilogProvider``` as logging provider.  
+ 
+```csharp
+using Microsoft.AspNetCore.Hosting;
+using Nano.App;
+using Nano.App.Extensions;
+using Nano.Logging.Providers.Serilog;
+
+namespace Org
+{
+    public class Program
+    {
+        public static void Main()
+        {
+            BaseApplication
+                .ConfigureApp<MyApplication>()
+                .ConfigureServices(x =>
+                {
+                    x.AddLogging<SerilogProvider>();
+                })
+                .Build()
+                .Run();
+        }
+    }
+}
+```
+
+### Logging Dependencies
+When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+* ```Nano.Logging.LoggingOptions```
 * ```Microsoft.Extensions.Logging.ILogger```
 * ```Microsoft.Extensions.Logging.ILogger<>```
 * ```Microsoft.Extensions.Logging.ILoggerFactory```
- 
-* ```Nano.App.AppOptions```
-* ```Nano.App.Interfaces.IApplication```
-* ```Nano.Data.DataOptions```
-* ```Nano.Data.BaseDbContext```
-* ```Nano.Data.Interfaces.IDataProvider```
-* ```Nano.Logging.LoggingOptions```
 * ```Nano.Logging.Interfaces.ILoggingProvider```
-* ```Nano.Eventing.EventingOptions```
-* ```Nano.Eventing.Interfaces.IEventing```
-* ```Nano.Eventing.Interfaces.IEventingProvider```
-* ```Nano.Eventing.Interfaces.IEventingHandler<>```
-* ```Nano.Services.Interfaces.IService```
-* ```Nano.Services.Interfaces.IServiceSpatial```
-* ```Nano.Services.Data.DefaultDbContext```
-* ```Nano.Web.Controllers.HomeController```
-* ```Nano.Web.Middleware.HttpContentTypeMiddleware```
-* ```Nano.Web.Middleware.HttpLoggingContextMiddleware```
-* ```Nano.Web.Middleware.HttpExceptionHandlingMiddleware```
-* ```Nano.Web.Middleware.HttpRequestIdentifierMiddleware```  
 
-
-
-
-Additionally, the static ```Serilog.Log.Logger``` implementation is registered as well.  
-
-#### Configuration
-```json
-{
-  "Logging": {
-    "LogLevel": "Debug",
-    "Sinks": [
-      "Console"
-    ],
-    "LogLevelOverrides": 
-    [
-        {
-          "Namespace": "System",
-          "LogLevel": "Debug"
-        }
-      ]
-  }
-}
-```
-#### Dependency Injection
-```csharp
-.ConfigureServices(x =>
-{
-    x.AddLogging<SerilogProvider>(); // Logging Provider
-})
-```
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies) 
