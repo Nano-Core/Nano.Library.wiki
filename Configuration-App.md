@@ -1,3 +1,5 @@
+The ```App``` section 
+
 The ```App``` section of the configuration is loaded into and instance of ```AppOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
 ### Variables
