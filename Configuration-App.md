@@ -50,7 +50,6 @@ Default values listed.
     "Cultures": {
       "Default": "en-US",
       "Supported": [
-        "da-DK",
         "en-US"
       ]
     }
