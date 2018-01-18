@@ -9,7 +9,7 @@
   * **[Configure App](application-configure-app)**
   * **[Injecting Providers](application-injecting-providers)**
 * **[[Configuration]]**
-  * ***[App](configuration-app)***
+  * **[App](configuration-app)**
   * [Data](configuration-data)
   * [Logging](configuration-logging)
   * [Eventing](configuration-eventing)
