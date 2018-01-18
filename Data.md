@@ -49,7 +49,7 @@ Last, the data context and data provider must be registered as dependencies.
 
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
 
-NOTE: The data context and provider should be invoked after logging configuration and before eventing configuration.  
+**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
 ```csharp
 using Microsoft.AspNetCore.Hosting;
 using Nano.App;
