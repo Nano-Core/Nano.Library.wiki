@@ -1,9 +1,10 @@
 Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
 
-* [[Data Context]]
-* [[Data Provider]]
-* [[Data Configure]]
-* [[Data Dependencies]]
+Implementing and configuring data management is covered by the following:
+* [Data Context](data#data-context)
+* [Data Provider](data#data-provider)
+* [Data Configuration](data#data-configuration)
+* [Data Dependencies](data#data-dependencies)
 
 
 ### Data Context
@@ -49,7 +50,7 @@ Nano currently supports the following three provider types
 * ```InMemoryProvider```
 * ```SqlServerProvider```
 
-### Data Configure
+### Data Configuration
 Last, the data context and data provider must be registered as dependencies.  
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
  
@@ -80,7 +81,12 @@ namespace Org
 ```
 
 ### Data Dependencies
-When configuring the data dependencies, the following interfaces is registered in the ```IServiceCollection```.
-* DbContext
-* BaseDbContext
-* DefaultDbContext
+When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+* ```Nano.Data.DataOptions```
+* ```Nano.Data.BaseDbContext```
+* ```Nano.Data.Interfaces.IDataProvider```
+* ```Nano.Services.Interfaces.IService```
+* ```Nano.Services.Interfaces.IServiceSpatial```
+* ```Nano.Services.Data.DefaultDbContext```
+
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies) 
