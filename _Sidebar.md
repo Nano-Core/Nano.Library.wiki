@@ -13,7 +13,7 @@
   * **[Data](configuration-data)**
   * **[Logging](configuration-logging)**
   * **[Eventing](configuration-eventing)**
-* [[Data]]
+* **[[Data]]**
 * [[Logging]]
 * [[Eventing]]
 * [[Models]]
