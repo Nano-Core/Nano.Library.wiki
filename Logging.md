@@ -11,6 +11,8 @@ Nano currently supports the following provider types:
 Last, the logging provider must be registered as a dependency.  
 
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```SerilogProvider``` as logging provider.  
+
+**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
 ```csharp
 using Microsoft.AspNetCore.Hosting;
 using Nano.App;
