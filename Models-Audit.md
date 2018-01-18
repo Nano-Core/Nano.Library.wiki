@@ -3,7 +3,8 @@ By enabling ```UseAudit``` in appsettings data section, audit tracking is enable
 
 Two additional tables are created in the database, for storing the audit log. 
 * ```__EFAudit```
-* ```__EFAuditProperties```
+* ```__EFAuditProperties```  
+
 The tables are created even when ```UseAudit``` is disabled, but will remain empty. This is to be able to switch at a later time, without having to worry about database migrations.   
 
 The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
