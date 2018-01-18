@@ -18,7 +18,7 @@ Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minim
 
 ### Config Section
 The ```Logging``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed.  
+Default values listed, except for ```Sinks``` and ```LogLevelOverrides``` which both defaults to empty array.
 ```json
 {
   "Logging": {
