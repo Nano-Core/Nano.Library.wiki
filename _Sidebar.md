@@ -24,6 +24,7 @@
   * **[Operations](services-operations)**
 * [[Controllers]]
   * [[Routing]]
+  * [Publish Event](controllers-eventing)
   * [[Query Criteria]]
 * [[Views]]
 * [[Api]]
