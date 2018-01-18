@@ -14,8 +14,9 @@ The current version of the application.
 Used with swagger-gen documentation.  
 
 **```License```**:  
-* **```Name```**: The name of the license. Used with swagger-gen documentation.  
-* **```Url```**: Reference to the license of the application. Used with swagger-gen documentation.  
+Used with swagger-gen documentation.  
+* **```Name```**: The name of the license.   
+* **```Url```**: Reference to the license of the application.  
 
 **```Hosting```**  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
