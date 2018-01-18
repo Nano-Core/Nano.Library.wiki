@@ -1,7 +1,6 @@
 The ```BaseService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
 
-The method samples shown below, are defined using the lowest denominating generic type constraint.  
-See [[Models]] for further details.  
+The method samples shown below, are defined using the lowest denominating generic type constraint. See [[Models]] for further details.  
 
 ### Get  
 Finds the entity with the provided unique key.  
