@@ -1,4 +1,3 @@
-#### Audit / Transaction Log
 By enabling ```UseAudit``` in appsettings data section, audit tracking is enabled for all entities deriving from ```IEntity```. 
 
 Two additional tables are created in the database, for storing the audit log. 
