@@ -82,4 +82,4 @@ When configuring the data dependencies, the following interfaces are registered 
 * ```Nano.Services.Interfaces.IServiceSpatial```
 * ```Nano.Services.Data.DefaultDbContext```
 
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies) 
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
