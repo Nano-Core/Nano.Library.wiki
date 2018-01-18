@@ -33,8 +33,11 @@ Updates the provided entity.
 Updates the provided array of entities.  
 ```void UpdateMany<IEntityUpdatable>(entities);```  
 
-Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
-```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
+Updates the entities satisfying the provided criteria, and updates all entities with the property values of the provided update entity.  
+```void UpdateMany<IEntityUpdatable>(criteria, update);```  
+
+Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided update entity.  
+```void UpdateMany<IEntityUpdatable>(selectExpr, update);```  
 
 ### Add or Update
 Adds or updates the provided entity.  
@@ -49,6 +52,9 @@ Deletes the provided entity.
 
 Deletes the provided array of entities.  
 ```void DeleteMany<IEntityDeletable>(entities);```  
+
+Deletes all the entities satisfying the provided criteria.  
+```void DeleteMany<IEntityDeletable>(criteria);```  
 
 Deletes all the entities satisfying the provided expression.  
 ```void DeleteMany<IEntityDeletable>(expression);```  
