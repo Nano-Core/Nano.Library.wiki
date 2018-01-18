@@ -5,7 +5,7 @@
 ##### [[The Library]]
 * **[[Application]]**
   * **[Start Up](application-start-up)**
-  * **[Entry Point](application-build-and-run)**
+  * **[Build And Run](application-build-and-run)**
   * **[Configure App](application-configure-app)**
   * **[Injecting Providers](application-injecting-providers)**
   * **[Registered Middleware](application-registered-middleware)**
