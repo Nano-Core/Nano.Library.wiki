@@ -6,7 +6,7 @@ Simply, follow the step-by-step guide below.
 3. [Logging](quick-guide#3-logging)
 4. [Data](quick-guide#4-data)
 5. [Eventing](quick-guide#5-eventing)
-6. [Models](quick-guide#2-models)
+6. [Models](quick-guide#6-models)
 7. [Controllers](quick-guide#7-controllers)
 8. [Done](quick-guide#8-done)
 
