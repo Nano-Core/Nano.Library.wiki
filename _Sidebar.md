@@ -19,7 +19,7 @@
   * **[[Eventing]]**
 * [[Models]]
   * [Mappings](models-mappings)
-* [[Services]]
+* **[[Services]]**
 * [[Controllers]]
   * [[Routing]]
   * [[Query Criteria]]
