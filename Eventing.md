@@ -33,3 +33,13 @@ IEventHandler implementations should not be placed in any shared assembly used b
 
 
 ### Event Handlers
+
+
+
+
+
+#### Nano Dependencies
+* ```Nano.Eventing.EventingOptions```
+* ```Nano.Eventing.Interfaces.IEventing```
+* ```Nano.Eventing.Interfaces.IEventingProvider```
+* ```Nano.Eventing.Interfaces.IEventingHandler<>```
