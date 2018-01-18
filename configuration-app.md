@@ -17,10 +17,9 @@ Default values listed.  Only value that should be specified is ```Name```, which
       ]
     },
     "Hosting": {
-      "Root": "api"
+      "Root": "api",
       "Ports": [
-        80, 
-        5000
+        80
       ]
     }
   }
