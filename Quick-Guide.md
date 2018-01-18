@@ -1,16 +1,16 @@
 Getting started with Nano is easy.  
 Simply, follow the step-by-step guide below.  
 
+### Overview (Index)
 1. [Solution](quick-guide#1-solution)
 2. [Application](quick-guide#2-application)
-3. [Logging](quick-guide#3-logging)
-4. [Data](quick-guide#4-data)
-5. [Eventing](quick-guide#5-eventing)
-6. [Models](quick-guide#6-models)
-7. [Controllers](quick-guide#7-controllers)
-8. [Done](quick-guide#8-done)
-
-
+3. [Configuration](quick-guide#3-configuration)
+4. [Logging](quick-guide#4-logging)
+5. [Data](quick-guide#5-data)
+6. [Eventing](quick-guide#6-eventing)
+7. [Models](quick-guide#7-models)
+8. [Controllers](quick-guide#8-controllers)
+9. [Done](quick-guide#9-done)
 
 ### 1. Solution
 1.1 &nbsp; Create a solution.  
@@ -58,13 +58,14 @@ Simply, follow the step-by-step guide below.
       }
   }
   ```  
-2.3 &nbsp; Last, open ```appsettings.json``` and replace it's contents with the following.  
+### 3. Configuration
+3.1 &nbsp; Last, open ```appsettings.json``` and replace it's contents with the following.  
 Alter the values accordingly, see [Configuration](Configuration) for details about the variables and their impact. Also, don't forget to alter any environment override files.  
 
 See default ```appsettings.json``` [**here**](App-Settings).  
 
-### 3. Logging
-3.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```ILoggingProvider```. In this case the Serilog provider is used.
+### 4. Logging
+4.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```ILoggingProvider```. In this case the Serilog provider is used.
 
   ```csharp
   DefaultApplication
@@ -77,8 +78,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Run();
   ```
 
-### 4. Data
-4.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
+### 5. Data
+5.1 &nbsp; Add a new class, and derive from ```DefaultDbContext```, which implements ```DbContext``` from Entity Framework, as shown below.   
   
   ```csharp
   using System;
@@ -101,7 +102,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-4.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```MyDbContext```. In this case the MySQL provider is used alongside the data context.
+5.2 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IDataProvider``` and ```MyDbContext```. In this case the MySQL provider is used alongside the data context.
 
   ```csharp
   DefaultApplication
@@ -114,8 +115,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Build()
       .Run();
   ```
-### 5. Eventing
-5.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
+### 6. Eventing
+6.1 &nbsp; Modify, the ```Main()``` method in ```program.cs```, by adding a dependency registration for the ```IEventingProvider```. In this case ```EasyNetQProvider``` is used.  
 
   ```csharp
   DefaultApplication
@@ -129,7 +130,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       .Build()
       .Run();
   ```
-5.2 &nbsp; Create a class for the exchange.  
+6.2 &nbsp; Create a class for the exchange.  
 
   ```csharp 
   namespace Org.Service.Models.Events
@@ -141,12 +142,12 @@ See default ```appsettings.json``` [**here**](App-Settings).
   }
   ```
 
-5.3 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
+6.3 &nbsp; Publishing the event can be done from anywhere within the controller actions. The ```IEventing``` interface is injected into controller constructors.   
 
   ```csharp
   this.Eventing.Publish(@event);
   ```
-5.4 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
+6.4 &nbsp; Subscribing to the event is done by creating a class implementing the ```IEventHandler``` interface, as shown below.  
 
   ```csharp
   using System;
@@ -175,8 +176,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-### 6. Models
-6.1 &nbsp; Create Model.  
+### 7. Models
+7.1 &nbsp; Create Model.  
 
   ```csharp 
   using System.ComponentModel.DataAnnotations;
@@ -192,7 +193,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-6.2 &nbsp; Create Model Mapping.  
+7.2 &nbsp; Create Model Mapping.  
 
   ```csharp 
   using System;
@@ -216,7 +217,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-6.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` method of the ```MyDbContext```, as shown below.  
+7.3 &nbsp; Add ```MyEntity``` and ```MyEntityMapping``` to the ```OnModelCreating(...)``` method of the ```MyDbContext```, as shown below.  
 
   ```csharp
   protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -227,10 +228,10 @@ See default ```appsettings.json``` [**here**](App-Settings).
           .AddMapping<MyEntity, MyEntityMapping>()
   }
   ```
-6.4 &nbsp; Add more properties, entities and mappings.  
+7.4 &nbsp; Add more properties, entities and mappings.  
 
-### 7. Controllers
-7.1 &nbsp; Create Query Criteria.  
+### 8. Controllers
+8.1 &nbsp; Create Query Criteria.  
 
   ```csharp 
   using DynamicExpression;
@@ -254,7 +255,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
 ```
-7.2 &nbsp; Create Controller.  
+8.2 &nbsp; Create Controller.  
 
   ```csharp 
   using Microsoft.Extensions.Logging;
@@ -274,8 +275,8 @@ See default ```appsettings.json``` [**here**](App-Settings).
       }
   }
   ```
-7.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
+8.3 &nbsp; Add more criterias, controllers and actions. Optionally, override base class methods for extended functionality or add additional actions as needed.
 
-### 8. Done
-8.1 &nbsp; The implementation is complete.  
-8.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
+### 9. Done
+9.1 &nbsp; The implementation is complete.  
+9.2 &nbsp; See full Nano solution implementation, with docker-compose, [here](https://github.com/Nano-Services/Nano/tree/master/NanoCore.Example)
