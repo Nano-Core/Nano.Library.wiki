@@ -49,15 +49,6 @@ Default values listed.
         "da-DK",
         "en-US"
       ]
-    },
-    "Documentation": {
-      "Name": null,
-      "Terms": null,
-      "Description": null,
-      "License": {
-        "Name": null,
-        "Url": null
-      }
     }
   }
 }
