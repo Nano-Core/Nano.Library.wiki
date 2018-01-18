@@ -33,5 +33,7 @@ Many application parts belonging to both Nano and to various third-party service
 * Mvc Query Criteria Model Binder Provider, ```QueryModelBinderProvider```. Model binding for ```Query<TCriteria>```.
 * Additional application parts, services, components and assembly defined dependencies.  
 
-For a full list of supported services, see [Appendix: Supported Features](supported-features) and [Appendix: Injected Dependencies](injected-dependencies) 
+For a full list of supported services, see 
+* [Appendix: Supported Features](supported-features) 
+* [Appendix: Injected Dependencies](injected-dependencies) 
 
