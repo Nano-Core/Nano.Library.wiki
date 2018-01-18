@@ -1,6 +1,5 @@
 Nano registers logging dependencies for the logging provider, and all logging is achieved through the registered interfaces ```ILogger``` and ```ILogger<T>```.  
 
-
 ### Logging Provider
 Next, choose an implementation of ```ILoggingProvider```.  
 The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
