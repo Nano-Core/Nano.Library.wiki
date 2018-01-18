@@ -10,7 +10,6 @@ The following interfaces are registered in Nano, and available for injection thr
 * ```Nano.Logging.Interfaces.ILoggingProvider```
 * ```Nano.Eventing.EventingOptions```
 * ```Nano.Eventing.Interfaces.IEventing```
-* ```Nano.Eventing.Interfaces.IEventing```
 * ```Nano.Eventing.Interfaces.IEventingProvider```
 * ```Nano.Eventing.Interfaces.IEventingHandler<>```
 * ```Nano.Services.Interfaces.IService```
