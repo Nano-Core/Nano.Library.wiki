@@ -6,20 +6,18 @@ The section of the configuration is loaded into and instance of ```DataOptions``
 The ```Logging``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed, except for ```Sinks``` and ```LogLevelOverrides``` which both defaults to empty array.
 ```json
-{
-  "Logging": {
-    "LogLevel": "Information",
-    "Sinks": [
-      "Console"
-    ],
-    "LogLevelOverrides": 
-    [
-        {
-          "Namespace": "System",
-          "LogLevel": "Debug"
-        }
-      ]
-  }
+"Logging": {
+  "LogLevel": "Information",
+  "Sinks": [
+    "Console"
+  ],
+  "LogLevelOverrides": 
+  [
+      {
+        "Namespace": "System",
+        "LogLevel": "Debug"
+      }
+    ]
 }
 ```
 **```LogLevel```**  
