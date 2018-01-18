@@ -1,15 +1,27 @@
-This section defines the behavior of data storage in the application. Default values listed, except for ```ConnectionString``` that shows a template. Any valid connection-string is accepted.
+The ```Data``` section of the configuration is loaded into and instance of ```DataOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
+
+### Variables
+This section defines the behavior of data storage in the application.  
+
+**```BatchSize```**  
+The number of rows returned by data provider in each package.  
+
+**```UseAudit```**  
+Enables or disables the use of audit transaction log.  
+
+**```UseMemoryCache```**  
+Enables or disables the use of distributed memory cache.  
+
+**```UseSoftDeletetion```**  
+Enables or disables soft deletion.  
+When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```(.  
+
+**```ConnectionString```**  
+The connection-string used to establish a connection to the data provider.  
+A template for a connection-string is shown in the sample below. Any valid connection-string may be used.  
 
 ### Config Section
-
-**BatchSize**: The number of rows returned by data provider in each package.  
-**UseAudit**: Enables or disables the use of audit transaction log.  
-**UseMemoryCache**: Enables or disables the use of distributed memory cache.  
-**UseSoftDeletetion**: Enables or disables soft deletion (entities are marked ```IsActive = false```.  
-**ConnectionString**: The connection-string used to establish a connection to the data provider.  
-
-### Config Section
-The ```App``` section of the ```appsettings.json``` configuration file is shown below.  
+The ```Data``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
 ```json
 {
@@ -18,7 +30,7 @@ Default values listed.
     "UseAudit": true,
     "UseMemoryCache": true,
     "UseSoftDeletetion": true, 
-    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
+    "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
   },
 }
 ```
