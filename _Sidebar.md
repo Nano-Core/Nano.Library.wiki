@@ -17,7 +17,7 @@
 * [[Logging]]
 * [[Eventing]]
 * [[Models]]
-  * [[Mappings]]
+  * [Mappings](models-mappings)
 * [[Services]]
   * [Data](Services#data)
   * [Eventing](Services#eventing)
