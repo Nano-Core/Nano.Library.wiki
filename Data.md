@@ -1,15 +1,22 @@
-Nano uses Entity Framework Core for object-relation mapping and data context interaction.  
+Nano uses ```EntityFrameworkCore``` 
+
+for managing data in the application.  
+
+
+data context for the applicationmodel mapping and .  
+
 Following invoking the ```ConfigureApp()``` method, dependencies for the data provider and data context must be registered, unless no data storage is required by the application.  
 
 
 #### Data Context
+First, implement a data context class deriving from ```DefaultDbContext```, as shown below.  
 ```csharp
 using System;
 using Microsoft.EntityFrameworkCore;
 using Nano.Data.Models.Mappings.Extensions;
 using Nano.Services.Data;
   
-namespace Org.Service.Data
+namespace Org.Data
 {
     public class MyDbContext : DefaultDbContext
     {
@@ -20,10 +27,15 @@ namespace Org.Service.Data
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
+
+            // model mappings...
         }
     }
 }
 ```
+No more than the above is required.  
+Later model implementations will be mapped to tables, and properties to columns, in the database.
+
 #### Dependency Injection
 ```csharp
 .ConfigureServices(x =>
