@@ -2,7 +2,7 @@ This ```Eventing``` section defines the behavior of eventing (message queueing) 
 
 The section of the configuration is loaded into and instance of ```EventingOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Config Section
+### Eventing Section
 The ```Eventing``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
 ```json
