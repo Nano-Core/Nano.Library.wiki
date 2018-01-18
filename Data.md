@@ -43,7 +43,7 @@ namespace Org.Data
 
 ### Data Provider
 Next, choose an implementation of ```IDataProvider```.  
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provoder.  
+The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provider implementation.  
 
 Nano currently supports the following three provider types
 * ```MySqlProvider```
