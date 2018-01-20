@@ -26,7 +26,7 @@
 * [[Controllers]]
   * [[Routing]]
   * [Eventing](controllers-eventing)
-  * [[Localization]]controllers-localization)
+  * [Localization](controllers-localization)
   * [[Query Criteria]]
 * [[Views]]
 * [[Api]]
