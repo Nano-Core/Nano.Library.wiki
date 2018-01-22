@@ -25,6 +25,7 @@
   * **[Operations](services-operations)**
 * [[Controllers]]
   * [[Routing]]
+  * [[Documentation]]
   * [Eventing](controllers-eventing)
   * [Localization](controllers-localization)
   * [[Query Criteria]]
