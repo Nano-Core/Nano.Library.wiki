@@ -20,7 +20,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Api Client - Adds api client (rpc) dependencies.
 * Api Versioning - Adds versioning, using request header.
 * Api Documentation - Swagger, Swashbuckle.
-* Cross-Origin Resource Sharing (CORS) - All policies allowed.
+* Http Cross-Origin Resource Sharing (CORS) - All policies allowed.
 * Http Session - Adds session state.
 * Http Static Files - Static web files.
 * Http Localization - Requests and views.
