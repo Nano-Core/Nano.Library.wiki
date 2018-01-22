@@ -19,7 +19,7 @@
   * **[[Eventing]]**
 * [[Models]]
   * [Audit](models-audit)
-  * [Mappings](models-mappings)
+  * [Data Mappings](models-mappings)
   * [Eventing Annotation](models-eventing-annotation)
 * **[[Services]]**
   * **[Operations](services-operations)**
