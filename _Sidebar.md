@@ -28,6 +28,7 @@
   * [[Documentation]]
   * [Eventing](controllers-eventing)
   * [Localization](controllers-localization)
+  * [Error Handling](controllers-error-handling)
   * [[Query Criteria]]
 * [[Views]]
 * [[Api]]
