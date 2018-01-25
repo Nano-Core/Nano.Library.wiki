@@ -2,22 +2,22 @@ The recommended structure for the solution is shown below.
 
 Org.Service
 * Controllers
-  * MyController.cs
+  * ```MyController.cs```
 * Data
   * Mappings
-    * MyEntityMapping.cs
+    * ```MyEntityMapping.cs```
   * Migrations
-    * Initial.cs
-  * MyDbContext.cs
+    * ```Initial.cs```
+  * ```MyDbContext.cs```
 * Eventing
-  * MyCreatedHandler.cs
-* appsettings.json
-* Program.cs
-* MyApplication.cs
+  * ```MyCreatedHandler.cs```
+* ```appsettings.{environment}.json```
+* ```Program.cs```
+* ```MyApplication.cs```
 
 Org.Service.Models
 * Criterias
-  * MyeQueryCriteria.cs
+  * ```MyeQueryCriteria.cs```
 * Events
-  * MyCreatedEvent.cs
-* MyEntity.cs
+  * ```MyCreatedEvent.cs```
+* ```MyEntity.cs```
