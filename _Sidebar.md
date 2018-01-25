@@ -3,7 +3,7 @@
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
 #### [[The Library]]
-* [[Solution Structure]]
+* **[[Solution]]**
 * **[[Application]]**
   * **[Start Up](application-start-up)**
   * **[Build & Run](application-build-and-run)**
