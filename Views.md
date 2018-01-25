@@ -6,4 +6,4 @@ Currently, the included ```HomeController``` in Nano, embeds two views.
 
 
 ### Localization
-Localization is enabled for all cultures defined in ````AppOptions```, and the engine will search localized views for all supported languages. If no language is specified, the default culture will be applied.
+Localization is enabled for all cultures defined in ```AppOptions```, and the engine will search localized views for all supported languages. If no language is specified, the default culture will be applied.
