@@ -1,4 +1,5 @@
 The solution structure is rather simple, when using Nano.  
+
 Having a separate project for models, criteria and events, can be beneficial when other services needs to interact or exchange messages. It's completely viable to choose a different structure, as Nano isn't dependent on any specific structure.  
 
 ### Solution Structure
