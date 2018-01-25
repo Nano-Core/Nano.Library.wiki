@@ -24,3 +24,4 @@ It's recommended to follow the solution structure as shown below.
 * ```appsettings.{environment}.json```
 * ```Program.cs```
 * ```MyApplication.cs```
+* Views
