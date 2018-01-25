@@ -21,7 +21,7 @@ It's recommended to follow the solution structure as shown below.
   * ```MyDbContext.cs```
 * Eventing
   * ```MyCreatedHandler.cs```
+* Views
 * ```appsettings.{environment}.json```
 * ```Program.cs```
 * ```MyApplication.cs```
-* Views
