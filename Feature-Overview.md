@@ -6,7 +6,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Logging - Logging provider and output sink.
 * Eventing - Message queuing. Publish / subscribe topology. 
 
-#### Application (Nano)
+#### Abstractions and Interfaces
 * Application - Startup class, ```startup.cs```. Derive from ```DefaultApplication```.
 * Controllers - Application http endpoints, annotated model state validation. Derive from ```DefaultController```.
 * Services - Generic service interface interacting with the data context. Unit-of-work pattern, scoped transaction, annotated event publication.
@@ -15,7 +15,7 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Models Mappings - The mappings of models and their properties to the data context. Derive from ```DefaultEntityMapping```.
 * Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.  
 
-#### Supported Aspects
+#### Supported Features and Aspects
 * Api Client - Adds api client (rpc) dependencies.
 * Api Versioning - Adds versioning, using request header.
 * Api Documentation - Swagger, Swashbuckle.
