@@ -8,7 +8,7 @@
   * **[Start Up](application-start-up)**
   * **[Build & Run](application-build-and-run)**
   * **[Configure App](application-configure-app)**
-  * **[Providers Dependencies](application-injecting-providers)**
+  * **[Injecting Providers](application-injecting-providers)**
 * **[[Configuration]]**
   * **[App](configuration-app)**
   * **[Data](configuration-data)**
