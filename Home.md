@@ -5,6 +5,6 @@ It's recommended to begin implementing a simple service, by following **[The Qui
 Continue on, to **[The Library Section](The-Library)**, and in-turn familiarize yourself with the different aspects of Nano, get a more comprehensive understanding. Learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano.  
 
 Last, **[The Appendix](Appendix)** can be used to reference specific aspects or supported facets.  
-
-**Something you don't understand? Don't hesitate to ask.**  
-Providing meaningful documentation, that accurately covers and explains the possibilities of Nano is of high priority. Should you notice any inconsistencies or are you experiencing any difficulties in understanding the content or using the library, don't hesitate to ask or report an issue.  
+<br /><br />
+#### Something you don't understand? Don't hesitate to ask.  
+Providing meaningful documentation, that accurately covers and explains the possibilities of Nano is of high priority. Should you notice any inconsistencies or are you experiencing any difficulties in understanding the content or using the library, don't hesitate to ask or report an issue.
