@@ -23,6 +23,7 @@ Many application parts belonging to both Nano and to various third-party service
 * Response Compression (gzip), ```.AddGzipCompression()``` and ```.UseResponseCompression()```.
 * Exception Handling, ```.AddHttpExceptionHandlingMiddleware()```.
 * Http Forward Headers, ```.UseForwardedHeaders()```.
+* Http Cross-Origin Resource Sharing (CORS), ```.AddCors()```.
 * Http Context Logging , ```.AddHttpContextLoggingMiddleware()```.
 * Http Request Identifier, ```.AddHttpRequestIdentifierMiddleware()```.
 * Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```.  
