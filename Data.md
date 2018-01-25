@@ -98,3 +98,6 @@ https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/
 #### Caching
 Distributed Memory Cache
 L2 Cache
+
+#### Import
+```DataImportAttribute(Uri)``` 
