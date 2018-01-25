@@ -5,7 +5,7 @@ It's recommended to follow **[The Quick Guide](Quick-Guide)**, and it shouldn't 
 For a simple Nano template, check out this solution
 **[Sample Application](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
 
-#### Table of Contents
+### Table of Contents
 * **[[Home]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
