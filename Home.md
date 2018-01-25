@@ -1,11 +1,6 @@
-Welcome to our Wiki.  
-In these pages you will find documentation, guides and examples to assist in comprehending and consuming Nano.  
+In these pages you will find documentation, guides and examples to help you use Nano.  
 
-##### Dont hesitate to ask...
+It's recommended to begin implementing a simple service, by following [The Quick Guide](Quick-Guide). It shouldn't take long to get the first service deployed. Continue on, to [The Library Section](The-Library), and in-turn familiarize yourself with the different aspects of Nano, get a more comprehensive understanding. Learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano. Lasgt, [The Appendix](Appendix) can be used to reference specific aspects or supported facets.  
+
+**Something you don't understand? Don't hesitate to ask.**  
 Providing meaningful documentation, that accurately covers and explains the possibilities of Nano is of high priority. Should you notice any inconsistencies or are you experiencing any difficulties in understanding the content or using the library, don't hesitate to ask or report an issue.  
-
-##### Recommended reading...
-We recommend, starting out by implementing a simple Nano-Service. Follow our [Quick Guide](Quick-Guide).  
-Continue on to _The Library_ section, and get familiarized with the inner-workings of Nano. Achieve an in-depths understanding of the aspects of Nano, and learn how to extend, override and inherit from base abstractions and default implementations.  
-
-Use the [Appendix](Appendix) to lookup specific aspects and supported facets of Nano.  
