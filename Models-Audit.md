@@ -24,7 +24,4 @@ Auditting is by default enabled for all Nano entities, but are saved asynchronou
 * State (AuditEntryState)
 * StateName (string)
 * Properties (array)
-
-* EntityId (string)
 * RequestId (string)
-* IpAddress (string)
