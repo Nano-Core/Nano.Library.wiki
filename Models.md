@@ -2,6 +2,12 @@ Models, also referred to as entities, are data points in the application. They a
 
 Depicted below, is a diagram showing the structure of Nano object model, from which application models can be derived and defined. Throughout the next sections, the key aspects of models in Nano is thoroughly explained. As always, when building the data model, emphasize on mapping the in-real-life objects as closely as possible, in the application. Remember, the system has to reflect the business, and not the business conforming to the system.  
 
+
+
+
+
+
+
 ### Model Interfaces
 Diagram of the interfaces and abstractions.
 
