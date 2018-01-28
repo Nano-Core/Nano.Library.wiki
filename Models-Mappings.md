@@ -14,3 +14,13 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
     }
 }
 ```
+And for the sake of clarity, the overridden  ```OnModelCreating(builder)``` method snippet is shown below, as well.
+```csharp
+protected override void OnModelCreating(ModelBuilder builder)
+{
+    base.OnModelCreating(builder);
+
+    builder
+        .AddMapping<MyEntity, MyEntityMapping>();
+}
+```
