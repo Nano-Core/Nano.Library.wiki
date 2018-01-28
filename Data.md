@@ -24,11 +24,12 @@ namespace Org.Data
             : base(options)
         {  }
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        protected override void OnModelCreating(ModelBuilder builder)
         {
-            base.OnModelCreating(modelBuilder);
+            base.OnModelCreating(builder);
 
-            // model mappings...
+            builder
+                .AddMapping<MyEntity, MyEntityMapping>();
         }
     }
 }
