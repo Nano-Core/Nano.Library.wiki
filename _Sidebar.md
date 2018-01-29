@@ -1,9 +1,9 @@
 #### [[Home]]
 * **[[Getting Started]]**
+* **[[Solution]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
 #### [[The Library]]
-* **[[Solution]]**
 * **[[Application]]**
 * **[[Configuration]]**
 * **[[Providers]]**
