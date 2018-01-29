@@ -152,3 +152,5 @@ The snippet below, shows how each different provider type is registered and conf
 })
 ```
 For a full list of supported providers, see [Appendix: Supported Providers](supported-providers).
+
+***
