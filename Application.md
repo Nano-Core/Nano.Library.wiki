@@ -1,7 +1,5 @@
 The application part, involves defining, building and executing the ```WebHost``` running the application.  
 
-*** 
-
 #### Table of Contents
 * **[Summary](application#summary)**
 * **[App Config](application#app-config)**
@@ -17,6 +15,8 @@ The interface ```IApplication``` defines an application, registered as singleton
 The class ```BaseApplication``` is a base abstract implementation of ```IApplication```. Most importantly, it contains a static method ```ConfigureApp<TApplication>()```, that initializes all providers and dependencies required. The ```appsettings``` configuration file allows for control the registered services and their behavior. More about that later...  
 
 The ```DefaultApplication``` derives directly from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic parameter type. It has concrete implementations of all members from ```IApplication``` / ```BaseApplication<TApplication>```.  
+
+*** 
 
 ### App Config
 The ```App``` section of the configuration defines the hosting, environment and application aspects. The section is loaded into and instance of ```AppOptions```, and added as singleton dependency in the ```IServiceCollection``` during application startup, and may be injected throughout the application.
@@ -73,11 +73,7 @@ The cultures supported by the application for requests and user-interface.
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
 
-
-
-
-
-
+*** 
 
 ### App Start-Up
 An application implementation, is essential the same as the ```startup.cs``` implementation.  
@@ -102,6 +98,8 @@ namespace Org
 }
 ```
 That's all.
+
+*** 
 
 ### Host Build and Run
 Next, the entry point of the application.  
@@ -133,6 +131,8 @@ The method ```ConfigureApp<TApplication>()``` is responsible for defining hostin
 A ```WebHostBuilder``` is returned, having dependencies registered and services configured, based on the configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
 
 At this point the application is defined, built and running.
+
+*** 
 
 ### Registering Providers
 To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
