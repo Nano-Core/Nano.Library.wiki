@@ -1,18 +1,20 @@
 Nano registers logging dependencies for the logging provider, and all logging is achieved through the registered interfaces ```ILogger``` and ```ILogger<T>```.  
 
-### Logging Provider
-Next, choose an implementation of ```ILoggingProvider```.  
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
+#### Table of Contents
+* **[Summary](logging#summary)**
+* **[Config](logging#config)**
 
-Nano currently supports the following provider types:
-* ```SerilogProvider```
+*** 
 
-### Config section
+### Summary
+
+*** 
+
+### Config
 This ```Logging``` section defines the behavior and severity of logging in the application.  
 
 The section of the configuration is loaded into and instance of ```DataOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Logging Section
 The ```Logging``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed, except for ```Sinks``` and ```LogLevelOverrides``` which both defaults to empty array.
 ```json
@@ -42,6 +44,16 @@ Only ```Console``` is currently supported.
 Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
 * **```Namespace```** The namespace.  
 * **```LogLevel```**  the log-level override for the namespace.  
+
+
+### Logging Provider
+Next, choose an implementation of ```ILoggingProvider```.  
+The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
+
+Nano currently supports the following provider types:
+* ```SerilogProvider```
+
+*** 
 
 ### Logging Configuration
 Last, the logging provider must be registered as a dependency.  
@@ -74,6 +86,8 @@ namespace Org
 }
 ```
 
+*** 
+
 ### Logging Dependencies
 When configuring the logging dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
 * ```Nano.Logging.LoggingOptions```
@@ -83,3 +97,5 @@ When configuring the logging dependencies, the following interfaces are register
 * ```Nano.Logging.Interfaces.ILoggingProvider```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
+
+*** 
