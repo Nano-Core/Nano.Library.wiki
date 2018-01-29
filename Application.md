@@ -1,5 +1,7 @@
 The application part, involves defining, building and executing the ```WebHost``` running the application.  
 
+*** 
+
 #### Table of Contents
 * **[Summary](application#summary)**
 * **[App Config](application#app-config)**
