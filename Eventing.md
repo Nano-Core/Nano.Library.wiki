@@ -2,12 +2,21 @@ Nano supports different ways of publishing and subscribing to events.
 
 Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published and well as consumed.  
 
-### Eventing Section
+#### Table of Contents
+* **[Summary](eventing#summary)**
+* **[Config](eventing#config)**
+
+*** 
+
+### Summary
+
+*** 
+
+### Config
 This ```Eventing``` section defines the behavior of eventing (message queueing) in the application.  
 
 The section of the configuration is loaded into and instance of ```EventingOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
 
-### Eventing Section
 The ```Eventing``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
 ```json
@@ -48,6 +57,8 @@ The connection timeout.
 The number of seconds between application sending heartbeat to eventing provider.  
 A value of zero means disabled.  
 
+*** 
+
 ### Eventing Provider
 Next, choose an implementation of ```IEventingProvider```.  
 The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the eventing provider implementation.  
@@ -55,6 +66,8 @@ The interface contains a single method ```Configure(...)```, responsible for bui
 Nano currently supports the following provider types:
 * ```EasyNetQProvider```
 * ```GooglePubSubProvider```
+
+*** 
 
 ### Eventing Configuration
 Last, the eventing provider must be registered as a dependency.  
@@ -87,6 +100,8 @@ namespace Org
 }
 ```
 
+*** 
+
 ### Eventing Dependencies
 When configuring the eventing dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
 * ```Nano.Eventing.EventingOptions```
@@ -96,5 +111,9 @@ When configuring the eventing dependencies, the following interfaces are registe
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
 
+*** 
+
 ### Null Eventing
 By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation.  
+
+*** 
