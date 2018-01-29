@@ -1,7 +1,7 @@
 Getting started with Nano is easy.  
 Simply, follow the step-by-step guide below.  
 
-### Overview (Index)
+#### Table of Contents
 1. [Solution](quick-guide#1-solution)
 2. [Application](quick-guide#2-application)
 3. [Configuration](quick-guide#3-configuration)
