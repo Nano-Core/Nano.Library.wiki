@@ -1,5 +1,4 @@
 #### [[Home]]
-* **[[Solution]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
 #### [[The Library]]
