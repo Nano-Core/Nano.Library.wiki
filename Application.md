@@ -7,6 +7,8 @@ The application part, involves defining, building and executing the ```WebHost``
 * **[Host Build and Run](application#host-build-and-run)**
 * **[Registering Providers](application#registering-providers)**
 
+*** 
+
 ### Summary
 The interface ```IApplication``` defines an application, registered as singleton dependency when building the ```WebHost```.  
 
