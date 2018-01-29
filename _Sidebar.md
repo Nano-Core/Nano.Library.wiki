@@ -17,6 +17,7 @@
 * **[[Services]]**
   * **[Operations](services-operations)**
 * [[Controllers]]
+  * [[Api]]
   * [[Routing]]
   * [[Documentation]]
   * [Eventing](controllers-eventing)
@@ -24,7 +25,6 @@
   * [Error Handling](controllers-error-handling)
   * [[Query Criteria]]
 * [[Views]]
-* [[Api]]
 #### **[[Appendix]]**
 * **[[App Settings]]**
 * **[[Supported Providers]]**
