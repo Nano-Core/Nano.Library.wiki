@@ -1,5 +1,4 @@
 #### [[Home]]
-* **[[Getting Started]]**
 * **[[Solution]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
