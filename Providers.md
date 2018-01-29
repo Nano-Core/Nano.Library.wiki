@@ -13,6 +13,7 @@ Even though a provider may be omitted in the application, it's rarely the prefer
 
 The behavior and configuration of providers is defined in sections in ```appsettings.json``` file. Their dependencies are registered when building the application, and initialized when the applications starts up.  
 
+*** 
 
 ### Provider Order!
 Be aware, that the order that the provider dependencies are registered and initialized matter!  
@@ -49,6 +50,8 @@ namespace Org
 }
 ```
 
+*** 
+
 ### Registering Providers
 To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
 * Data
@@ -68,3 +71,4 @@ The snippet below, shows how each different provider type is registered and conf
 ```
 For a full list of supported providers, see [Appendix: Supported Providers](supported-providers).
 
+***
