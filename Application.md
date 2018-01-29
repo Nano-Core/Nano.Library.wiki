@@ -5,7 +5,7 @@ The application part, involves defining, building and executing the ```WebHost``
 * **[Config](application#config)**
 * **[Start-Up](application#start-up)**
 * **[Build and Run](application#build-and-run)**
-* **[Injected Services](application#injected -services)**
+* **[Injected Services](application#injected-services)**
 * **[Registering Providers](application#registering-providers)**
 
 *** 
