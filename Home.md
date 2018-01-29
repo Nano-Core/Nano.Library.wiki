@@ -1,6 +1,6 @@
 Welcome to Nano Wiki.  
 
-These pages covers documentation, guides and examples to assist in comprehending and using Nano.  
+These pages covers documentation, guides and examples to assist comprehending and using Nano.  
 
 It's recommended to start out by following **[The Quick Guide](Quick-Guide)** implementing a simple service, to get familiarized with the various aspects of Nano. Optionally, check out this **[Sample Application](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
 
