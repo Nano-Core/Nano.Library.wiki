@@ -5,7 +5,7 @@
 * **[[Feature Overview]]**
 #### [[The Library]]
 * **[[Application]]**
-* **[[Config]]**
+* **[[Configuration]]**
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
