@@ -6,10 +6,10 @@
 * **[[Solution]]**
 * **[[Application]]**
 * **[[Configuration]]**
-* **[[Data]]**
-* **[[Logging]]**
-* **[[Eventing]]**
 * **[[Providers]]**
+  * **[[Data]]**
+  * **[[Logging]]**
+  * **[[Eventing]]**
 * **[[Models]]**
   * **[Audit](models-audit)**
   * **[Data Mappings](models-mappings)**
