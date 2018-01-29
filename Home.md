@@ -4,8 +4,6 @@ These pages features documentation, guides and examples to assist in comprehendi
 
 It's recommended to start out by following **[The Quick Guide](Quick-Guide)** implementing a simple service, to get familiarized with the various aspects of Nano. Optionally, check out this **[Sample Application](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
 
-A simple template, can be found **[here](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
-
 Next, continue reading the library **[The Library](The-Library)** section, for a more comprehensive understanding, and learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano.  
 
 Last, use the **[The Appendix](Appendix)** to reference specific areas or facets or Nano.  
