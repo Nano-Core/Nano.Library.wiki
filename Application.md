@@ -1,4 +1,4 @@
-The application part, involves defining, building and executing the ```WebHost```.  
+The application part, involves defining, building and executing the ```WebHost``` running the application.  
 
 The interface ```IApplication``` defines an application, registered as singleton dependency when building the ```WebHost```.  
 
