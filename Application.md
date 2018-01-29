@@ -2,9 +2,10 @@ The application part, involves defining, building and executing the ```WebHost``
 
 #### Table of Contents
 * **[Summary](application#summary)**
-* **[App Config](application#app-config)**
-* **[App Start-Up](application#app-start-up)**
-* **[Host Build and Run](application#host-build-and-run)**
+* **[Config](application#config)**
+* **[Start-Up](application#start-up)**
+* **[Build and Run](application#build-and-run)**
+* **[Injected Services](application#services)**
 * **[Registering Providers](application#registering-providers)**
 
 *** 
@@ -18,7 +19,7 @@ The ```DefaultApplication``` derives directly from ```BaseApplication<IConfigura
 
 *** 
 
-### App Config
+### Config
 The ```App``` section of the configuration defines the hosting, environment and application aspects. The section is loaded into and instance of ```AppOptions```, and added as singleton dependency in the ```IServiceCollection``` during application startup, and may be injected throughout the application.
 
 The ```App``` section of the ```appsettings.json``` configuration file is shown below.  
@@ -75,7 +76,7 @@ The cultures supported by the application for requests and user-interface.
 
 *** 
 
-### App Start-Up
+### Start-Up
 An application implementation, is essential the same as the ```startup.cs``` implementation.  
 
 It's recommended to derive the implementation from ```DefaultApplication```, and optionally override methods as needed for further dependency injections and setup. It's recommended to use the application implementation shown below, and instead invoke ```ConfigureServices(...)``` on the ```WebHostBuilder``` in ```Program.Main()``` for additional registrations.  
@@ -101,7 +102,7 @@ That's all.
 
 *** 
 
-### Host Build and Run
+### Build and Run
 Next, the entry point of the application.  
 Replace the contents of the ```program.cs``` file, with the following.
 ```csharp
@@ -131,6 +132,58 @@ The method ```ConfigureApp<TApplication>()``` is responsible for defining hostin
 A ```WebHostBuilder``` is returned, having dependencies registered and services configured, based on the configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
 
 At this point the application is defined, built and running.
+
+*** 
+
+###Injected Services
+The ```ConfigureApp<TApplication>()``` method configures the hosting, environment, services and so on.  
+
+Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
+
+
+### Hosting and Environment 
+Other hosting, environment and configuration related services are configured as shown below.
+* Using kestrel, ```.UseKestrel()```
+* Setting content root, ```.UseContentRoot(path)```
+* Setting environment, ```.UseEnvironment(environment)```
+* Registering configuration instance, ```.UseConfiguration(configuration)```
+* Registering url's, ```.UseUrls(urls)```
+* Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
+* Enabling capture startup errors, ```.CaptureStartupErrors(true)```
+
+
+
+### Service Dependencies
+Many application parts belonging to both Nano and to various third-party service providers, gets injected and configured when the application is being defined and built.  
+* Api Client (rpc), ```.AddApi()```.
+* Session Management, ```.AddSession()```.
+* Version Management, ```.AddVersioning()```.
+* Documentation Generation (Swagger), ```.AddDocumentation()```.
+* Static Files, ```.UseStaticFiles()```.
+* Response Compression (gzip), ```.AddGzipCompression()``` and ```.UseResponseCompression()```.
+* Exception Handling, ```.AddHttpExceptionHandlingMiddleware()```.
+* Http Forward Headers, ```.UseForwardedHeaders()```.
+* Http Cross-Origin Resource Sharing (CORS), ```.AddCors()```.
+* Http Context Logging , ```.AddHttpContextLoggingMiddleware()```.
+* Http Request Identifier, ```.AddHttpRequestIdentifierMiddleware()```.
+* Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```.  
+  Supported formats: ```json``` - ```html``` - ```xml``` - ```text```.
+* Http Request / Response Localization, ```.UseRequestLocalization()```, ```.AddLocalization()```.
+* Mvc Route Mapping (default), ```.MapRoute(...)``` - ```/{controller=Home}/{action=Index}/{id?}```.
+* Mvc Entity Identity Json Serializer, ```DefaultEntityContractResolver```.
+* Mvc Query Criteria Model Binder Provider, ```QueryModelBinderProvider```. Model binding for ```Query<TCriteria>```.
+* Additional application parts, services, components and assembly defined dependencies.  
+
+For a full list of supported services, see 
+* [Appendix: Supported Features](supported-features) 
+* [Appendix: Injected Dependencies](injected-dependencies) 
+
+
+
+
+
+
+
 
 *** 
 
