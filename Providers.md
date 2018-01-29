@@ -1,7 +1,18 @@
 Providers are what you can call _almost required_ dependencies.  
+
+#### Table of Contents
+* **[Summary](providers#summary)**
+* **[Provider Order](providers#provider-order)**
+* **[Registering Providers](providers#registering-providers)**
+
+*** 
+
+### Summary
+Providers are what you can call _almost required_ dependencies.  
 Even though a provider may be omitted in the application, it's rarely the preferred approach, and not recommended. 
 
 The behavior and configuration of providers is defined in sections in ```appsettings.json``` file. Their dependencies are registered when building the application, and initialized when the applications starts up.  
+
 
 ### Provider Order!
 Be aware, that the order that the provider dependencies are registered and initialized matter!  
@@ -37,7 +48,6 @@ namespace Org
     }
 }
 ```
-
 
 ### Registering Providers
 To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
