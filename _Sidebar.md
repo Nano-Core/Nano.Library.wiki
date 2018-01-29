@@ -25,6 +25,7 @@
   * [[Query Criteria]]
 * [[Views]]
 #### **[[Appendix]]**
+* **[[Solution]]**
 * **[[App Settings]]**
 * **[[Supported Providers]]**
 * **[[Injected Dependencies]]**
