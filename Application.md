@@ -4,4 +4,60 @@ The interface ```IApplication``` defines an application, registered as singleton
 
 The class ```BaseApplication``` is a base abstract implementation of ```IApplication```. Most importantly, it contains a static method ```ConfigureApp<TApplication>()```, that initializes all providers and dependencies required. The ```appsettings``` configuration file allows for control the registered services and their behavior. More about that later...  
 
-The ```DefaultApplication``` derives directly from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic parameter type. It has concrete implementations of all members from ```IApplication``` / ```BaseApplication<TApplication>```.
+The ```DefaultApplication``` derives directly from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic parameter type. It has concrete implementations of all members from ```IApplication``` / ```BaseApplication<TApplication>```.  
+
+### Start-Up
+An application implementation, is essential the same as the ```startup.cs``` implementation.  
+
+It's recommended to derive the implementation from ```DefaultApplication```, and optionally override methods as needed for further dependency injections and setup. It's recommended to use the application implementation shown below, and instead invoke ```ConfigureServices(...)``` on the ```WebHostBuilder``` in ```Program.Main()``` for additional registrations.  
+
+The file location of the startup class, must be in the executing assembly, why nether the ```BaseApplication``` nor ```DefaultApplication``` can be used directly, and inherited implementation is required.
+```csharp
+using Microsoft.Extensions.Configuration;
+using Nano.App;
+
+namespace Org
+{
+    public class MyApplication : DefaultApplication 
+    { 
+        public MyApplication(IConfiguration configuration)
+            : base(configuration)
+        {
+
+        }
+    }
+}
+```
+That's all.
+
+### Build and Run
+Next, the entry point of the application.  
+Replace the contents of the ```program.cs``` file, with the following.
+```csharp
+using Microsoft.AspNetCore.Hosting;
+using Nano.App;
+
+namespace Org
+{
+    public class Program
+    {
+        public static void Main()
+        {
+            DefaultApplication
+                .ConfigureApp<MyApplication>()
+                .ConfigureServices(x =>
+                {
+                    // Register Providers...
+                })
+                .Build()
+                .Run();
+        }
+    }
+}
+```
+The method ```ConfigureApp<TApplication>()``` is responsible for defining hosting, environment, application, services, dependencies and so on. It's not recommended to bypass it!  
+
+A ```WebHostBuilder``` is returned, having dependencies registered and services configured, based on the configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
+
+At this point the application is defined, built and running.
+
