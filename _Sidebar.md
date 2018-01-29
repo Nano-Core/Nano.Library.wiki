@@ -6,10 +6,6 @@
 * **[[Solution]]**
 * **[[Application]]**
 * **[[Configuration]]**
-  * **[App](configuration-app)**
-  * **[Data](configuration-data)**
-  * **[Logging](configuration-logging)**
-  * **[Eventing](configuration-eventing)**
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
