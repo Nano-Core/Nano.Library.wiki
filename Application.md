@@ -135,7 +135,7 @@ At this point the application is defined, built and running.
 
 *** 
 
-###Injected Services
+### Injected Services
 The ```ConfigureApp<TApplication>()``` method configures the hosting, environment, services and so on.  
 
 Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
