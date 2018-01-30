@@ -2,8 +2,8 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Eventing Provider](#eventing-provider)
-* [Publish Event](#publish-event)
-* [Subscribe Event](#Subscribe-event)
+* [Publishing Event](#publishing-event)
+* [Subscription Handler](#subscription-handler)
 * [Dependency Injection](#dependency-injection)
 
 *** 
@@ -73,7 +73,7 @@ For a full list of supported dependencies, see [Appendix: Injected Dependencies]
 
 *** 
 
-### Publish Event
+### Publishing Event
 An event can be published from anywhere within the application.  
 
 Nano controllers has the ```IEventing``` dependency injected, and publishing from one of it's actions is recommended. Either override an existing inherited action or implement a new one.  
@@ -92,7 +92,7 @@ By default, ```IEventing``` resolves to ```NullEventing```, which as the name in
 
 ***
 
-### Subscribe Event
+### Subscription Handler
 Subscribing to an event requires an event handler implementation.  
 
 Implementing the interface ```IEventingHandler<TEvent>``` ensures that the event handler is registered during startup, and the subscription is configured to listen for incoming events. The method ```CallbackAsync(...)``` is invoked for evert event received.  
