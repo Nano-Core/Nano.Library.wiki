@@ -1,6 +1,4 @@
-Models represents data points in the application.   
-
-#### Table of Contents
+### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
 * [Data Mappings](#data-mappings)
