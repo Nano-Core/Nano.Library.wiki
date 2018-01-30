@@ -33,13 +33,18 @@ The ```appsettings.{environment}.json``` contains the configurational informatio
 
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is serialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-The ```App``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed.  
+The ```App``` section of the configuration file, is shown below. Default values listed.  
 ```json
 "App": {
   "Name": "Application",
-  "Summary": null,
+  "Description": null,
   "Version": "1.0.0",
+  "TermsOfService": null, 
+  "Contact": {
+    "Name": null,
+    "Email": null,
+    "Url": null
+  },
   "License": {
     "Name": null,
     "Url": null
