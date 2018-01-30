@@ -2,23 +2,34 @@ Nano supports different ways of publishing and subscribing to events.
 
 Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published and well as consumed.  
 
+
+
+Nano implements the normal .Net Core logging interfaces.  
+
 #### Table of Contents
-* **[Summary](eventing#summary)**
-* **[Config](eventing#config)**
+* [Summary](#summary)
+* [Configuration](#configuration)
+* [Logging Provider](#logging-provider)
+* [Dependency Injection](#dependency-injection)
+* [Null Eventing](#null-eventing)
 
 *** 
 
 ### Summary
+Nano registers the interfaces ```ILogger``` and ```ILogger<T>``` during application startup. 
+
+The ```ILoggingProvider``` is registered during startup, and the implementing type defines the logging provider used in the application.  
 
 *** 
 
-### Config
-This ```Eventing``` section defines the behavior of eventing (message queueing) in the application.  
+### Configuration
+The ```Eventing``` section of the configuration defines the behavior of eventing (message queuing) in the application.  
 
-The section of the configuration is loaded into and instance of ```EventingOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
+The section is serialized into an instance of ```EventingOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-The ```Eventing``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed.  
+See [Appendix - App Settings - Eventing](app-settings-eventing) for details about the section and the meaning of the variables.  
+
+##### Eventing Section
 ```json
 "Eventing": {
   "Host": null,
@@ -33,54 +44,31 @@ Default values listed.
   "Heartbeat": 0
 }
 ```
-
-*** 
+ 
+***
 
 ### Eventing Provider
-Next, choose an implementation of ```IEventingProvider```.  
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the eventing provider implementation.  
+Nano provides several eventing providers (and more added on request), so usually there is no need to implement a custom data provider for your application.  
 
-Nano currently supports the following provider types:
-* ```EasyNetQProvider```
-* ```GooglePubSubProvider```
+Eventing providers implements the interface ```IEventingProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the eventing provider.  
+
+The eventing providers currently supported by Nano, can be referenced in the [Appendix - Supported Providers](supported-providers).  
 
 *** 
 
-### Eventing Configuration
-Last, the eventing provider must be registered as a dependency.  
+### Dependency Injection
+The eventing provider must be registered as dependencies.
+Invoke the method ```.AddEventing<TProvider>();```, using the eventing provider implementation as generic type parameters.
 
-The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```EasyNetQProvider``` as eventing provider.  
-
-**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
+##### Sample Implementation
 ```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-using Nano.App.Extensions;
-using Nano.Eventing.Providers.EasyNetQ;
-
-namespace Org
+.ConfigureServices(x =>
 {
-    public class Program
-    {
-        public static void Main()
-        {
-            BaseApplication
-                .ConfigureApp<MyApplication>()
-                .ConfigureServices(x =>
-                {
-                    x.AddEventing<EasyNetQProvider>();
-                })
-                .Build()
-                .Run();
-        }
-    }
-}
+    x.AddEventing<EasyNetQProvider>();
+})
 ```
 
-*** 
-
-### Eventing Dependencies
-When configuring the eventing dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+##### Injected Dependencies
 * ```Nano.Eventing.EventingOptions```
 * ```Nano.Eventing.Interfaces.IEventing```
 * ```Nano.Eventing.Interfaces.IEventingProvider```
@@ -93,4 +81,4 @@ For a full list of supported dependencies, see [Appendix: Injected Dependencies]
 ### Null Eventing
 By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation.  
 
-*** 
+***
