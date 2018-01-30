@@ -41,6 +41,13 @@ Adds the provided entity.
 Adds the provided array of entities.  
 ```void AddManyAsync<IEntityCreatable>(entities);```  
 
+#### Add or Update Operations
+Adds or updates the provided entity.  
+```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);```  
+
+Adds or updates the provided array of entities.  
+```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);```  
+
 #### Update Operations
 Updates the provided entity.  
 ```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
@@ -53,13 +60,6 @@ Updates the entities satisfying the provided criteria, and updates all entities 
 
 Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
 ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);```  
-
-#### Add or Update Operations
-Adds or updates the provided entity.  
-```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);```  
-
-Adds or updates the provided array of entities.  
-```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);```  
 
 #### Delete Operations
 Deletes the provided entity.  
