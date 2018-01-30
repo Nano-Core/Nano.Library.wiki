@@ -1,3 +1,6 @@
+Data section of ```appsettings.json```.
+
+### Section
 ```json
 "App": {
   "Name": "Application",
@@ -29,6 +32,7 @@
 
 ***
 
+### Variables
 **```Name```**  
 The name of the application.  
 Used with swagger-gen documentation.  
