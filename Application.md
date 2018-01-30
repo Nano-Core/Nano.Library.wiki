@@ -16,6 +16,9 @@ The following topics covers applications.
 ### Summary
 A few abstractions and interfaces are used to control an application.  
 
+![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
+
+
 The interface ```IApplication``` defines an application, registered as singleton dependency when building the ```WebHost```.  
 
 The class ```BaseApplication``` is a base abstract implementation of ```IApplication```. Most importantly, it contains a static method ```ConfigureApp<TApplication>()```, that initializes all providers and dependencies required. The ```appsettings``` configuration file allows for control the registered services and their behavior. More about that later...  
