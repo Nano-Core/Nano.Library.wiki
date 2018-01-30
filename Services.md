@@ -3,6 +3,7 @@
 * [Operations](#operations)
   * [Get](#get-operations) 
   * [Add](#add-operations) 
+  * [Add or Update](#add-or-update-operations) 
   * [Update](#update-operations) 
   * [Delete](#delete-operations) 
 
@@ -58,7 +59,7 @@ Updates the entities satisfying the provided criteria, and updates all entities 
 Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
 ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);```  
 
-#### Add or Update
+#### Add or Update Operations
 Adds or updates the provided entity.  
 ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);```  
 
