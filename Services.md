@@ -11,12 +11,12 @@ The ```IService``` interface contains methods for getting, querying, adding, upd
 
 The ```DefaultService``` derives from ```BaseService<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
 
-The services acts as repositories and follow the ```UnitOfWork``` pattern.  
+The services follow the ```UnitOfWork``` pattern.  
 
 ### Operations
 The ```BaseService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
 
-The method samples shown below, are defined using the lowest denominating generic type constraint. See [[Models]] for further details.  
+The methods defined on the interface ```IService```, has different generic type constraints for the models. 
 
 ### Get  
 Finds the entity with the provided unique key.  
