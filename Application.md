@@ -108,9 +108,9 @@ The cultures supported by the application for requests and user-interface.
 *** 
 
 ### Start-Up
-The application implementation in nano, is essentially the ```startup.cs``` class.  
+The application implementation in nano, is essentially the ```startup.cs``` class of .Net Core.  
 
-The ```DefaultApplication``` implementation is the default startup class, and normally no reason for deriving your own implementation. It's recommended to use the ```DefaultApplication```, and configure any custom requirements 
+The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and configure any custom requirements, within the ```.ConfigureServices(...) method of the ```WebHostBuilder```, as explained in the next chapter **[Build and Run](application#build-and-run)**
 
 It's recommended to derive the implementation from ```DefaultApplication```, and optionally override methods as needed for further dependency injections and setup. It's recommended to use the application implementation shown below, and instead invoke ```ConfigureServices(...)``` on the ```WebHostBuilder``` in ```Program.Main()``` for additional registrations.  
 
