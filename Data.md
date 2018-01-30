@@ -6,9 +6,8 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Configuration](#configuration)**
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
-* **[Dependency Injection](#data-dependency-injection)**
 * **[Data Model Mappings](#data-model-mappings)**
-* **[Data Dependencies](#data-dependencies)**
+* **[Dependency Injection](#data-dependency-injection)**
 
 *** 
 
@@ -20,6 +19,8 @@ The ```IDataProvider``` is registered during startup, and the implementing type 
 The ```DbContext``` of Entity Framework is used in Nano, by the inheriting abstract class ```BaseDbContext```. Furthermore, the class ```DefaultDbContext``` derives from ```BaseDbContext```, and your custom data context implementation should derive from that. Both Nano data context implementations, overrides certain aspects of Entity Framework, in order to  extends it's functionality and to circumvent missing features.  
 
 Besides the above, the data context and the data provider must be initialized during application startup, and models mapped to corresponding data mapping implementations.  
+
+When starting the application, the database of the data context will be (if enabled). Additionally, any pending migrations will in-turn be applied to the database.  
 
 ***
 
@@ -112,10 +113,7 @@ Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data c
 })
 ```
 
-### Injected Dependencies
-When running the application, Nano will create the database (if enabled) of the data context, should it not already have been created. Additionally, any pending migrations will in-turn be applied to the database.  
-
-The following interfaces are available for dependency injection.
+##### Injected Dependencies
 * ```Nano.Data.DataOptions```
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.Interfaces.IDataProvider```
