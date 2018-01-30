@@ -16,6 +16,6 @@
 * [[Api]]
 #### Appendix
 * **[[Glossary]]**
-* **[[App Settings]]**
+* **[Appsettings.json](app-settings)**
 * **[[Supported Providers]]**
 * **[[Injected Dependencies]]**
