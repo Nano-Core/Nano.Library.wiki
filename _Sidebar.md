@@ -26,7 +26,7 @@
 * [[Views]]
 #### **[[Appendix]]**
 * **[[Appsettings.json]]**
-  * **[Data](app-settings-data)**
+  * **[Data Section](Appsettings.json-data)**
   * **[Data](app-settings-data)**
   * **[Data](app-settings-data)**
 
