@@ -1,63 +1,13 @@
-The default ```appsettings.json```.  
-If no values are specified the values shown here will be used as default values when the application configuration is initialized.  
+The application configuration file, ```appsettings.{environment}.json```.  
+The values of all variables is shown with default values.  
 
-#### Default appsettings.json
-```json
-{
-  "App": {
-    "Name": null,
-    "Version": "1.0.0",
-    "Description": null,
-    "TermsUrl": null,
-    "LicenseUrl": null,
-    "Cultures": {
-      "Default": "en-US",
-      "Supported": [
-        "da-DK",
-        "en-US"
-      ]
-    },
-    "Hosting": {
-      "Path": "api",
-      "Ports": [ 80, 5000 ]
-    }
-  },
-  "Data": {
-    "BatchSize": "25",
-    "UseMemoryCache": true,
-    "ConnectionString": "Server=mysql;Database=myDb;Uid=myUser;Pwd=myPassword"
-  },
-  "Logging": {
-    "LogLevel": "Debug",
-    "Sinks": [
-      "Console"
-    ],
-    "LogLevelOverrides": [
-      {
-        "Namespace": "System",
-        "LogLevel": "Warning"
-      }
-    ]
-  },
-  "Eventing": {
-    "Host": "rabbitmq",
-    "VHost": "/",
-    "Port": 5672,
-    "AuthenticationCredential": {
-      "Username": "myUser",
-      "Password": "myPassword"
-    },
-    "UseSsl": false,
-    "Timeout": 30,
-    "Heartbeat": 10
-  }
-}
-```
+#### Table of Contents
+* **[App Section](#app-section)**
+* **[Data Section](#data-section)**
+* **[Logging Section](#logging-section)**
+* **[Eventing Section](#eventing-section)**
 
-
-
-
-##### App Section
+### App Section
 ```json
 "App": {
   "Name": "Application",
@@ -86,8 +36,6 @@ If no values are specified the values shown here will be used as default values 
   }
 }
 ```
-
-##### App Variables
 **```Name```**  
 The name of the application.  
 Used with swagger-gen documentation.  
@@ -127,22 +75,26 @@ The cultures supported by the application for requests and user-interface.
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
 
-
-
-
-
+### Data Section
 ```json
 "Data": {
   "BatchSize": "25",
+  "BulkBatchSize": "500",
+  "BulkBatchDelay": "1000",
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseSoftDeletetion": true, 
-  "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
+  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
-
 **```BatchSize```**  
 The number of rows returned by data provider in each package.  
+
+**```BulkBatchSize```**  
+The number of rows executed in each batch of a bulk operation.
+
+**```BulkBatchDelay```**  
+The delay between batches of a bulk operation.  
 
 **```UseAudit```**  
 Enables or disables the use of audit transaction log.  
@@ -158,4 +110,6 @@ When invoking methods for deleting entities, instead of actually remove the data
 The connection-string used to establish a connection to the data provider.  
 A template for a connection-string is shown in the sample below. Any valid connection-string may be used.  
 
+### Logging Section
 
+### Eventing Section
