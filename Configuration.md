@@ -1,5 +1,7 @@
 ### Table of Contents
 * [Summary](#summary)
+* [Registration](#registration)
+* [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
 
 ***
@@ -11,13 +13,24 @@ It's divided into four sections - App, Data, Logging and Eventing. An object mod
 
 The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
 
-Variables may be overridden, by the use of command-line arguments or environmental variables, using the same path|name. 
-The order is as follows:
-* App Settings
-* Command-Line Arguments
-* Environmental Variables
-
 Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).
+
+***
+
+### Registration
+When initializing the application, the```IConfiguration``` interface is registered as a dependency, as well as all object models for all Nano configuration sections.  
+
+***
+
+### Override Variables
+Configuration variables from ```appsettings.json``` may be overridden.  
+
+This can be accomplished by parsing command-line arguments or setting environmental variables, having the same path|name as the corresponding variable in the file.  
+
+The order of which the different ways of specifying configuration variables is traversed. The later overrides the former.
+1. App Settings
+2. Command-Line Arguments
+3. Environmental Variables
 
 ***
 
