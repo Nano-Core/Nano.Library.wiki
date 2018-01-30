@@ -6,7 +6,7 @@
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
-* [Transaction Log (Audit)](#Transaction-Log-Audit)
+* [Transaction Log (Audit)](#transaction-log-audit)
 *** 
 
 ### Summary
