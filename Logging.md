@@ -62,10 +62,10 @@ Invoke the method .AddLogging<TProvider>(), using the logging provider implement
 })
 ```
 ##### Injected Dependencies
-* ```Nano.Logging.LoggingOptions```
 * ```Microsoft.Extensions.Logging.ILogger```
 * ```Microsoft.Extensions.Logging.ILogger<>```
 * ```Microsoft.Extensions.Logging.ILoggerFactory```
+* ```Nano.Logging.LoggingOptions```
 * ```Nano.Logging.Interfaces.ILoggingProvider```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
