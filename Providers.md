@@ -1,9 +1,9 @@
 Providers are what you can call _almost required_ dependencies.  
 
 #### Table of Contents
-* **[Summary](providers#summary)**
-* **[Provider Order](providers#provider-order)**
-* **[Registering Providers](providers#registering-providers)**
+* [Summary](providers#summary)
+* [Provider Order](providers#provider-order)
+* [Registering Providers](providers#registering-providers)
 
 *** 
 
