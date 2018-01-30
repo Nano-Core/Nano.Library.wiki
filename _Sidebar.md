@@ -13,7 +13,7 @@
 * **[[Services]]**
 * [[Controllers]]
 * **[[Views]]**
-* [[Api]]
+* **[[Api]]**
 #### Appendix
 * **[[Glossary]]**
 * **[Appsettings.json](app-settings)**
