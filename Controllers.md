@@ -1,3 +1,24 @@
+### Table of Contents
+* [Summary](#summary)
+* [Home Controller](#home-controller)
+* [Model Controller](#model-controller)
+* [Documentation Generation](#documentation-generation)
+* [Summary](#summary)
+* [Summary](#summary)
+
+Request 
+- Localization
+- Deserialization
+- Model Validation
+
+Response
+- Error handling
+- Serialization
+
+
+*** 
+
+
 Nano controllers are groups of actions, accessible through http(s).  
 
 The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class implementation, is as shown defined by four generic type parameters. 
