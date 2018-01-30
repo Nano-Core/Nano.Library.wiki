@@ -1,7 +1,4 @@
-Data access management in Nano.  
-That includes database creation, transaction management and object-relation-mapping.
-
-#### Table of Contents
+### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Data Context](#data-context)
@@ -12,6 +9,9 @@ That includes database creation, transaction management and object-relation-mapp
 *** 
 
 ### Summary
+Data access management in Nano.  
+That includes database creation, transaction management and object-relation-mapping.  
+
 Nano uses Entity Framework Core for managing object relation mapping, and handling data contexts within the application.  The main parts of data in Nano, evolves around the data provider and the data context.  
 
 The ```IDataProvider``` is registered during startup, and the implementing type defines the data provider used in the application.  
