@@ -35,7 +35,9 @@ The order of which the different ways of specifying configuration variables is t
 ***
 
 ### Custom Sections
-Extending the configuration and adding custom sections, obtaining the same registration and behavior as the existing Nano sections, is straight forward. Nano provides the ```IServiceCollection``` extension method ```.AddOptions<TOption>(...)```, registering the dependency of a custom configuration section. The ```TOption``` generic type paramter, defines the object model, the section will be deserialized into.  
+Extending the configuration and adding custom sections, obtaining the same registration and behavior as the existing Nano sections, is straight forward.  
+
+Nano provides the ```IServiceCollection``` extension method ```.AddOptions<TOption>(...)```, registering the dependency of a custom configuration section. The ```TOption``` generic type paramter, defines the object model, the section will be deserialized into.  
 
 ##### Sample
 First, the object model.
