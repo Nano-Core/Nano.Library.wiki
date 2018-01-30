@@ -34,6 +34,8 @@ The ```appsettings.{environment}.json``` contains the configurational informatio
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is serialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 The ```App``` section of the configuration file, is shown below. Default values listed.  
+
+##### App Section
 ```json
 "App": {
   "Name": "Application",
@@ -62,17 +64,30 @@ The ```App``` section of the configuration file, is shown below. Default values 
   }
 }
 ```
+
+##### App Variables
 **```Name```**  
 The name of the application.  
 Used with swagger-gen documentation.  
 
-**```Summary```**:  
-A summary description of the application.  
+**```Description```**:  
+A description of the application.  
 Used with swagger-gen documentation.  
 
 **```Version```**  
 The current version of the application.  
 Used with swagger-gen documentation.  
+
+**```TermsOfService```**  
+The terms of service associated with the application.  
+Used with swagger-gen documentation.  
+
+**```Contact```**:  
+The contact information of the person or organization.  
+Used with swagger-gen documentation.  
+* **```Name```**: The contact name.
+* **```Email```**: The contact email address.
+* **```Url```**: The contact url (if any).
 
 **```License```**:  
 The license information associated with the application.  
