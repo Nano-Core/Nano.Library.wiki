@@ -1,8 +1,9 @@
+
 Nano registers logging dependencies for the logging provider, and all logging is achieved through the registered interfaces ```ILogger``` and ```ILogger<T>```.  
 
 #### Table of Contents
-* **[Summary](logging#summary)**
-* **[Config](logging#config)**
+* **[Summary](#summary)**
+* **[Configuration](#configuration)**
 
 *** 
 
@@ -10,13 +11,15 @@ Nano registers logging dependencies for the logging provider, and all logging is
 
 *** 
 
-### Config
+### Configuration
+The ```Logging``` section of the configuration defines the behavior related of logging.  
+The section is serialized into an instance of ```LoggingOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
+
+See **[Appendix - App Settings - Logging](app-settings-logging)** for details about the section and the meaning of the variables.  
+
 This ```Logging``` section defines the behavior and severity of logging in the application.  
 
-The section of the configuration is loaded into and instance of ```DataOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
-
-The ```Logging``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed, except for ```Sinks``` and ```LogLevelOverrides``` which both defaults to empty array.
+##### Logging Section
 ```json
 "Logging": {
   "LogLevel": "Information",
