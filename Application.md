@@ -1,9 +1,5 @@
 In Nano, an application refers to the part of defining, building and running a host process.  
 
-The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and executed. Nano simplifies registering common application dependencies, based on the supplied configuration.  
-
-The following topics covers applications.
-
 #### Table of Contents
 * [Summary](#summary)
 * [Config](#config)
@@ -14,8 +10,9 @@ The following topics covers applications.
 *** 
 
 ### Summary
-A few abstractions and interfaces are used to control an application.  
-This resembles the ```startup.cs``` class you would normally implement, but includes much more.
+The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and executed. Nano simplifies registering common application dependencies, based on the supplied configuration.  
+
+A few abstractions and interfaces are used to control an application. This resembles the ```startup.cs``` class you would normally implement, but includes much more.
 
 The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application.  
 
