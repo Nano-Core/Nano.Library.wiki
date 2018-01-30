@@ -1,6 +1,6 @@
 Nano supports different ways of publishing and subscribing to events.  
 
-Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published and well as consumed.  
+Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published, and consumed through subscriptions.  
 
 #### Table of Contents
 * [Summary](#summary)
