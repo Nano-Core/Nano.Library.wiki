@@ -131,14 +131,7 @@ public class MyEntity : DefaultEntity
 ***
 
 ### Audit / Transaction Log
-
-
-When enabling ```UseAudit```, all entities deriving from ```IEntity``` will be included in the audit trail.  
-
-Auditting is by default enabled for all Nano entities, but are saved asynchronously as background tasks when data context saves changes, and as a result doesn't impact the responsiveness of the application, but could increases server ressource usage slightly.
-
-
-
+When audit is enabled in the data section of the configuration, changes to all entities deriving from ```IEntity``` will be tracked. Auditting happens automatically and is executed asynchronously, to avoid impacting the response time.  
 
 Two additional tables are created in the database for audit data storage. 
 * ```__EFAudit```
@@ -147,7 +140,7 @@ The tables are created even when ```UseAudit``` is disabled, but they will remai
 
 The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus) project.
 
-##### Audit Propeties
+##### Object Model
 * AuditEntryID (int)
 * CreatedBy (string)
 * CreatedDate (string)
@@ -157,4 +150,5 @@ The audit implementation is based on the [EntityFramework Plus](https://github.c
 * StateName (string)
 * Properties (array)
 * RequestId (string)
+
 ***
