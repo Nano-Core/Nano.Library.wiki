@@ -10,7 +10,6 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * **[[Models]]**
-  * **[Audit](models-audit)**
 * **[[Services]]**
   * **[Operations](services-operations)**
 * [[Controllers]]
@@ -22,6 +21,7 @@
   * [Error Handling](controllers-error-handling)
   * [[Query Criteria]]
 * [[Views]]
+* **[Audit](models-audit)**
 #### **[[Appendix]]**
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
