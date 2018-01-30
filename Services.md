@@ -18,58 +18,58 @@ The ```BaseService<TContext>``` implementation contains various methods for gett
 
 The methods defined on the interface ```IService```, has different generic type constraints for the models. 
 
-#### Get
+#### Get Operations
 Finds the entity with the provided unique key.  
-```IEntity Get<IEntity>(key);```  
-
-Finds all entities satisfying the pagination and ordering of the query.  
-```IEnumerable<IEntity> GetAll<IEntity>(query);```  
+```IEntity GetAsync<IEntity>(key)```
 
 Finds all entities with a key in the provided keys array.  
-Method: ```IEnumerable<IEntity> GetMany<IEntity>(keys);```  
+```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);```  
 
 Finds all entities satisfying the expression.  
-```IEnumerable<IEntity> GetMany<IEntity>(expression);```  
+```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);```  
 
-Finds all entities satisfying the criteria, pagination and ordering of the queryCriteria.  
-```IEnumerable<IEntity> GetMany<IEntity, IQueryCriteria>(queryCriteria);```  
+Finds all entities satisfying the criteria, pagination and ordering of the query criteria.  
+```IEnumerable<IEntity> GetManyAsync<IEntity, IQueryCriteria>(queryCriteria);```  
 
-### Add  
+Finds all entities satisfying the pagination and ordering of the query.  
+```IEnumerable<IEntity> GetAllAsync<IEntity>(query);```  
+
+#### Add Operations
 Adds the provided entity.  
-```EntityCreatable Add<IEntityCreatable>(entity);```  
+```EntityCreatable AddAsync<IEntityCreatable>(entity);```  
 
 Adds the provided array of entities.  
-```void AddMany<IEntityCreatable>(entities);```  
+```void AddManyAsync<IEntityCreatable>(entities);```  
 
-### Update
+#### Update Operations
 Updates the provided entity.  
 ```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
 
 Updates the provided array of entities.  
-```void UpdateMany<IEntityUpdatable>(entities);```  
+```void UpdateManyAsync<IEntityUpdatable>(entities);```  
 
 Updates the entities satisfying the provided criteria, and updates all entities with the property values of the provided update entity.  
-```void UpdateMany<IEntityUpdatable>(criteria, update);```  
+```void UpdateManyAsync<IEntityUpdatable>(criteria, update);```  
 
 Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
-```void UpdateMany<IEntityUpdatable>(selectExpr, updateExpr);```  
+```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);```  
 
-### Add or Update
+#### Add or Update
 Adds or updates the provided entity.  
-```IEntityCreatableOrUpdatable AddOrUpdate<IEntityCreatableAndUpdatable>(entity);```  
+```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);```  
 
 Adds or updates the provided array of entities.  
-```void AddOrUpdateMany<IEntityCreatableAndUpdatable>(entities);```  
+```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);```  
 
-### Delete
+#### Delete Operations
 Deletes the provided entity.  
-```IEntityDeletableDelete<IEntityDeletable>(entity);```  
+```IEntityDeletableDeleteAsync<IEntityDeletable>(entity);```  
 
 Deletes the provided array of entities.  
-```void DeleteMany<IEntityDeletable>(entities);```  
+```void DeleteManyAsync<IEntityDeletable>(entities);```  
 
 Deletes all the entities satisfying the provided criteria.  
-```void DeleteMany<IEntityDeletable>(criteria);```  
+```void DeleteManyAsync<IEntityDeletable>(criteria);```  
 
 Deletes all the entities satisfying the provided expression.  
-```void DeleteMany<IEntityDeletable>(expression);```  
+```void DeleteManyAsync<IEntityDeletable>(expression);```  
