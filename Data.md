@@ -3,8 +3,8 @@
 * [Configuration](#configuration)
 * [Data Context](#data-context)
 * [Data Provider](#data-provider)
-* [Model Mappings](#model-mappings)
 * [Dependency Injection](#dependency-injection)
+* [Model Mappings](#model-mappings)
 
 *** 
 
