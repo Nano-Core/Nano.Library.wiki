@@ -1,10 +1,7 @@
 Nano features a lot of features, commonly required and used by applications.  
 This ranges from data context interface, logging, configuration, documentation, services, routing, versioning, controllers and much more. Below is a non-exhausted list of features covered by Nano.
 
-#### Providers
-* Data - Data storage provider and model to data context mapping.
-* Logging - Logging provider and output sink.
-* Eventing - Message queuing. Publish / subscribe topology. 
+
 
 #### Abstractions and Interfaces
 * Application - Startup class, ```startup.cs```. Derive from ```DefaultApplication```.
