@@ -12,12 +12,11 @@
 * **[[Models]]**
 * **[[Services]]**
 * [[Controllers]]
-  * [[Api]]
-  * [Eventing](controllers-eventing)
-  * [Error Handling](controllers-error-handling)
-  * [[Query Criteria]]
+* [[Api]]
 * [[Views]]
-* **[Audit](models-audit)**
+* [Audit](models-audit)
+* [Eventing](controllers-eventing)
+* [[Query Criteria]]
 #### **[[Appendix]]**
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
