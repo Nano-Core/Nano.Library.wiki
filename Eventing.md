@@ -4,7 +4,7 @@
 * [Eventing Provider](#eventing-provider)
 * [Eventing Registration](#eventing-registration)
 * [Publish Event](#publish-event)
-* [Subscription Handler](#subscription-handler)
+* [Subscription Event Handler](#subscription-event-handler)
 
 *** 
 
@@ -92,7 +92,7 @@ By default, ```IEventing``` resolves to ```NullEventing```, which as the name in
 
 ***
 
-### Subscription Handler
+### Subscription Event Handler
 Subscribing to an event requires an event handler implementation.  
 
 Implementing the interface ```IEventingHandler<TEvent>``` ensures that the event handler is registered during startup, and the subscription is configured to listen for incoming events. The method ```CallbackAsync(...)``` is invoked for evert event received.  
