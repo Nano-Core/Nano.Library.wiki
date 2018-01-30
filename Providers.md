@@ -35,7 +35,7 @@ _**BE AWARE**: The order of which the dependencies are registered is important. 
 
 *** 
 
-###Implementations
-The supported providers in Nano, can be referenced in the [The Appendix - Supported Providers](#)
+### Implementations
+The supported providers in Nano, can be referenced in the [The Appendix - Supported Providers](supported-providers)
 
 *** 
