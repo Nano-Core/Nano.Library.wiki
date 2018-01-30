@@ -1,35 +1,32 @@
 Getting started with Nano is easy.  
-Simply, follow the step-by-step guide below.  
+### Table of Contents
+1. [Solution](#1-solution)
+2. [Application](#2-application)
+3. [Configuration](#3-configuration)
+4. [Logging](#4-logging)
+5. [Data](#5-data)
+6. [Eventing](#6-eventing)
+7. [Models](#7-models)
+8. [Controllers](#8-controllers)
+9. [Done](#9-done)
 
-#### Table of Contents
-1. [Solution](quick-guide#1-solution)
-2. [Application](quick-guide#2-application)
-3. [Configuration](quick-guide#3-configuration)
-4. [Logging](quick-guide#4-logging)
-5. [Data](quick-guide#5-data)
-6. [Eventing](quick-guide#6-eventing)
-7. [Models](quick-guide#7-models)
-8. [Controllers](quick-guide#8-controllers)
-9. [Done](quick-guide#9-done)
+### 1. Solution
+1.1 &nbsp; Create a solution.  
+1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
+1.3 &nbsp; Optionally, add docker-compose project (recommended).  
+1.4 &nbsp; Add [NanoCore Nuget package](https://www.nuget.org/packages/NanoCore/) to the project.  
 
-
-
-
-
-
-The solution structure is rather simple, when using Nano.  
-Having a separate project for models, criteria and events, can be beneficial when other services needs to interact or exchange messages. It's completely viable to choose a different structure, as Nano isn't dependent on any specific structure.  
-
-### Solution Structure
+##### Solution Structure
 It's recommended to follow the solution structure as shown below.  
-#### Models (shared)
+
+Models (shared)  
 * Criterias
   * ```MyeQueryCriteria.cs```
 * Events
   * ```MyCreatedEvent.cs```
 * ```MyEntity.cs```
 
-#### Service (entry-point)
+Service (entry-point)  
 * Controllers
   * ```MyController.cs```
 * Data
@@ -48,16 +45,6 @@ It's recommended to follow the solution structure as shown below.
 
 
 
-
-
-
-
-
-### 1. Solution
-1.1 &nbsp; Create a solution.  
-1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
-1.3 &nbsp; Optionally, add docker-compose project (recommended).  
-1.4 &nbsp; Add [NanoCore Nuget package](https://www.nuget.org/packages/NanoCore/) to the project.  
 
 ### 2. Application
 2.1 &nbsp; Open ```Startup.cs```, and replace its contents with following.  
