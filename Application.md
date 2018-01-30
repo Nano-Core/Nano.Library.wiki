@@ -23,12 +23,16 @@ The abstract class ```BaseApplication```, implements ```IApplication```. Most im
 
 The ```DefaultApplication``` class derives from ```BaseApplication```. It's the concrete implementation of the application startup class.  
 
+##### Object Model Diagram
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
 
 *** 
 
 ### Config
-The ```App``` section of the configuration defines the hosting, environment and application aspects. The section is loaded into and instance of ```AppOptions```, and added as singleton dependency in the ```IServiceCollection``` during application startup, and may be injected throughout the application.
+The ```appsettings.{environment}.json``` contains the configurational information used by Nano, when initializing and building the application. Read more about **[The Configuration](Configuration)**.  
+
+The ```App``` section of the configuration defines behavior related to hosting, environment and application.  
+The section is serialized into the ```AppOptions``` class, and injected as dependency during startup, thus available for injection throughout the application.  
 
 The ```App``` section of the ```appsettings.json``` configuration file is shown below.  
 Default values listed.  
