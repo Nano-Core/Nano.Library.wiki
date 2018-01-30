@@ -42,6 +42,7 @@ See **[Appendix - App Settings - Data](app-settings-data)** for details about th
 
 ### Data Context
 Create the data context implementation, by deriving a class from ```DefaultDbContext```.  
+Later, associations between models and their mappings will be declared in the method ```OnModelCreating(...)```. Remember to invoke base class method!
 
 ##### Sample Implementation
 ```csharp
@@ -80,7 +81,7 @@ The data providers currently supported by Nano, can be referenced in the **[Appe
 ### Data Model Mappings
 The models in the application, needs to be mapped and known to the data context.  
 
-When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```builder.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
+When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
 
 The details about model mappings is covered in **[Model Data Mappings](models-mappings)**.  
 
