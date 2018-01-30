@@ -2,14 +2,10 @@ Nano supports different ways of publishing and subscribing to events.
 
 Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published and well as consumed.  
 
-
-
-Nano implements the normal .Net Core logging interfaces.  
-
 #### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
-* [Logging Provider](#logging-provider)
+* [Eventing Provider](#eventing-provider)
 * [Dependency Injection](#dependency-injection)
 * [Null Eventing](#null-eventing)
 
