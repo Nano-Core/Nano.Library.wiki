@@ -23,7 +23,7 @@ The number of rows returned by data provider in each package.
 The number of rows executed in each batch of a bulk operation.
 
 **```BulkBatchDelay```**  
-The delay in miliseconds between batches of a bulk operation.  
+The delay in milliseconds between batches of a bulk operation.  
 
 **```UseAudit```**  
 Enables or disables the use of audit transaction log.  
