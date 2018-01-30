@@ -115,7 +115,7 @@ namespace Org
         public static void Main()
         {
             BaseApplication
-                .ConfigureApp<MyApplication>()
+                .ConfigureApp()
                 .ConfigureServices(x =>
                 {
                     // Additional dependencies...
@@ -130,18 +130,9 @@ namespace Org
 *** 
 
 ### Injected Services
-The ```ConfigureApp<TApplication>()``` method configures the hosting, environment, services and so on.  
+When building the ```WebHost```, dependencies related to hosting is configured and initialized. This evolves around defining the hosting process, registering urls, managing environments, and so on.  
 
-Frist, an instance of ```IConfiguration``` is created, registering the configuration from ```appsettings.{environment}.json```, from environment variables or from command-line arguments (```params string[] args```). The created instance is associated with the ```WebHostBuilder```.  
-
-
-For a full list of supported services, see 
-* [Appendix: Supported Features](supported-features) 
-* [Appendix: Injected Dependencies](injected-dependencies) 
-
-
-Hosting and Environment 
-Other hosting, environment and configuration related services are configured as shown below.
+Nano configures the following, when building the ```WebHost```
 * Using kestrel, ```.UseKestrel()```
 * Setting content root, ```.UseContentRoot(path)```
 * Setting environment, ```.UseEnvironment(environment)```
@@ -149,26 +140,12 @@ Other hosting, environment and configuration related services are configured as 
 * Registering url's, ```.UseUrls(urls)```
 * Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
+ 
+Additionally, Nano initializes and configures common application dependencies, for services like session, versioning, documentation, exception handling, localization, routing, serialization, data access, logging, and much more. See [[Application Aspects]] for details.
 
-Service Dependencies
-Many application parts belonging to both Nano and to various third-party service providers, gets injected and configured when the application is being defined and built.  
-* Api Client (rpc), ```.AddApi()```.
-* Session Management, ```.AddSession()```.
-* Version Management, ```.AddVersioning()```.
-* Documentation Generation (Swagger), ```.AddDocumentation()```.
-* Static Files, ```.UseStaticFiles()```.
-* Response Compression (gzip), ```.AddGzipCompression()``` and ```.UseResponseCompression()```.
-* Exception Handling, ```.AddHttpExceptionHandlingMiddleware()```.
-* Http Forward Headers, ```.UseForwardedHeaders()```.
-* Http Cross-Origin Resource Sharing (CORS), ```.AddCors()```.
-* Http Context Logging , ```.AddHttpContextLoggingMiddleware()```.
-* Http Request Identifier, ```.AddHttpRequestIdentifierMiddleware()```.
-* Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```.  
-  Supported formats: ```json``` - ```html``` - ```xml``` - ```text```.
-* Http Request / Response Localization, ```.UseRequestLocalization()```, ```.AddLocalization()```.
-* Mvc Route Mapping (default), ```.MapRoute(...)``` - ```/{controller=Home}/{action=Index}/{id?}```.
-* Mvc Entity Identity Json Serializer, ```DefaultEntityContractResolver```.
-* Mvc Query Criteria Model Binder Provider, ```QueryModelBinderProvider```. Model binding for ```Query<TCriteria>```.
-* Additional application parts, services, components and assembly defined dependencies.  
+
+For a full list of supported services, see 
+* [Appendix: Supported Features](supported-features) 
+* [Appendix: Injected Dependencies](injected-dependencies) 
 
 ***
