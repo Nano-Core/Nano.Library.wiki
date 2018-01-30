@@ -6,6 +6,7 @@ Models represents data points in the application.
 * [Data Mappings](#data-mappings)
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
+* [Validation Annotations](#validation-annotations)
 
 *** 
 
@@ -16,11 +17,17 @@ Derive a model implementation from ```DefaultEntity```, and inherit the default 
 
 Through the data mapping implementations, models are associated with a data context. Model represents tables and their properties columns, in the database.  
 
-##### Object Model Interfaces
+Models may be annotated the regular 
+
+with ```ImportAttribute(...)``` for data import support. Also, ```PublishAttribute``` and ```PublishAttribute```
+
+
+##### Object Model Interfaces Diagram
 Each operation requires a model to implementing an interface for allowing to use the method. For ```IEntityCreatable``` is required for a model to be passed to the ```IService.Add(...)```. ```DefaultEntity``` implements all required interfaces, which ```IEntityCreatable```, ```IEntityUpdatable``` and ```IEntityDeletable```. That way it's possible to implement read-only models.  
+
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
-##### Base Classes
+##### Object Model Base Classes Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Classes.png)
 
 ### Data Mappings
@@ -53,6 +60,8 @@ protected override void OnModelCreating(ModelBuilder builder)
 
 ### Import Annotations
 ```DataImportAttribute(Uri)``` 
+
+
 
 ### Eventing Annotations
 Many situations in building micro-services, demands one service to publish and other service subscribing to an event. This isn't revolutionary, and popularly referred to as public / subscribe pattern within message queuing. Often, and when the business domain is divided correctly, the interchange of information between services, can be limited to a notification of a change to a model.  
@@ -92,3 +101,5 @@ public class MyEntity : DefaultEntity
 When a service receives an annotated event that is subscribes to, the build-in ```EntityEventHandler``` is instantiated and its ```CallbackAsync(...)``` is invoked. The handler resolves the ```IService``` dependency, and changes the event accordingly. The service needs a model with the same name, and will share the same primary key. The benefit is that each of the services using a particular model, can associate their own data points as needed, and the same global identifier remains across all services.
 
 
+### Validation Annotations
+PhoneNumberAttribute
