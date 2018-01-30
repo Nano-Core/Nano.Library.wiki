@@ -25,7 +25,9 @@ Besides the above, the data context and the data provider must be initialized du
 ### Configuration
 The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See **[Appendix - App Settings - Data](app-settings-data)** for details about the app section and the meaning of the variables.
+See **[Appendix - App Settings - Data](app-settings-data)** for details about the app section and the meaning of the variables.  
+
+##### Sample Config
 ```json
 "Data": {
   "BatchSize": "25",
@@ -39,15 +41,9 @@ See **[Appendix - App Settings - Data](app-settings-data)** for details about th
 ***
 
 ### Data Context
-First, implement a data context class deriving from ```DefaultDbContext```.  
+Create the data context implementation, by deriving a class from ```DefaultDbContext```.  
 
-Since, Nano extend the functionality of ```EntityFrameworkCore```, by deriving a data context implementation from ```DbContext```, it's important derive your data context implementation from ```DefaultDbContext```.  
-
-When implementing models, a mapping must be implemented as well, and associated like this
-```builder.AddMapping<MyEntity, MyEntityMapping>()``` in the ```OnModelCreating(builder)```. See [[Models Mappings]] for further details.  
-
-Through the model mapping implementations, models will be mapped to tables, and model properties to columns, in the database.  
-
+##### Sample Implementation
 ```csharp
 using System;
 using Microsoft.EntityFrameworkCore;
@@ -65,9 +61,6 @@ namespace Org.Data
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
-
-            builder
-                .AddMapping<MyEntity, MyEntityMapping>();
         }
     }
 }
@@ -76,21 +69,37 @@ namespace Org.Data
 ***
 
 ### Data Provider
+Nano provides several data providers (and more added on request), so usually there is no need to implement a custom data provider for your application.  
+
+Data providers implements the interface ```IDataProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the data provider.  
+
 The data providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
-
-Next, choose an implementation of ```IDataProvider```.  
-
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provider implementation.  
-
-Nano currently supports the following provider types:
-* ```MySqlProvider```
-* ```InMemoryProvider```
-* ```SqlServerProvider```
 
 ***
 
 ### Data Model Mappings
- This is covered in **[Model Data Mappings](models-mappings)**. 
+The models in the application, must be mapped and known to the data context. Having both the model and the mapping, the 
+method ```builder.AddMapping<MyEntity, MyEntityMapping>()```
+
+The concept of model mappings is covered in **[Model Data Mappings](models-mappings)**.  
+
+
+
+When implementing models, a mapping must be implemented as well, and associated like this
+```builder.AddMapping<MyEntity, MyEntityMapping>()``` in the ```OnModelCreating(builder)```. See [[Models Mappings]] for further details.  
+
+Through the model mapping implementations, models will be mapped to tables, and model properties to columns, in the database.  
+```csharp
+ protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+
+            builder
+                .AddMapping<MyEntity, MyEntityMapping>();
+        }
+```
+
+*** 
 
 ### Data Dependencies
 When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
