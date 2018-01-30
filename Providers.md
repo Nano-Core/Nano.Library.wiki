@@ -3,7 +3,7 @@ Providers are what you can call _almost_ required dependencies.
 #### Table of Contents
 * [Summary](providers#summary)
 * [Registration](providers#registering)
-* [Supported Implementations](providers#registering)
+* [Implementations](providers#implementations)
 
 *** 
 
@@ -35,6 +35,7 @@ _**BE AWARE**: The order of which the dependencies are registered is important. 
 
 *** 
 
-###Supported Implementations
+###Implementations
+The supported providers in Nano, can be referenced in the [The Appendix - Supported Providers](#)
 
 *** 
