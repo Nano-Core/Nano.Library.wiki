@@ -1,4 +1,10 @@
-The following interfaces are registered in Nano, and available for injection through-out the application.
+### Table of Contents
+* [Dependencies](#dependencies)
+
+***
+
+### Dependencies
+The following dependencies are registered by Nano during application startup, and available for injection throughout the application.
 
 #### Nano Dependencies
 * ```Nano.App.AppOptions```
@@ -17,6 +23,5 @@ The following interfaces are registered in Nano, and available for injection thr
 * ```Nano.Services.Data.DefaultDbContext```
 * ```Nano.Web.Controllers.HomeController```
 * ```Nano.Web.Middleware.HttpContentTypeMiddleware```
-* ```Nano.Web.Middleware.HttpLoggingContextMiddleware```
 * ```Nano.Web.Middleware.HttpExceptionHandlingMiddleware```
 * ```Nano.Web.Middleware.HttpRequestIdentifierMiddleware```
