@@ -33,29 +33,6 @@ Default values listed.
   "Heartbeat": 0
 }
 ```
-**```Host```**  
-The url or ipaddress of the eventing host.  
-
-**```VHost```**  
-The virtual host, if any.  
-
-**```Port```**  
-The port number.  
-
-**```AuthenticationCredential```**  
-The authentication credentials required when connecting to the host. 
-* **```Username```** The namespace.  
-* **```Password```**  the log-level override for the namespace.  
-
-**```UseSsl```**  
-Whether to use ssl when connecting to the eventing provider.  
-
-**```Timeout```**  
-The connection timeout.  
-
-**```Heartbeat```**  
-The number of seconds between application sending heartbeat to eventing provider.  
-A value of zero means disabled.  
 
 *** 
 
