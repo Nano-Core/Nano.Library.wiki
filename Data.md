@@ -6,6 +6,7 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Configuration](#configuration)**
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
+* **[Data Model Mappings](#data-model-mappings)**
 * **[Data Dependencies](#data-dependencies)**
 
 *** 
@@ -13,11 +14,13 @@ That includes database creation, transaction management and object-relation-mapp
 ### Summary
 Nano uses Entity Framework Core for managing object relation mapping, and handling data contexts within the application.  The main parts of data in Nano, evolves around the data provider and the data context.  
 
-The ```IDataProvider``` is registered during startup, and the implementing type defines the data provider used in the application. The data providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
+The ```IDataProvider``` is registered during startup, and the implementing type defines the data provider used in the application.  
 
 The ```DbContext``` of Entity Framework is used in Nano, by the inheriting abstract class ```BaseDbContext```. Furthermore, the class ```DefaultDbContext``` derives from ```BaseDbContext```, and your custom data context implementation should derive from that. Both Nano data context implementations, overrides certain aspects of Entity Framework, in order to  extends it's functionality and to circumvent missing features.  
 
-Besides the above, the models in the application needs a corresponding data mapping implementation. This is covered in **[Model Data Mappings](models-mappings)**.  
+Besides the above, the data context and the data provider must be initialized during application startup, and models mapped to corresponding data mapping implementations.  
+
+***
 
 ### Configuration
 The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
@@ -73,6 +76,8 @@ namespace Org.Data
 ***
 
 ### Data Provider
+The data providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
+
 Next, choose an implementation of ```IDataProvider```.  
 
 The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the data provider implementation.  
@@ -84,14 +89,20 @@ Nano currently supports the following provider types:
 
 ***
 
+### Data Model Mappings
+ This is covered in **[Model Data Mappings](models-mappings)**. 
 
+### Data Dependencies
+When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+* ```Nano.Data.DataOptions```
+* ```Nano.Data.BaseDbContext```
+* ```Nano.Data.Interfaces.IDataProvider```
+* ```Nano.Services.Interfaces.IService```
+* ```Nano.Services.Interfaces.IServiceSpatial```
+* ```Nano.Services.Data.DefaultDbContext```
 
+For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
 
-
-
-
-
-### Data Configuration
 Last, the data context and data provider must be registered as dependencies.  
 
 The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
@@ -123,18 +134,9 @@ namespace Org
 }
 ```
 
-***
 
-### Data Dependencies
-When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
-* ```Nano.Data.DataOptions```
-* ```Nano.Data.BaseDbContext```
-* ```Nano.Data.Interfaces.IDataProvider```
-* ```Nano.Services.Interfaces.IService```
-* ```Nano.Services.Interfaces.IServiceSpatial```
-* ```Nano.Services.Data.DefaultDbContext```
 
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
+
 
 ### Data Features
 Caching, importing, creating, migration.
