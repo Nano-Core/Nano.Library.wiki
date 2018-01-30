@@ -3,6 +3,10 @@ Services represents data repositories within an application.
 #### Table of Contents
 * [Summary](#summary)
 * [Operations](#operations)
+  * [Get](#get-operations) 
+  * [Add](#add-operations) 
+  * [Update](#update-operations) 
+  * [Delete](#delete-operations) 
 
 *** 
 
