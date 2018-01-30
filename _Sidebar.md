@@ -1,4 +1,5 @@
-#### [[Home]]
+#### Nano
+* **[[Home]]**
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
 #### The Library
