@@ -35,7 +35,10 @@ Enables or disables the use of distributed memory cache.
 
 **```UseSoftDeletetion```**  
 Enables or disables soft deletion.  
-When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```(.  
+When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```).  
+
+**```UseCreateDatabase```**  
+Enables or disables the creation of the initial database on startup.
 
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
