@@ -6,7 +6,7 @@
 * [Summary](#summary)
 * [Summary](#summary)
 
-Request 
+Request
 - Localization
 - Deserialization
 - Model Validation
@@ -18,7 +18,7 @@ Response
 
 *** 
 
-
+### Summary
 Nano controllers are groups of actions, accessible through http(s).  
 
 The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class implementation, is as shown defined by four generic type parameters. 
@@ -27,7 +27,7 @@ The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class
 * ```TIdentity```, defines the identity type used by the entity related to finding entity by a unique identifier.
 * ```TCriteria```, defines the query criteria implementation related to querying the entity.  
 
-The implementation also contains a number of methods for managing the entity, as shown further below.
+The implementation also contains a number of methods for managing the entity, as shown further below.  
 
 Normally, controllers would not need to be derived directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>``` implementation, but instead from ```DefaultController<MyEntity, MyQueryCriteria>```, as shown below. This would use the ```DefaultService``` implementation, and expect identifiers of entities to be of type ```System.Guid```.  
 
@@ -49,6 +49,9 @@ namespace Org.Service.Controllers
     }
 }
 ```
+
+
+
 #### Injected Dependencies
 Nano controllers has three dependencies injected into the constructor, all registered when building the application, and controller implementations may have additional dependencies injected, as needed. 
 * ```ILogger```, is the interface for logging in the controller. 
