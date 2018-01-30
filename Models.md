@@ -44,10 +44,18 @@ The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implement
 
 ### Data Mappings
 Nano uses Entity Framework for mapping models to database tables.  
-The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```OnModelCreating(builder)``` method.  
 
-The mapping implementations themselves, look as this.  
+The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```.OnModelCreating(...)``` method. The mapping implementations themselves, should derive from either ```BaseEntityMapping<TEntity>``` or ```DefaultEntityMapping<TEntity>```, depending from which base class the mode is deriving.  
+
+The base mappings implementations, maps the properties of which they are responsible, and additionally set a query filter for ```IsActive=True```. 
+
+##### Sample Implementation
 ```csharp
+using System;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+using Nano.Models;
+using Nano.Models.Interfaces;
+
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
     where TEntity : DefaultEntity, IEntityIdentity<Guid>
 {
@@ -59,24 +67,30 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
     }
 }
 ```
-And for the sake of clarity, the overridden  ```OnModelCreating(builder)``` method snippet is shown below, as well.
-```csharp
-protected override void OnModelCreating(ModelBuilder builder)
-{
-    base.OnModelCreating(builder);
-
-    builder
-        .AddMapping<MyEntity, MyEntityMapping>();
-}
-```
-IsActive QueryFiler <= describe
 
 *** 
 
 ### Import Annotations
-```DataImportAttribute(Uri)``` 
+Annotating a model with the ```DataImportAttribute(...)```, will instruct Nano to import data from the source downloaded from the url passed to it`s constructor, during application startup. Note, that this only happens when the database is created the first time.  
+
+The features is mostly used when operating with in-memory databases, and data should be seeded every time the application starts up.  
+
+```csharp
+using Nano.Data.Attributes;
+using Nano.Models;
+
+[Import(url)]
+public class MyEntity : DefaultEntity
+{
+
+}
+```
 
 ***
+
+
+
+
 
 ### Eventing Annotations
 Many situations in building micro-services, demands one service to publish and other service subscribing to an event. This isn't revolutionary, and popularly referred to as public / subscribe pattern within message queuing. Often, and when the business domain is divided correctly, the interchange of information between services, can be limited to a notification of a change to a model.  
