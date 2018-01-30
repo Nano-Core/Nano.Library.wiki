@@ -25,7 +25,10 @@
   * [[Query Criteria]]
 * [[Views]]
 #### **[[Appendix]]**
-* **[[Solution]]**
-* **[[App Settings]]**
+* **[[Appsettings.json]]**
+  * **[Data](app-settings-data)**
+  * **[Data](app-settings-data)**
+  * **[Data](app-settings-data)**
+
 * **[[Application Aspects]]**
 * **[[Supported Providers]]**
