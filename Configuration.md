@@ -40,14 +40,14 @@ Extending the configuration and adding custom sections, obtaining the same regis
 Nano provides the ```IServiceCollection``` extension method ```.AddOptions<TOption>(...)```, registering the dependency of a custom configuration section. The ```TOption``` generic type paramter, defines the object model, the section will be deserialized into.  
 
 ##### Sample Implementation
-First, the object model.
+First, the object model of the section.
 ```csharp
 public class MyOptions
 {
     // Properties...
 }
 ```
-Second, register the dependency.
+Second, register the dependency, passing section name.
 ```csharp
 .ConfigureServices(x =>
 {
