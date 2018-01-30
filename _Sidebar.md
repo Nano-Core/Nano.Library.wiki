@@ -18,10 +18,6 @@
 
 #### Appendix
 * **[[App Settings]]**
-  * **[App](App-Settings-app)**
-  * **[Data](app-settings-data)**
-  * **[Logging](app-settings-logging)**
-  * **[Eventing](app-settings-eventing)**
 * [[Application Aspects]]
 * **[[Supported Providers]]**
 
