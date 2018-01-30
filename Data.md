@@ -27,7 +27,7 @@ The ```Data``` section of the configuration defines the behavior related of data
 
 See **[Appendix - App Settings - Data](app-settings-data)** for details about the app section and the meaning of the variables.  
 
-##### Sample Config
+##### Data Section
 ```json
 "Data": {
   "BatchSize": "25",
