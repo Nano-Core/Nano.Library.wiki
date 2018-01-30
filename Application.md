@@ -115,7 +115,7 @@ The ```DefaultApplication``` implementation is the default startup class, and no
 Should more advanced setup be required, and implementing custom startup class can't be avoided, derive the implementation
 from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!
 
-##### Sample Application
+##### Sample Implementation
 ```csharp
 using Microsoft.Extensions.Configuration;
 using Nano.App;
@@ -136,8 +136,15 @@ namespace Org
 *** 
 
 ### Build and Run
-Next, the entry point of the application.  
-Replace the contents of the ```program.cs``` file, with the following.
+This covers the entry point of the application, and how the startup implementation is applied.  
+
+The static method of ```BaseApplication``` for configuring the application, must be invoked in the ```Main(...)``` method of ```Program``` class. The method has an overload, and may be invoked with or without a generic type paramter, defining the startup class.
+* ```.ConfigureApp()```
+* ```.ConfigureApp<TApplication>()```
+
+The method returns a ```WebHostBuilder```, from which additional custom configuration may be appended.
+
+##### Sample Implementation
 ```csharp
 using Microsoft.AspNetCore.Hosting;
 using Nano.App;
@@ -148,7 +155,7 @@ namespace Org
     {
         public static void Main()
         {
-            DefaultApplication
+            BaseApplication
                 .ConfigureApp<MyApplication>()
                 .ConfigureServices(x =>
                 {
