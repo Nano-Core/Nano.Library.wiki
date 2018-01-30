@@ -140,15 +140,4 @@ The tables are created even when ```UseAudit``` is disabled, but they will remai
 
 The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus) project.
 
-##### Object Model
-* AuditEntryID (int)
-* CreatedBy (string)
-* CreatedDate (string)
-* EntitySetName (string)
-* EntityTypeName (string)
-* State (AuditEntryState)
-* StateName (string)
-* Properties (array)
-* RequestId (string)
-
 ***
