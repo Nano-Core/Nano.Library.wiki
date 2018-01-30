@@ -8,8 +8,19 @@ That includes database creation, transaction management and object-relation-mapp
 *** 
 
 ### Summary
-Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
-  
+Nano uses Entity Framework Core for managing object relation mapping, and handling data contexts within the application.  The main parts of data in Nano, evolves around the data provider and the data context.  
+
+The ```IDataProvider``` is registered during startup, and the implementing type defines the data provider used in the application. The data providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
+
+The ```DbContext``` of Entity Framework is used in Nano, by the inheriting abstract class ```BaseDbContext```. Furthermore, the class ```DefaultDbContext``` derives from ```BaseDbContext```, and your custom data context implementation should derive from that. Both Nano data context implementations, overrides certain aspects of Entity Framework, in order to  extends it's functionality and to circumvent missing features.  
+
+Besides the above, 
+
+Config
+Model Mappings
+
+
+
 
 ### Config
 The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
@@ -75,6 +86,13 @@ Nano currently supports the following provider types:
 * ```SqlServerProvider```
 
 ***
+
+
+
+
+
+
+
 
 ### Data Configuration
 Last, the data context and data provider must be registered as dependencies.  
