@@ -111,5 +111,70 @@ The connection-string used to establish a connection to the data provider.
 A template for a connection-string is shown in the sample below. Any valid connection-string may be used.  
 
 ### Logging Section
+```json
+"Logging": {
+  "LogLevel": "Information",
+  "Sinks": [
+    "Console"
+  ],
+  "LogLevelOverrides": 
+  [
+      {
+        "Namespace": "System",
+        "LogLevel": "Debug"
+      }
+    ]
+}
+```
+**```LogLevel```**  
+The minimum severity of which logging is performed.  
+Allowed values include: ```Fatal```, ```Error```, ```Warning```, ```Information``` and ```Debug```.  
+
+**```Sinks```**  
+Array of sinks.  
+Only ```Console``` is currently supported.  
+
+**```LogLevelOverrides```**  
+Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
+* **```Namespace```** The namespace.  
+* **```LogLevel```**  the log-level override for the namespace.  
+
 
 ### Eventing Section
+```json
+"Eventing": {
+  "Host": null,
+  "VHost": null,
+  "Port": 5672,
+  "AuthenticationCredential": {
+    "Username": null,
+    "Password": null
+  },
+  "UseSsl": false,
+  "Timeout": 30,
+  "Heartbeat": 0
+}
+```
+**```Host```**  
+The url or ipaddress of the eventing host.  
+
+**```VHost```**  
+The virtual host, if any.  
+
+**```Port```**  
+The port number.  
+
+**```AuthenticationCredential```**  
+The authentication credentials required when connecting to the host. 
+* **```Username```** The namespace.  
+* **```Password```**  the log-level override for the namespace.  
+
+**```UseSsl```**  
+Whether to use ssl when connecting to the eventing provider.  
+
+**```Timeout```**  
+The connection timeout.  
+
+**```Heartbeat```**  
+The number of seconds between application sending heartbeat to eventing provider.  
+A value of zero means disabled.  
