@@ -15,7 +15,7 @@
 * **[[Views]]**
 * **[[Api]]**
 #### Appendix
-* **[[Glossary]]**
+* [[Glossary]]
 * **[Appsettings.json](app-settings)**
 * **[[Supported Providers]]**
 * **[[Injected Dependencies]]**
