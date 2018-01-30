@@ -1,3 +1,4 @@
+Logging section of ```appsettings.json```, and description of variables.
 
 ### Logging Section
 ```json
