@@ -50,13 +50,15 @@ namespace Org.Service.Controllers
 }
 ```
 
+*** 
 
-
-#### Injected Dependencies
+### Injected Dependencies
 Nano controllers has three dependencies injected into the constructor, all registered when building the application, and controller implementations may have additional dependencies injected, as needed. 
 * ```ILogger```, is the interface for logging in the controller. 
 * ```IService```, is the interface for get, add, update, delete and query data in the controller.
 * ```IEventing```, is the interface for publishing events in the controller.
+
+*** 
 
 #### Inherited Actions
 Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or ```BaseController<TService, TEntity, TIdentity, TCriteria>```, enriches the implementation with the following actions.
