@@ -2,7 +2,7 @@ Models represents data points in the application.
 
 #### Table of Contents
 * [Summary](#summary)
-* [Inheritance](#object-model)
+* [Object Model](#object-model)
 * [Data Mappings](#data-mappings)
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
@@ -28,25 +28,21 @@ The top-most interface definition for a model, is ```IEntity```. Many parts of N
 
 Most of the other interfaces defines the kind of operation is supported by the model. The repository pattern implemented by ```IService```, expects models to implements the interfaces associated with the create, read, update and delete (CRUD) operations. See [[Services]] for further details on operations used with models.  
 
-The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```.
-
-The diagram below shows the interfaces and their relations.  
+The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```.  
 
 ##### Object Model Interfaces Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
 The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The property ```IsActive``` is used with soft deletion. If soft deletion is disabled, values will always remain true, and the property can be ignored.  
 
-The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. 
-
-The diagram below shows the base classes their relations.  
+The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created.  
 
 ##### Object Model Base Classes Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Classes.png)
 
-### Data Mappings
-IsActive QueryFiler <= describe
+*** 
 
+### Data Mappings
 Nano uses Entity Framework for mapping models to database tables.  
 The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```OnModelCreating(builder)``` method.  
 
@@ -73,11 +69,14 @@ protected override void OnModelCreating(ModelBuilder builder)
         .AddMapping<MyEntity, MyEntityMapping>();
 }
 ```
+IsActive QueryFiler <= describe
+
+*** 
 
 ### Import Annotations
 ```DataImportAttribute(Uri)``` 
 
-
+***
 
 ### Eventing Annotations
 Many situations in building micro-services, demands one service to publish and other service subscribing to an event. This isn't revolutionary, and popularly referred to as public / subscribe pattern within message queuing. Often, and when the business domain is divided correctly, the interchange of information between services, can be limited to a notification of a change to a model.  
@@ -85,7 +84,7 @@ Many situations in building micro-services, demands one service to publish and o
 Nano supports model annotation, for automatic event handling for publish and subscribe.  
 In it's essence, the annotations can be perceived as a foreign-key constraint between services.
 
-### Entity Event.
+##### Entity Event.
 The entity event, defines the data send or received when using eventing annotations.
 ```csharp
 public class EntityEvent
@@ -95,7 +94,7 @@ public class EntityEvent
     public virtual EntityState State { get; set; }
 }
 ```
-### Publish
+##### Publish
 When annoting with the ```PublishAttribute```, the model will be published through the registered ```IEventingProvider``` dependency. 
 ```csharp
 [Publish]
@@ -105,7 +104,7 @@ public class MyEntity : DefaultEntity
 }
 ```
 
-### Subscribe
+##### Subscribe
 The ```SubscribeAttribute``` ensures a published ```EntityEvent``` is received by the subscribing service.
 ```csharp
 [Subscribe]
@@ -116,6 +115,7 @@ public class MyEntity : DefaultEntity
 ```
 When a service receives an annotated event that is subscribes to, the build-in ```EntityEventHandler``` is instantiated and its ```CallbackAsync(...)``` is invoked. The handler resolves the ```IService``` dependency, and changes the event accordingly. The service needs a model with the same name, and will share the same primary key. The benefit is that each of the services using a particular model, can associate their own data points as needed, and the same global identifier remains across all services.
 
+***
 
 ### Validation Annotations
 PhoneNumberAttribute
