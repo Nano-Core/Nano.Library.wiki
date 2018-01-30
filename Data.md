@@ -141,11 +141,4 @@ namespace Org
 }
 ```
 
-
-
-
-
-### Data Features
-Caching, importing, creating, migration.
-
 ***
