@@ -1,7 +1,7 @@
 Logging section of ```appsettings.json```, and description of variables.  
 Default values listed.  
 
-### Logging Section
+### Section
 ```json
 "Logging": {
   "LogLevel": "Information",
@@ -17,6 +17,8 @@ Default values listed.
     ]
 }
 ```
+
+### Variables
 **```LogLevel```**  
 The minimum severity of which logging is performed.  
 Allowed values include: ```Fatal```, ```Error```, ```Warning```, ```Information``` and ```Debug```.  
