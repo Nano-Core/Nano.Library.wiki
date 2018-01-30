@@ -3,6 +3,7 @@ Providers are what you can call _almost_ required dependencies.
 #### Table of Contents
 * [Summary](providers#summary)
 * [Registration](providers#registering)
+* [Supported Implementations](providers#registering)
 
 *** 
 
@@ -31,5 +32,9 @@ Nano extends the ```IServiceCollection```, with methods for registering the prov
 })
 ```
 _**BE AWARE**: The order of which the dependencies are registered is important. It's recommended to register then provider for logging first, allowing subsequent registrations to access logging. Next, register the data provider, and last the provider for eventing._  
+
+*** 
+
+###Supported Implementations
 
 *** 
