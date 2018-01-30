@@ -10,6 +10,7 @@ Default values listed.
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseSoftDeletetion": true, 
+  "UseCreateDatabase": true,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
