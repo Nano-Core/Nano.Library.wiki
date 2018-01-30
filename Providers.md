@@ -30,6 +30,6 @@ Nano extends the ```IServiceCollection```, with methods for registering the prov
     x.AddEventing<TProvider>(); // Eventing Provider
 })
 ```
-**WARNING**: The order of which the dependencies are registered is important. It's recommended to register then provider for logging first, allowing subsequent registrations access to logging. Next, register the data provider, and last the provider for eventing.  
+_**WARNING**_: The order of which the dependencies are registered is important. It's recommended to register then provider for logging first, allowing subsequent registrations access to logging. Next, register the data provider, and last the provider for eventing.  
 
 *** 
