@@ -9,6 +9,7 @@
 * [Content Type Negotiation](#content-type-negotiation)
 * [Error Handling](#error-handling)
 * [Model Validation](#model-validation)
+* [Publishing Events](#model-validation)
 
 *** 
 
