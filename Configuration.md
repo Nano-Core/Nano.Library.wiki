@@ -1,8 +1,8 @@
-Nano configuration is defined through the .NET Core configuration file - ```appsettings.json```.  
+Nano configuration is defined through the .NET Core configuration file - ```appsettings.{environment}.json```.  
 
 #### Table of Contents
-* **[Summary](configuration#summary)**
-* **[Custom Sections](configuration#custom-sections)**
+* **[Summary](#summary)**
+* **[Custom Sections](#custom-sections)**
 
 ***
  
