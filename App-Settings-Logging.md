@@ -30,6 +30,4 @@ Only ```Console``` is currently supported.
 **```LogLevelOverrides```**  
 Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
 * **```Namespace```** The namespace.  
-* **```LogLevel```**  the log-level override for the namespace.  
-
-
+* **```LogLevel```**  the log-level override for the namespace.
