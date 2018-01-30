@@ -1,6 +1,6 @@
 In Nano, an application refers to the part of defining, building and running a host process.  
 
-The implementation isn't much different from the regular approach, when building .Net 2.0 Core applications. The ```WebHost``` is being configured, build and executed. Nano simplifies registering common application dependencies, based on the supplied configuration.  
+The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and executed. Nano simplifies registering common application dependencies, based on the supplied configuration.  
 
 The following topics covers applications.
 
@@ -139,10 +139,9 @@ namespace Org
 This covers the entry point of the application, and how the startup implementation is applied.  
 
 The static method of ```BaseApplication``` for configuring the application, must be invoked in the ```Main(...)``` method of ```Program``` class. The method has an overload, and may be invoked with or without a generic type paramter, defining the startup class.
-* ```.ConfigureApp()```
-* ```.ConfigureApp<TApplication>()```
-
-The method returns a ```WebHostBuilder```, from which additional custom configuration may be appended.
+* ```.ConfigureApp(...)```
+* ```.ConfigureApp<TApplication>(...)```
+The method returns a ```WebHostBuilder```, from which additional custom configuration may be appended. 
 
 ##### Sample Implementation
 ```csharp
@@ -159,7 +158,7 @@ namespace Org
                 .ConfigureApp<MyApplication>()
                 .ConfigureServices(x =>
                 {
-                    // Register Providers...
+                    // Additional dependencies...
                 })
                 .Build()
                 .Run();
@@ -167,11 +166,6 @@ namespace Org
     }
 }
 ```
-The method ```ConfigureApp<TApplication>()``` is responsible for defining hosting, environment, application, services, dependencies and so on. It's not recommended to bypass it!  
-
-A ```WebHostBuilder``` is returned, having dependencies registered and services configured, based on the configuration specified in ```appsettings.json```. The generic type parameter ```TApplication```, defines the ```startup.cs``` type implemented above  (```MyApplication```).  
-
-At this point the application is defined, built and running.
 
 *** 
 
