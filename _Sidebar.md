@@ -10,13 +10,13 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * [[Models]]
+  * [[Criteria]]
 * [[Services]]
 * [[Controllers]]
 * [[Api]]
 * [[Views]]
 * [Audit](models-audit)
 * [Eventing](controllers-eventing)
-* [[Query Criteria]]
 #### **[[Appendix]]**
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
