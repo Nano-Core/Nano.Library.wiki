@@ -25,10 +25,10 @@
   * [[Query Criteria]]
 * [[Views]]
 #### **[[Appendix]]**
-* **[[Appsettings.json]]**
-  * **[Data Section](Appsettings.json-data)**
+* **[[App Settings]]**
+  * **[App](App-Settings-app)**
   * **[Data](app-settings-data)**
-  * **[Data](app-settings-data)**
-
+  * **[Logging](app-settings-logging)**
+  * **[Eventing](app-settings-eventing)**
 * **[[Application Aspects]]**
 * **[[Supported Providers]]**
