@@ -2,8 +2,10 @@ Data access management in Nano.
 That includes database creation, transaction management and object-relation-mapping.
 
 #### Table of Contents
-* **[Summary](data#summary)**
-* **[Config](data#config)**
+* **[Summary](#summary)**
+* **[Configuration](#configuration)**
+* **[Data Context](#data-context)**
+* **[Data Provider](#data-provider)**
 
 *** 
 
@@ -14,18 +16,12 @@ The ```IDataProvider``` is registered during startup, and the implementing type 
 
 The ```DbContext``` of Entity Framework is used in Nano, by the inheriting abstract class ```BaseDbContext```. Furthermore, the class ```DefaultDbContext``` derives from ```BaseDbContext```, and your custom data context implementation should derive from that. Both Nano data context implementations, overrides certain aspects of Entity Framework, in order to  extends it's functionality and to circumvent missing features.  
 
-Besides the above, 
+Besides the above, the models in the application needs a corresponding data mapping implementation. This is covered in **[Data Mappings](models-mappings)**.  
 
-Config
-Model Mappings
-
-
-
-
-### Config
+### Configuration
 The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See **[Appendix - App Settings](app-settings)** for details about the app section and the meaning of the variables.
+See **[Appendix - App Settings - Data](app-settings-data)** for details about the app section and the meaning of the variables.
 ```json
 "Data": {
   "BatchSize": "25",
