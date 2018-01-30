@@ -132,7 +132,7 @@ namespace Org
 ### Injected Services
 When building the ```WebHost```, dependencies related to hosting is configured and initialized. This evolves around defining the hosting process, registering urls, managing environments, and so on.  
 
-Nano configures the following, when building the ```WebHost```
+Nano configures the following, when building the ```WebHost```.
 * Using kestrel, ```.UseKestrel()```
 * Setting content root, ```.UseContentRoot(path)```
 * Setting environment, ```.UseEnvironment(environment)```
