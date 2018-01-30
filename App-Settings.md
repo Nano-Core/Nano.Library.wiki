@@ -130,8 +130,8 @@ Default values listed.
   "LogLevelOverrides": 
   [
       {
-        "Namespace": "System",
-        "LogLevel": "Debug"
+        "Namespace": null,
+        "LogLevel": null
       }
     ]
 }
