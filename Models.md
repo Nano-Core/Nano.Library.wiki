@@ -118,7 +118,7 @@ The features is mostly used when operating with in-memory databases, and data sh
 using Nano.Data.Attributes;
 using Nano.Models;
 
-[Import("myurl")]
+[DataImport("myurl")]
 public class MyEntity : DefaultEntity
 {
 
