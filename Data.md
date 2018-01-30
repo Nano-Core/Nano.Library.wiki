@@ -6,6 +6,7 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Configuration](#configuration)**
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
+* **[Dependency Injection](#data-dependency-injection)**
 * **[Data Model Mappings](#data-model-mappings)**
 * **[Data Dependencies](#data-dependencies)**
 
@@ -99,8 +100,22 @@ protected override void OnModelCreating(ModelBuilder builder)
 
 *** 
 
-### Data Dependencies
-When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected throughout the application.
+### Dependency Injection
+The data context and data provider must be registered as dependencies.  
+Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data context and data provider implementations as generic type parameters.
+
+##### Sample Implementation
+```csharp
+.ConfigureServices(x =>
+{
+    x.AddDataContext<MySqlProvider, MyDbContext>();
+})
+```
+
+### Injected Dependencies
+When running the application, Nano will create the database (if enabled) of the data context, should it not already have been created. Additionally, any pending migrations will in-turn be applied to the database.  
+
+The following interfaces are available for dependency injection.
 * ```Nano.Data.DataOptions```
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.Interfaces.IDataProvider```
@@ -109,36 +124,5 @@ When configuring the data dependencies, the following interfaces are registered 
 * ```Nano.Services.Data.DefaultDbContext```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
-
-Last, the data context and data provider must be registered as dependencies.  
-
-The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```MySqlProvider``` as data provider and ```MyDbContext``` as data context.  
-
-**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
-```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-using Nano.App.Extensions;
-using Nano.Data.Providers.MySql;
-using Org.Data;
-
-namespace Org
-{
-    public class Program
-    {
-        public static void Main()
-        {
-            BaseApplication
-                .ConfigureApp<MyApplication>()
-                .ConfigureServices(x =>
-                {
-                    x.AddDataContext<MySqlProvider, MyDbContext>();
-                })
-                .Build()
-                .Run();
-        }
-    }
-}
-```
 
 ***
