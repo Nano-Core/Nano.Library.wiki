@@ -24,28 +24,29 @@ Models may be annotated with attributes for validation, data import and/or event
 ### Object Model
 The object model, from which custom models can be derived, consists of a few abstractions and a set of interfaces.  
 
-The top-most interface definition for a model, is ```IEntity```. Many parts of Nano requires a model to be of that type, so it should always be implemented by any model. Most of the other interfaces defines what kind of operation is supported by the model. The repository pattern, see [[Services]]
+The top-most interface definition for a model, is ```IEntity```. Many parts of Nano requires a model to be of that type, so it should always be implemented by any model.  
 
+Most of the other interfaces defines the kind of operation is supported by the model. The repository pattern implemented by ```IService```, expects models to implements the interfaces associated with the create, read, update and delete (CRUD) operations. See [[Services]] for further details on operations used with models.  
 
+The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```.
 
-* ```IEntityCreatable```
-* ```IEntityCreatableAndUpdatable```
-* ```IEntityDeletable```
-* ```IEntitySoftDeletable```
-* ```IEntityUpdatable```
-* ```IEntityWriteable```
-
- 
+The diagram below shows the interfaces and their relations.  
 
 ##### Object Model Interfaces Diagram
-Each operation requires a model to implementing an interface for allowing to use the method. For ```IEntityCreatable``` is required for a model to be passed to the ```IService.Add(...)```. ```DefaultEntity``` implements all required interfaces, which ```IEntityCreatable```, ```IEntityUpdatable``` and ```IEntityDeletable```. That way it's possible to implement read-only models.  
-
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
+
+The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The property ```IsActive``` is used with soft deletion. If soft deletion is disabled, values will always remain true, and the property can be ignored.  
+
+The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. 
+
+The diagram below shows the base classes their relations.  
 
 ##### Object Model Base Classes Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Classes.png)
 
 ### Data Mappings
+IsActive QueryFiler <= describe
+
 Nano uses Entity Framework for mapping models to database tables.  
 The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```OnModelCreating(builder)``` method.  
 
