@@ -1,8 +1,9 @@
-#### [Nano](Home)
-* **[[Home]]**
+#### Home
+* **[Home](Intro)**
 * [[Overview]]
 * [[Quick Guide]]
-#### [[The Library]]
+
+#### The Library
 * **[[Application]]**
 * **[[Configuration]]**
 * **[[Providers]]**
@@ -14,7 +15,8 @@
 * **[[Services]]**
 * [[Controllers]]
 * [[Views]]
-#### [[Appendix]]
+
+#### Appendix
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
   * **[Data](app-settings-data)**
