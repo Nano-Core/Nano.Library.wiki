@@ -16,3 +16,26 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.  
 
 
+
+Supported Features and Aspects
+Service Dependencies
+
+Many application parts belonging to both Nano and to various third-party service providers, gets injected and configured when the application is being defined and built.  
+* Api Client (rpc), ```.AddApi()```. Adds api client (rpc) dependencies.
+* Api Versioning, ```.AddVersioning()```. Adds versioning, using request header.
+* Documentation Generation, ```.AddDocumentation()```. Swagger, Swashbuckle.
+* Response Compression (gzip), ```.AddGzipCompression()``` and ```.UseResponseCompression()```. Gzip response compression.
+* Exception Handling, ```.AddHttpExceptionHandlingMiddleware()```. Internal server error when exception is thrown.
+* Http Session, ```.AddSession()```. Adds session state management.
+* Http Static Files, ```.UseStaticFiles()```. Static web content files.
+* Http Forward Headers, ```.UseForwardedHeaders()```. Forward headers on redirect.
+* Http Cross-Origin Resource Sharing (CORS), ```.AddCors()```. Resource Sharing (CORS) - All policies allowed
+* Http Request Identifier, ```.AddHttpRequestIdentifierMiddleware()```. Add "RequestId" to http response header.
+* Http Content Type Negotiation, ```.AddHttpContentTypeMiddleware()```. Supports Xml, Json, Html and text.
+* Http Request / Response Localization, ```.UseRequestLocalization()```, ```.AddLocalization()```. Request and view localization.
+* Mvc Route Mapping (default), ```.MapRoute(...)```. Default routing, ```{root}/{controller=Home}/{action=Index}/{id?}```.
+* Mvc Entity Identity Json Serializer, ```DefaultEntityContractResolver```.
+* Mvc Query Criteria Model Binder Provider, ```QueryModelBinderProvider```. Model binding for ```Query<TCriteria>```.
+* Build and Migrate Database - Deploy database and migration changes.
+* Additional application parts, services, components and assembly defined dependencies.  
+
