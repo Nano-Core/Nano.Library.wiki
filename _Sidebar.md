@@ -27,4 +27,3 @@
 
 * [[Api]]
 * [Audit](models-audit)
-* [Eventing](controllers-eventing)
