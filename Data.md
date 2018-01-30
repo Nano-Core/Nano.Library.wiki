@@ -117,9 +117,9 @@ Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data c
 * ```Nano.Data.DataOptions```
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.Interfaces.IDataProvider```
+* ```Nano.Services.Data.DefaultDbContext```
 * ```Nano.Services.Interfaces.IService```
 * ```Nano.Services.Interfaces.IServiceSpatial```
-* ```Nano.Services.Data.DefaultDbContext```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
 
