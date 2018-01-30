@@ -1,7 +1,7 @@
 #### Nano
 * **[Home](home)**
 * [[Features]]
-* [[Quick Guide]]
+* **[[Quick Guide]]**
 #### The Library
 * **[[Application]]**
 * **[[Configuration]]**
