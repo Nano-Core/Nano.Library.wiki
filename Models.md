@@ -6,7 +6,7 @@
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
-* [Audit / Trail](#audit-trail)
+* [Audit Trail](#audit-trail)
 *** 
 
 ### Summary
