@@ -1,4 +1,5 @@
-Data section of ```appsettings.json```, and description of variables.
+Data section of ```appsettings.json```, and description of variables.  
+The values of all variables is shown with default values.  
 
 ### Section
 ```json
