@@ -6,6 +6,7 @@
 ***
 
 ### Data
+Supported data providers.
 * ```InMemoryProvider```
 * ```MySqlProvider```
 * ```SqlServerProvider```
@@ -13,11 +14,13 @@
 ***
 
 ### Logging
+Supported logging providers.
 * ```SerilogProvider```
 
 ***
 
 ### Eventing
+Supported eventing providers.
 * ```EasyNetQProvider```
 
 ***
