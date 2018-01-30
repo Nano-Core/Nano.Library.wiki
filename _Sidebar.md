@@ -1,7 +1,7 @@
 #### [[Home]]
 * **[[Quick Guide]]**
 * **[[Feature Overview]]**
-#### The Library
+#### [[The Library]]
 * **[[Application]]**
 * **[[Configuration]]**
 * **[[Providers]]**
