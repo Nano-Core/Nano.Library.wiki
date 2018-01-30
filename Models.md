@@ -73,6 +73,8 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 ### Import Annotations
 Annotating a model with the ```DataImportAttribute(...)```, will instruct Nano to import data from the source downloaded from the url passed to it`s constructor, during application startup. Note, that this only happens when the database is created the first time.  
 
+Ensure, that the source can be serialized into a list of the type annotated by the attribute.  
+
 The features is mostly used when operating with in-memory databases, and data should be seeded every time the application starts up.  
 
 ##### Sample Implementation
@@ -90,39 +92,14 @@ public class MyEntity : DefaultEntity
 ***
 
 ### Eventing Annotations
-Many situations in building micro-services, demands one service to publish and other service subscribing to an event. This isn't revolutionary, and popularly referred to as public / subscribe pattern within message queuing. Often, and when the business domain is divided correctly, the interchange of information between services, can be limited to a notification of a change to a model.  
+When building micro-service applications, managing relations and dependencies of shared models, becomes a challenge. The eventing attributes provides a very simple method publishing change notifications in one application, and subscribing to it in another.  
 
-Nano supports model annotation, for automatic event handling for publish and subscribe.  
-In it's essence, the annotations can be perceived as a foreign-key constraint between services.
+Eventing attributes is similar to database foregin-key relations, just in between services.
+The ```PublishAttribute``` publishes an ```EntityEvent``` whenever an instance is either created or deleted. Models annotated with ```SubscribeAttribute``` has an event handler registered during application startup, that likewise creates or deletes the instance, when an event is received.  
 
-##### Entity Event.
-The entity event, defines the data send or received when using eventing annotations.
-```csharp
-public class EntityEvent
-{
-    public virtual object Id { get; set; }
-    public virtual string RoutingKey { get; set; }
-    public virtual EntityState State { get; set; }
-}
-```
-
-
-
-##### Publish
-When annoting with the ```PublishAttribute```, the model will be published through the registered ```IEventingProvider``` dependency. 
+##### Sample Implementation
 ```csharp
 [Publish]
-public class MyEntity : DefaultEntity
-{
-
-}
-```
-
-
-
-##### Subscribe
-The ```SubscribeAttribute``` ensures a published ```EntityEvent``` is received by the subscribing service.
-```csharp
 [Subscribe]
 public class MyEntity : DefaultEntity
 {
