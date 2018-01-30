@@ -2,7 +2,7 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Eventing Provider](#eventing-provider)
-* [Dependency Injection](#dependency-injection)
+* [Eventing Registration](#eventing-registration)
 * [Publish Event](#publish-event)
 * [Subscription Handler](#subscription-handler)
 
@@ -51,7 +51,7 @@ The eventing providers currently supported by Nano, can be referenced in the [Ap
 
 *** 
 
-### Dependency Injection
+### Eventing Registration
 The eventing provider must be registered as dependencies.
 Invoke the method ```.AddEventing<TProvider>();```, using the eventing provider implementation as generic type parameters.
 
