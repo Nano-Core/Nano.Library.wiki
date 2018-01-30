@@ -18,7 +18,7 @@ The ```BaseService<TContext>``` implementation contains various methods for gett
 
 The methods defined on the interface ```IService```, has different generic type constraints for the models. 
 
-### Get  
+#### Get
 Finds the entity with the provided unique key.  
 ```IEntity Get<IEntity>(key);```  
 
