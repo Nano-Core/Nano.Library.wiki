@@ -3,7 +3,7 @@
 * [Configuration](#configuration)
 * [Data Context](#data-context)
 * [Data Provider](#data-provider)
-* [Dependency Injection](#dependency-injection)
+* [Data Registration](#data-registration)
 * [Model Mappings](#model-mappings)
 
 *** 
@@ -86,7 +86,7 @@ The data providers currently supported by Nano, can be referenced in the [Append
 
 ***
 
-### Dependency Injection
+### Data Registration
 The data context and data provider must be registered as dependencies.  
 Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data context and data provider implementations as generic type parameters.
 
