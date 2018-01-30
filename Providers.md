@@ -20,6 +20,10 @@ Be aware, that the order that the provider dependencies are registered and initi
 
 The logging provider should be registered first, allowing other providers to inject dependency for logging. Next, the data provider and last eventing, as shown in the full provider sample below.
 
+
+**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
+
+
 ```csharp
 using Microsoft.AspNetCore.Hosting;
 using Nano.App;
