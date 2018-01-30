@@ -15,19 +15,4 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Models Mappings - The mappings of models and their properties to the data context. Derive from ```DefaultEntityMapping```.
 * Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.  
 
-#### Supported Features and Aspects
-* Api Client - Adds api client (rpc) dependencies.
-* Api Versioning - Adds versioning, using request header.
-* Api Documentation - Swagger, Swashbuckle.
-* Http Cross-Origin Resource Sharing (CORS) - All policies allowed.
-* Http Session - Adds session state.
-* Http Static Files - Static web files.
-* Http Localization - Requests and views.
-* Http Forwarded Headers - Forward headers on redirect.
-* Http Context Logging - Http context value logging.
-* Http Context Exception Handling - Internal server error when exception is thrown. 
-* Http Content Type - Support Xml, Json, Html and text.
-* Http Request Routing - Default routing.
-* Http Request Identifier - Add "RequestId" to http response header.
-* Http Request / Response Compression - Gzip compression.
-* Build / Migrate Database - Deploy database and migration changes.
+
