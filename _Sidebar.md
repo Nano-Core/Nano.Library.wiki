@@ -27,5 +27,5 @@
 #### **[[Appendix]]**
 * **[[Solution]]**
 * **[[App Settings]]**
-* **[[Supported Providers]]**
 * **[[Application Aspects]]**
+* **[[Supported Providers]]**
