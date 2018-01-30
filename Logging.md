@@ -17,6 +17,7 @@ The ```ILoggingProvider``` is registered during startup, and the implementing ty
 
 ### Configuration
 The ```Logging``` section of the configuration defines the behavior and severity of logging in the application.  
+
 The section is serialized into an instance of ```LoggingOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See **[Appendix - App Settings - Logging](app-settings-logging)** for details about the section and the meaning of the variables.  
