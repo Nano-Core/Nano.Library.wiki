@@ -5,10 +5,10 @@ The implementation isn't much different from the regular approach, when building
 The following topics covers applications.
 
 #### Table of Contents
-* **[Summary](application#summary)**
-* **[Config](application#config)**
-* **[Start-Up](application#start-up)**
-* **[Build and Run](application#build-and-run)**
+* **[Summary](#summary)**
+* **[Config](#config)**
+* **[Start-Up](#start-up)**
+* **[Build and Run](#build-and-run)**
 * **[Injected Services](#injected-services)**
 
 *** 
