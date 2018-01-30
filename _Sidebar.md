@@ -9,8 +9,8 @@
   * **[[Data]]**
   * **[[Logging]]**
   * **[[Eventing]]**
-* **[[Models]]**
-* **[[Services]]**
+* [[Models]]
+* [[Services]]
 * [[Controllers]]
 * [[Api]]
 * [[Views]]
