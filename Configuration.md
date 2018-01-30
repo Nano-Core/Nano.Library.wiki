@@ -2,8 +2,8 @@ The configuration in Nano.
 Defined using ```appsettings.{environment}.json```.  
 
 #### Table of Contents
-* **[Summary](#summary)**
-* **[Custom Sections](#custom-sections)**
+* [Summary](#summary)
+* [Custom Sections](#custom-sections)
 
 ***
  
@@ -18,7 +18,7 @@ The order is as follows:
 * Command-Line Arguments
 * Environmental Variables
 
-Each section and their variables are described in detail, in **[Appendix - App Settings](app-settings)**.
+Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).
 
 ***
 
