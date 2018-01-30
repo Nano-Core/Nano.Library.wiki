@@ -108,7 +108,9 @@ The cultures supported by the application for requests and user-interface.
 *** 
 
 ### Start-Up
-An application implementation, is essential the same as the ```startup.cs``` implementation.  
+The application implementation in nano, is essentially the ```startup.cs``` class.  
+
+The ```DefaultApplication``` implementation is the default startup class, and normally no reason for deriving your own implementation. It's recommended to use the ```DefaultApplication```, and configure any custom requirements 
 
 It's recommended to derive the implementation from ```DefaultApplication```, and optionally override methods as needed for further dependency injections and setup. It's recommended to use the application implementation shown below, and instead invoke ```ConfigureServices(...)``` on the ```WebHostBuilder``` in ```Program.Main()``` for additional registrations.  
 
@@ -129,7 +131,6 @@ namespace Org
     }
 }
 ```
-That's all.
 
 *** 
 
