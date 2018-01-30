@@ -2,7 +2,7 @@ Models represents data points in the application.
 
 #### Table of Contents
 * [Summary](#summary)
-* [Base](#summary)
+* [Inheritance](#object-model)
 * [Data Mappings](#data-mappings)
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
@@ -17,10 +17,25 @@ Derive a model implementation from ```DefaultEntity```, and inherit the default 
 
 Through the data mapping implementations, models are associated with a data context. Model represents tables and their properties columns, in the database.  
 
-Models may be annotated the regular 
+Models may be annotated with attributes for validation, data import and/or eventing.  
 
-with ```ImportAttribute(...)``` for data import support. Also, ```PublishAttribute``` and ```PublishAttribute```
+***
 
+### Object Model
+The object model, from which custom models can be derived, consists of a few abstractions and a set of interfaces.  
+
+The top-most interface definition for a model, is ```IEntity```. Many parts of Nano requires a model to be of that type, so it should always be implemented by any model. Most of the other interfaces defines what kind of operation is supported by the model. The repository pattern, see [[Services]]
+
+
+
+* ```IEntityCreatable```
+* ```IEntityCreatableAndUpdatable```
+* ```IEntityDeletable```
+* ```IEntitySoftDeletable```
+* ```IEntityUpdatable```
+* ```IEntityWriteable```
+
+ 
 
 ##### Object Model Interfaces Diagram
 Each operation requires a model to implementing an interface for allowing to use the method. For ```IEntityCreatable``` is required for a model to be passed to the ```IService.Add(...)```. ```DefaultEntity``` implements all required interfaces, which ```IEntityCreatable```, ```IEntityUpdatable``` and ```IEntityDeletable```. That way it's possible to implement read-only models.  
