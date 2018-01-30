@@ -13,6 +13,8 @@
   * [Criteria](models-criteria)
 * **[[Services]]**
 * [[Controllers]]
+  * [Request](controllers-request)
+  * [Response](controllers-response)
 * **[[Views]]**
 #### Appendix
 * **[[App Settings]]**
