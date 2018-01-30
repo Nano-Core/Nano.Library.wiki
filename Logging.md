@@ -1,10 +1,10 @@
 Nano implements the normal .Net Core logging interfaces.  
 
 #### Table of Contents
-* **[Summary](#summary)**
-* **[Configuration](#configuration)**
-* **[Logging Provider](#dependency-logging-provider)**
-* **[Dependency Injection](#dependency-injection)**
+* [Summary](#summary)
+* [Configuration](#configuration)
+* [Logging Provider](#dependency-logging-provider)
+* [Dependency Injection](#dependency-injection)
 
 *** 
 
@@ -20,7 +20,7 @@ The ```Logging``` section of the configuration defines the behavior and severity
 
 The section is serialized into an instance of ```LoggingOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See **[Appendix - App Settings - Logging](app-settings-logging)** for details about the section and the meaning of the variables.  
+See [Appendix - App Settings - Logging](app-settings-logging) for details about the section and the meaning of the variables.  
 
 ##### Logging Section
 ```json
@@ -46,7 +46,7 @@ Nano provides several logging providers (and more added on request), so usually 
 
 Logging providers implements the interface ```ILoggingProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the logging provider.  
 
-The logging providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
+The logging providers currently supported by Nano, can be referenced in the [Appendix - Supported Providers](supported-providers).  
 
 *** 
 
