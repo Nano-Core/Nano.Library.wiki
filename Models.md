@@ -100,11 +100,15 @@ The name of the model in the involved applications must be identical, and they w
 
 ##### Sample Implementation
 ```csharp
+using Nano.Eventing.Attributes;
+using Nano.Models;
+
 [Publish]
 [Subscribe]
 public class MyEntity : DefaultEntity
 {
-
+    [PhoneNumber]
+    public virtual string PhoneNumber { get; set; }
 }
 ```
 
