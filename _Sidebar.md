@@ -15,7 +15,7 @@
 * **[[Views]]**
 * [[Api]]
 #### Appendix
+* **[[Glossary]]**
 * **[[App Settings]]**
-* [[Application Aspects]]
 * **[[Supported Providers]]**
 * **[[Injected Dependencies]]**
