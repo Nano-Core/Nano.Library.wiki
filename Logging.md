@@ -52,7 +52,7 @@ The logging providers currently supported by Nano, can be referenced in the [App
 
 ### Dependency Injection
 The logging provider must be registered as dependencies.
-Invoke the method .AddLogging<TProvider>(), using the logging provider implementation as generic type parameters.
+Invoke the method ```.AddLogging<TProvider>()```, using the logging provider implementation as generic type parameters.
 
 ##### Sample Implementation
 ```csharp
