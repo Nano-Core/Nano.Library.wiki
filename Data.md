@@ -35,11 +35,13 @@ See [Appendix - App Settings - Data](app-settings-data) for details about the se
 ```json
 "Data": {
   "BatchSize": "25",
+  "BulkBatchSize": "500",
+  "BulkBatchDelay": "1000",
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseSoftDeletetion": true, 
   "UseCreateDatabase": true,
-  "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
+  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
 
