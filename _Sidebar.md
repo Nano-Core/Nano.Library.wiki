@@ -1,8 +1,8 @@
-#### Nano
+#### [Nano](Home)
 * **[[Home]]**
 * [[Overview]]
 * [[Quick Guide]]
-#### The Library
+#### [[The Library]]
 * **[[Application]]**
 * **[[Configuration]]**
 * **[[Providers]]**
@@ -17,7 +17,7 @@
 * [[Views]]
 * [Audit](models-audit)
 * [Eventing](controllers-eventing)
-#### **[[Appendix]]**
+#### [[Appendix]]
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
   * **[Data](app-settings-data)**
