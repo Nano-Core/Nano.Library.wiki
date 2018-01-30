@@ -1,5 +1,5 @@
 #### Home
-* **[[Home]]**
+* **[Intro](home)**
 * [[Overview]]
 * [[Quick Guide]]
 
