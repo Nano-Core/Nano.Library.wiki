@@ -16,7 +16,7 @@ The services follow the ```UnitOfWork``` pattern.
 ### Operations
 The ```BaseService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
 
-The methods defined on the interface ```IService```, has different generic type constraints for the models. 
+The methods definitions of ```IService```, has different generic type constraints, depending on the operation. For instance ```AddAsync<TEntity>```, is constrained to models implementing ```IEntityCreatable```.  
 
 #### Get Operations
 Finds the entity with the provided unique key.  
