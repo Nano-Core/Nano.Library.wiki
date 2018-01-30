@@ -99,6 +99,7 @@ Implementing the interface ```IEventingHandler<TEvent>``` ensures that the event
 
 It's recommended to share the event model, as both the publisher and subscriber must understand the object model.  
 
+##### Sample Implementation
 ```csharp
 using System;
 using Nano.Eventing.Interfaces;
