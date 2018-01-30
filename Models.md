@@ -6,7 +6,7 @@
 * [Import Annotations](#import-annotations)
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
-* [Audit Trail](#audit-trail)
+* [Transaction Log (Audit)](#Transaction-Log-Audit)
 *** 
 
 ### Summary
@@ -104,20 +104,6 @@ using Nano.Models.Criterias;
 }
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 *** 
 
 ### Import Annotations
@@ -182,7 +168,7 @@ public class MyEntity : DefaultEntity
 
 ***
 
-### Audit Trail
+### Transaction Log (Audit)
 When audit is enabled in the data section of the configuration, changes to all entities deriving from ```IEntity``` will be tracked. Auditting happens automatically and is executed asynchronously, to avoid impacting the response time.  
 
 Two additional tables are created in the database for audit data storage. 
