@@ -96,6 +96,9 @@ Base Route: ```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}``
 
 ### Documentation Generation
 
+### Model State Validation
+
+
 ### Localization
 
 ### Error Handling
