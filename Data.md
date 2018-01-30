@@ -11,14 +11,10 @@ That includes database creation, transaction management and object-relation-mapp
 Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
   
 
-
 ### Config
-The ```Data``` section defines the behavior of data storage in the application.  
+The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-The section of the configuration is loaded into and instance of ```DataOptions```, and added as singleton dependency in the ```IServiceCollection``` during application initialization.  
-
-The ```Data``` section of the ```appsettings.json``` configuration file is shown below.  
-Default values listed.  
+See **[Appendix - App Settings](app-settings)** for details about the app section and the meaning of the variables.
 ```json
 "Data": {
   "BatchSize": "25",
