@@ -42,6 +42,7 @@ See **[Appendix - App Settings - Data](app-settings-data)** for details about th
 
 ### Data Context
 Create the data context implementation, by deriving a class from ```DefaultDbContext```.  
+
 Later, associations between models and their mappings will be declared in the method ```OnModelCreating(...)```. Remember to invoke base class method!
 
 ##### Sample Implementation
