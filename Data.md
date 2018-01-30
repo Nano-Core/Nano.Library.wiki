@@ -6,6 +6,7 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Configuration](#configuration)**
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
+* **[Data Dependencies](#data-dependencies)**
 
 *** 
 
@@ -136,18 +137,6 @@ When configuring the data dependencies, the following interfaces are registered 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
 
 ### Data Features
-
-#### Create Database
-#### Migrate
-Standard Entity Framework Core Migration
-https://docs.microsoft.com/en-us/ef/core/managing-schemas/migrations/
-
-
-#### Caching
-Distributed Memory Cache
-L2 Cache
-
-#### Import
-```DataImportAttribute(Uri)``` 
+Caching, importing, creating, migration.
 
 ***
