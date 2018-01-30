@@ -1,6 +1,4 @@
-Providers are what you can call _almost_ required dependencies.  
-
-#### Table of Contents
+### Table of Contents
 * [Summary](providers#summary)
 * [Registration](providers#registering)
 * [Implementations](providers#implementations)
