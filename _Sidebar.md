@@ -10,11 +10,8 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * **[[Models]]**
-  * [Criteria](models-criteria)
 * **[[Services]]**
 * [[Controllers]]
-  * [Request](controllers-request)
-  * [Response](controllers-response)
 * **[[Views]]**
 * [[Api]]
 #### Appendix
