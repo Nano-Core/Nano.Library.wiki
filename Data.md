@@ -88,10 +88,9 @@ The data providers currently supported by Nano, can be referenced in the [Append
 
 ### Data Registration
 The data context and data provider must be registered as dependencies.  
+Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data context and data provider implementations as generic type parameters.  
 
-Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data context and data provider implementations as generic type parameters.
-
-The ```BaseDbContext``` abstraction is by default registered to resolve to ```DefaultDbContext```. When registering a custom data context implementation, the registration is mitigated to the ```TContext``` generic type parameter.  
+By default, the ```BaseDbContext``` dependency is registered to resolve to ```DefaultDbContext```. When registering a custom data context implementation, the registration is mitigated, and both base classes will resolve to the ```TContext``` generic type parameter implementation.  
 
 ##### Sample Implementation
 ```csharp
