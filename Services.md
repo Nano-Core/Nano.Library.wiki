@@ -1,11 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Operations](#operations)
-  * [Get](#get-operations) 
-  * [Add](#add-operations) 
-  * [Add or Update](#add-or-update-operations) 
-  * [Update](#update-operations) 
-  * [Delete](#delete-operations) 
 
 *** 
 
