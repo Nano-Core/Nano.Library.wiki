@@ -1,3 +1,6 @@
+
+Request / Response samples (json and xml) - consider in appendix
+
 ### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
@@ -89,6 +92,9 @@ When passing requests with entities as json body, they are deserialized, but rem
 
 When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
 
+Use shadow properties to pass references for models being sent  to controllers as json. 
+
+
 ```csharp
 var settings = new JsonSerializerSettings
 {
@@ -131,3 +137,12 @@ When content type is html, the request is redirected to ```home/error/```, which
 ```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
 
 ***
+
+### Home Controller
+        public virtual IActionResult Index() // return Ok();
+        Error([FromRoute][FromQuery]string code) // return View(code)
+        [HttpGet] [ActionName("Ping")] public virtual IActionResult GetPing() // return Ok();
+        [HttpOptions] ActionName("Options")] GetOptions() // return Ok();
+        [HttpGet] [ActionName("Version")] GetVersion() // this.Ok(this.HttpContext.GetRequestedApiVersion())
+        [HttpGet] [HttpPost] [ActionName("Language")] SetLanguage([FromQuery][FromHeader(Name = "Accept-Language")][Required]string code, string returnUrl)
+
