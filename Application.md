@@ -18,11 +18,10 @@ A few abstractions and interfaces are used to control an application.
 
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
 
-The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application (see later).  
+The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application.  
 
-The abstract class ```BaseApplication```, implements ```IApplication```. The class contains a static method ```ConfigureApp<TApplication>()```, having the responsibility of initializing and configuring the dependencies used by Nano. The ```appsettings``` configuration file is read and 
-
-allows for control the registered services and their behavior. More about that later...  
+The abstract class ```BaseApplication```, implements ```IApplication```.  
+Most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, responsible for initializing and configuring dependencies required by Nano. The ```appsettings``` configuration file defines the behavior of services registered by Nano.
 
 The ```DefaultApplication``` derives directly from ```BaseApplication<IConfiguration>```, using the default Microsoft ```IConfiguration``` as generic parameter type. It has concrete implementations of all members from ```IApplication``` / ```BaseApplication<TApplication>```.  
 
