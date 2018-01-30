@@ -1,5 +1,4 @@
 ### Table of Contents
-* [Summary](#summary)
 * [App Section](#app-section)
 * [Data Section](#data-section)
 * [Logging Section](#logging-section)
@@ -7,11 +6,8 @@
 
 ***
 
-### Summary
-The different section of the Nano configuration file, loaded from ```appsettings.{environment}.json```.  
-Default values listed for all variables.  
-
 ### App Section
+Default values listed.
 ```json
 "App": {
   "Name": "Application",
@@ -82,6 +78,7 @@ The cultures supported by the application for requests and user-interface.
 ***
 
 ### Data Section
+Default values listed.
 ```json
 "Data": {
   "BatchSize": "25",
@@ -123,6 +120,7 @@ A template for a connection-string is shown in the sample below. Any valid conne
 ***
 
 ### Logging Section
+Default values listed.
 ```json
 "Logging": {
   "LogLevel": "Information",
@@ -154,6 +152,7 @@ Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minim
 ***
 
 ### Eventing Section
+Default values listed.
 ```json
 "Eventing": {
   "Host": null,
