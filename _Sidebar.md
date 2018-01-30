@@ -28,4 +28,4 @@
 * **[[Solution]]**
 * **[[App Settings]]**
 * **[[Supported Providers]]**
-* **[[Injected Dependencies]]**
+* **[[Application Aspects]]**
