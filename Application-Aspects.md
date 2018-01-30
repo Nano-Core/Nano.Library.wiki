@@ -1,4 +1,3 @@
-```  
 #### Nano Dependencies
 * The ```IApplication``` interface is registered to resolve to the application implementation.
 * The ```IConfiguration``` interface is registered as a singleton dependency, and all sections is loaded into to different types of config option instances, that gets registered as dependencies as well.  
