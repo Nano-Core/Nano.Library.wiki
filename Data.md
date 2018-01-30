@@ -7,7 +7,7 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
 * **[Model Mappings](#model-mappings)**
-* **[Dependency Injection](#data-dependency-injection)**
+* **[Dependency Injection](#dependency-injection)**
 
 *** 
 
