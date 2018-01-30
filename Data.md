@@ -1,4 +1,6 @@
-Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
+Data access management in Nano.  
+That includes database creation, transaction management and object-relation-mapping.
+
 
 #### Table of Contents
 * **[Summary](data#summary)**
@@ -7,6 +9,7 @@ Nano uses ```EntityFrameworkCore``` to manage data context, and to map object mo
 *** 
 
 ### Summary
+Nano uses ```EntityFrameworkCore``` to manage data context, and to map object models to relational database infrastructures.  
   
 
 
