@@ -80,7 +80,7 @@ Nano controllers has the ```IEventing``` dependency injected, and publishing fro
 
 ##### Sample Implementation
 ```csharp
-public Task Publish()
+public void Publish()
 {
     var @event = new MyEvent();
     this.Eventing.PublishAsync(@event);
