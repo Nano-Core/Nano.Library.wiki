@@ -1,12 +1,24 @@
-Nano features a lot of features, commonly required and used by applications.  
+### Table of Contents
+* [Summary](#summary)
+* [Providers](#providers)
+* [Nano Dependencies](#nano-dependencies)
+* [Service Dependencies](#service-dependencies)
+
+*** 
+
+### Summary
+Nano contains many features, that is commonly required or needed by applications.  
 This ranges from data context interface, logging, configuration, documentation, services, routing, versioning, controllers and much more. Below is a non-exhausted list of features covered by Nano.
 
-#### Providers
+*** 
+
+### Providers
 * Data - Data storage provider and model to data context mapping.
 * Logging - Logging provider and output sink.
-* Eventing - Message queuing. Publish / subscribe topology. 
+* Eventing - Message queuing, publish / subscribe topology. 
 
-#### Abstractions and Interfaces
+*** 
+### Nano Dependencies
 * Application - Startup class, ```startup.cs```. Derive from ```DefaultApplication```.
 * Controllers - Application http endpoints, annotated model state validation. Derive from ```DefaultController```.
 * Services - Generic service interface interacting with the data context. Unit-of-work pattern, scoped transaction, annotated event publication.
@@ -15,11 +27,9 @@ This ranges from data context interface, logging, configuration, documentation, 
 * Models Mappings - The mappings of models and their properties to the data context. Derive from ```DefaultEntityMapping```.
 * Query Criteria - The contract for querying models of a controller. Includes Pagination, Ordering and custom Criteria implementation. Derive from ```DefaultQueryCriteria```.  
 
+***
 
-
-Supported Features and Aspects
-Service Dependencies
-
+### Service Dependencies
 Many application parts belonging to both Nano and to various third-party service providers, gets injected and configured when the application is being defined and built.  
 * Api Client (rpc), ```.AddApi()```. Adds api client (rpc) dependencies.
 * Api Versioning, ```.AddVersioning()```. Adds versioning, using request header.
@@ -39,3 +49,4 @@ Many application parts belonging to both Nano and to various third-party service
 * Build and Migrate Database - Deploy database and migration changes.
 * Additional application parts, services, components and assembly defined dependencies.  
 
+***
