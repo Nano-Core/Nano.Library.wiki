@@ -4,6 +4,8 @@ Nano registers logging dependencies for the logging provider, and all logging is
 #### Table of Contents
 * **[Summary](#summary)**
 * **[Configuration](#configuration)**
+* **[Logging Provider](#dependency-logging-provider)**
+* **[Dependency Injection](#dependency-injection)**
 
 *** 
 
