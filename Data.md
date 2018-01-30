@@ -86,26 +86,6 @@ The data providers currently supported by Nano, can be referenced in the [Append
 
 ***
 
-### Model Mappings
-The models in the application, needs to be mapped and known to the data context.  
-
-When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
-
-The details about model mappings is covered in [Models - Data Mappings](models-mappings).  
-
-##### Sample Implementation 
-```csharp
-protected override void OnModelCreating(ModelBuilder builder)
-{
-    base.OnModelCreating(builder);
-
-    builder
-        .AddMapping<MyEntity, MyEntityMapping>();
-}
-```
-
-*** 
-
 ### Dependency Injection
 The data context and data provider must be registered as dependencies.  
 Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data context and data provider implementations as generic type parameters.
@@ -127,5 +107,25 @@ Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data c
 * ```Nano.Services.Interfaces.IServiceSpatial```
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
+
+***
+
+### Model Mappings
+The models in the application, needs to be mapped and known to the data context.  
+
+When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
+
+The details about model mappings is covered in [Models - Data Mappings](models-mappings).  
+
+##### Sample Implementation 
+```csharp
+protected override void OnModelCreating(ModelBuilder builder)
+{
+    base.OnModelCreating(builder);
+
+    builder
+        .AddMapping<MyEntity, MyEntityMapping>();
+}
+```
 
 ***
