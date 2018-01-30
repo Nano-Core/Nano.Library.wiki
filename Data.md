@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Config](#configuration)
+* [Configuration](#configuration)
 * [Data Context](#data-context)
 * [Data Provider](#data-provider)
 * [Data Registration](#data-registration)
