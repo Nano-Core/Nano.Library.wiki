@@ -9,7 +9,7 @@
   * **[[Data]]**
   * **[[Logging]]**
   * **[[Eventing]]**
-* [[Models]]
+* **[[Models]]**
   * [Criteria](models-criteria)
 * [[Services]]
 * [[Controllers]]
