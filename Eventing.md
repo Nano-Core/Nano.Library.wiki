@@ -2,9 +2,9 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Eventing Provider](#eventing-provider)
-* [Publishing Event](#publishing-event)
-* [Subscription Handler](#subscription-handler)
 * [Dependency Injection](#dependency-injection)
+* [Publish Event](#publish-event)
+* [Subscription Handler](#subscription-handler)
 
 *** 
 
@@ -73,7 +73,7 @@ For a full list of supported dependencies, see [Appendix: Injected Dependencies]
 
 *** 
 
-### Publishing Event
+### Publish Event
 An event can be published from anywhere within the application.  
 
 Nano controllers has the ```IEventing``` dependency injected, and publishing from one of it's actions is recommended. Either override an existing inherited action or implement a new one.  
