@@ -87,3 +87,9 @@ Document how to use shadow properties
 
         /// Sets the language of the consumer.
         [HttpGet] [HttpPost] [ActionName("Language")] SetLanguage([FromQuery][FromHeader(Name = "Accept-Language")][Required]string code, string returnUrl)
+
+
+### Routing 
+Controller Routing
+Base Route: ```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
+//[Route("[controller]/[action]/{id}.{format?}")] https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting
