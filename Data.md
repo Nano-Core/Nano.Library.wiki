@@ -88,19 +88,19 @@ The details about model mappings is covered in **[Model Data Mappings](models-ma
 
 ##### Sample Implementation 
 ```csharp
- protected override void OnModelCreating(ModelBuilder builder)
-        {
-            base.OnModelCreating(builder);
+protected override void OnModelCreating(ModelBuilder builder)
+{
+    base.OnModelCreating(builder);
 
-            builder
-                .AddMapping<MyEntity, MyEntityMapping>();
-        }
+    builder
+        .AddMapping<MyEntity, MyEntityMapping>();
+}
 ```
 
 *** 
 
 ### Data Dependencies
-When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected into constructors and other members.
+When configuring the data dependencies, the following interfaces are registered in the ```IServiceCollection```, and may be injected throughout the application.
 * ```Nano.Data.DataOptions```
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.Interfaces.IDataProvider```
