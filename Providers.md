@@ -1,4 +1,4 @@
-Providers are what you can call _almost required_ dependencies.  
+Providers are what you can call _almost_ required dependencies.  
 
 #### Table of Contents
 * [Summary](providers#summary)
