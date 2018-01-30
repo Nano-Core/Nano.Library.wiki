@@ -13,7 +13,7 @@
   * [Criteria](models-criteria)
 * **[[Services]]**
 * [[Controllers]]
-* [[Views]]
+* **[[Views]]**
 #### Appendix
 * **[[App Settings]]**
 * [[Application Aspects]]
