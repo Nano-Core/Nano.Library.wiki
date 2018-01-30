@@ -1,8 +1,4 @@
-Nano supports different ways of publishing and subscribing to events.  
-
-Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published, and consumed through subscriptions.  
-
-#### Table of Contents
+### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Eventing Provider](#eventing-provider)
@@ -12,9 +8,11 @@ Adding eventing annotations to model implementations, provides a way of synchron
 *** 
 
 ### Summary
-Nano registers the interfaces ```ILogger``` and ```ILogger<T>``` during application startup. 
+Nano supports different ways of publishing and subscribing to events.  
 
-The ```ILoggingProvider``` is registered during startup, and the implementing type defines the logging provider used in the application.  
+Adding eventing annotations to model implementations, provides a way of synchronizing entities between applications. Additionally, custom event models can be implemented and published, and consumed through subscriptions.  
+
+The ```ILoggingProvider``` is registered during startup, and the implementing type defines the eventing provider used in the application. Furthmore, the interface ```IEventing``` is registered as well, and defines the entry to publishing and subscribing to events.  
 
 *** 
 
