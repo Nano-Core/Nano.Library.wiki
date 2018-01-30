@@ -75,6 +75,7 @@ Annotating a model with the ```DataImportAttribute(...)```, will instruct Nano t
 
 The features is mostly used when operating with in-memory databases, and data should be seeded every time the application starts up.  
 
+##### Sample Implementation
 ```csharp
 using Nano.Data.Attributes;
 using Nano.Models;
@@ -87,10 +88,6 @@ public class MyEntity : DefaultEntity
 ```
 
 ***
-
-
-
-
 
 ### Eventing Annotations
 Many situations in building micro-services, demands one service to publish and other service subscribing to an event. This isn't revolutionary, and popularly referred to as public / subscribe pattern within message queuing. Often, and when the business domain is divided correctly, the interchange of information between services, can be limited to a notification of a change to a model.  
@@ -108,6 +105,9 @@ public class EntityEvent
     public virtual EntityState State { get; set; }
 }
 ```
+
+
+
 ##### Publish
 When annoting with the ```PublishAttribute```, the model will be published through the registered ```IEventingProvider``` dependency. 
 ```csharp
@@ -117,6 +117,8 @@ public class MyEntity : DefaultEntity
 
 }
 ```
+
+
 
 ##### Subscribe
 The ```SubscribeAttribute``` ensures a published ```EntityEvent``` is received by the subscribing service.
@@ -131,5 +133,11 @@ When a service receives an annotated event that is subscribes to, the build-in `
 
 ***
 
+
+
+
 ### Validation Annotations
+The standard model state validation in .Net Core applies.  
+
+
 PhoneNumberAttribute
