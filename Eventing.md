@@ -87,7 +87,7 @@ public void Publish()
 }
 ```
 
-### Null Eventing
+#### Null Eventing
 By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation. 
 
 ***
