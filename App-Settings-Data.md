@@ -1,6 +1,8 @@
 Data section of ```appsettings.json```, and description of variables.  
 Default values listed.  
 
+***
+
 ### Section
 ```json
 "Data": {
