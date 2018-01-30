@@ -2,12 +2,12 @@ Data access management in Nano.
 That includes database creation, transaction management and object-relation-mapping.
 
 #### Table of Contents
-* **[Summary](#summary)**
-* **[Configuration](#configuration)**
-* **[Data Context](#data-context)**
-* **[Data Provider](#data-provider)**
-* **[Model Mappings](#model-mappings)**
-* **[Dependency Injection](#dependency-injection)**
+* [Summary](#summary)
+* [Configuration](#configuration)
+* [Data Context](#data-context)
+* [Data Provider](#data-provider)
+* [Model Mappings](#model-mappings)
+* [Dependency Injection](#dependency-injection)
 
 *** 
 
@@ -29,7 +29,7 @@ The ```Data``` section of the configuration defines the behavior related of data
 
 The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See **[Appendix - App Settings - Data](app-settings-data)** for details about the section and the meaning of the variables.  
+See [Appendix - App Settings - Data](app-settings-data) for details about the section and the meaning of the variables.  
 
 ##### Data Section
 ```json
@@ -79,7 +79,7 @@ Nano provides several data providers (and more added on request), so usually the
 
 Data providers implements the interface ```IDataProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the data provider.  
 
-The data providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
+The data providers currently supported by Nano, can be referenced in the [Appendix - Supported Providers](supported-providers).  
 
 ***
 
@@ -88,7 +88,7 @@ The models in the application, needs to be mapped and known to the data context.
 
 When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
 
-The details about model mappings is covered in **[Model Data Mappings](models-mappings)**.  
+The details about model mappings is covered in [Model Data Mappings](models-mappings).  
 
 ##### Sample Implementation 
 ```csharp
