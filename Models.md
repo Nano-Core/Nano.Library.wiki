@@ -1,5 +1,3 @@
-***
-
 ### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
