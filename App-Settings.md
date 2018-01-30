@@ -1,4 +1,5 @@
 ### Table of Contents
+* [Summary](#summary)
 * [App Section](#app-section)
 * [Data Section](#data-section)
 * [Logging Section](#logging-section)
