@@ -1,4 +1,4 @@
-App section of ```appsettings.json```.
+App section of ```appsettings.json```, and description of variables.
 
 ### Section
 ```json
