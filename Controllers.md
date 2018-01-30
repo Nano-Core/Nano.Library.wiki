@@ -108,4 +108,8 @@ public class Error
 ``` 
 When content type is html, the request is redirected to ```home/error/```, which displays the summary and list of errors using the Error view.
 
+***
+
 ### Model Validation
+
+***
