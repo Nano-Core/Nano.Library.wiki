@@ -1,13 +1,17 @@
-Providers are application scoped dependencies, that are common for all applications. They are injected when building the ```WebHost```, and registers dependencies and initializes 
+### Table of Contents
+* [Data](#data)
+* [Logging](#logging)
+* [Eventing](#eventing)
 
-Nano Supports the following provider types and implementations:  
-#### Data
+***
+
+### Data
 * ```InMemoryProvider```
 * ```MySqlProvider```
 * ```SqlServerProvider```
 
-#### Logging
+### Logging
 * ```SerilogProvider```
 
-#### Eventing
+### Eventing
 * ```EasyNetQProvider```
