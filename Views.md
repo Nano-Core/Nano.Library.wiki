@@ -1,6 +1,5 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Embedded Views](#embedded-views)
 * [Localization](#localization)
 
 *** 
