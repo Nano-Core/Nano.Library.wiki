@@ -1,9 +1,16 @@
-Generic views are embedded within the Nano library, and allows simple administration page for your application. Views can be overridden when more complex user-interface requirements are demanded.  
+### Table of Contents
+* [Summary](#summary)
+* [Embedded Views](#embedded-views)
+* [Localization](#localization)
 
-Currently, the included ```HomeController``` in Nano, embeds two views.  
-* Index
-* Error  
+*** 
 
+### Summary
+Nano contains embedded views for Index, Details, Create, Update and Delete.  
+
+The views provides a simple web interface for administering models implementing by ```DefaultController<TEntity, TCriteria>```. They can be overridden i your own applications, to provide a customized more user-friendly interface.  
+
+The ```HomeController``` is also associated with embedded views in Nano. That includes views for Index and Error actions. 
 
 ### Localization
-Localization is enabled for all cultures defined in ```AppOptions```, and the engine will search localized views for all supported languages. If no language is specified, the default culture will be applied.
+Nano will return localized views, for a supported cultures, defined in ```AppOptions```. if no localized view can be found, or if no language is specified in the request, default culture is used.
