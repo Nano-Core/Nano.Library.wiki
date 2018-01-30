@@ -6,6 +6,7 @@
  
 ### Summary
 The configuration using ```appsettings.{environment}.json```.  
+
 It's divided into four sections - App, Data, Logging and Eventing. An object model translates to the structure for each section, and are all registered as dependencies during startup, thus available to be injected in your application, if needed.
 
 The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
