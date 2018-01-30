@@ -94,8 +94,9 @@ public class MyEntity : DefaultEntity
 ### Eventing Annotations
 When building micro-service applications, managing relations and dependencies of shared models, becomes a challenge. The eventing attributes provides a very simple method publishing change notifications in one application, and subscribing to it in another.  
 
-Eventing attributes is similar to database foregin-key relations, just in between services.
-The ```PublishAttribute``` publishes an ```EntityEvent``` whenever an instance is either created or deleted. Models annotated with ```SubscribeAttribute``` has an event handler registered during application startup, that likewise creates or deletes the instance, when an event is received.  
+Eventing attributes is similar to database foregin-key relations, just in between services. The ```PublishAttribute``` publishes an ```EntityEvent``` whenever an instance is either created or deleted. When receiving an event subscribed to by a model annotated with the ```SubscribeAttribute```, the built-in ```EntityEventHandler``` handles the event, and likewise creates or deletes the instance.  
+
+The name of the model in the involved applications must be identical, and they will share the same primary key.
 
 ##### Sample Implementation
 ```csharp
@@ -106,12 +107,8 @@ public class MyEntity : DefaultEntity
 
 }
 ```
-When a service receives an annotated event that is subscribes to, the build-in ```EntityEventHandler``` is instantiated and its ```CallbackAsync(...)``` is invoked. The handler resolves the ```IService``` dependency, and changes the event accordingly. The service needs a model with the same name, and will share the same primary key. The benefit is that each of the services using a particular model, can associate their own data points as needed, and the same global identifier remains across all services.
 
 ***
-
-
-
 
 ### Validation Annotations
 The standard model state validation from .Net Core applies.  See [Model State Validation](controllers#model-state-validation) for further details.
