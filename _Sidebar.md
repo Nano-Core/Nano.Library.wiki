@@ -27,6 +27,5 @@
 #### **[[Appendix]]**
 * **[[Solution]]**
 * **[[App Settings]]**
-* **[[Application Dependencies]]**
 * **[[Supported Providers]]**
 * **[[Injected Dependencies]]**
