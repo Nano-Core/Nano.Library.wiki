@@ -7,49 +7,37 @@ The configuration in Nano, is managed through ```appsettings.{environment}.json`
 ***
  
 ### Summary
-The majority of variables is associated with a default, and may be omitted. It's recommended to keep all variables, for added clarity within configuration. Variables may be overridden, by use of environmental variables. Defining an environmental variable having the same path|name, as the config file counterpart, will override it's value. Can also be overridden by command-line arguments.
+The configuration is divided into four sections - App, Data, Logging and Eventing. An object model translates to the structure for each section, and are all registered as dependencies during startup, thus available to be injected in your application, if needed.
 
-When building the ```WebHost```, the configuration is initialized and config option registered.  
-When invoking ```ConfgureApp<MyApplication>()``` in the ```Main()``` method of ```program.cs```, as explained in the [[Application]] page, the  ```appsettings.json``` is loaded into an instance of ```IConfiguration```, and services related to configuration are registered - ready to be injected throughout the application.  
+The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
 
-For a complete configuration sample, see [Appendix: appsettings.json](app-settings).
+Variables may be overridden, by the use of command-line arguments or environmental variables, using the same path|name. 
+The order is as follows:
+* App Settings
+* Command-Line Arguments
+* Environmental Variables
+
+Each section and their variables are described in detail, in **[Appendix - App Settings](app-settings)**.
 
 ***
 
 ### Custom Sections
-Extending the ```appsettings.json``` with custom sections and settings, is straight forward.  
+Extending the configuration and adding custom sections, obtaining the same registration and behavior as the existing Nano sections, is straight forward. Nano provides the ```IServiceCollection``` extension method ```.AddOptions<TOption>(...)```, registering the dependency of a custom configuration section. The ```TOption``` generic type paramter, defines the object model, the section will be deserialized into.  
 
-First, implement the object model corresponding to the section structure, as shown below.
+##### Sample
+First, the object model.
 ```csharp
 public class MyOptions
 {
     // Properties...
 }
 ```
-Next, during startup, invoke the extension method ```IServiceCollection.AddOptions<MyOptions>(...)```. Pass the name of the section, and notice how the object model implementation is used as the generic type parameter. 
+Second, register the dependency.
 ```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-using Nano.App.Extensions;
-
-namespace Org
+.ConfigureServices(x =>
 {
-    public class Program
-    {
-        public static void Main()
-        {
-            DefaultApplication
-                .ConfigureApp<MyApplication>()
-                .ConfigureServices(x =>
-                {
-                    x.AddOptions<MyOptions>("mySection");
-                })
-                .Build()
-                .Run();
-        }
-    }
-}
+    x.AddOptions<MyOptions>("mySection");
+})
 ```
-Now, the config section is mapped to ```MyOptions```, and will be populated from the section in the configuration, when application is initialized.
 
 ***
