@@ -11,5 +11,9 @@ The views provides a simple web interface for administering models implementing 
 
 The ```HomeController``` is also associated with embedded views in Nano. That includes views for Index and Error actions. 
 
+***
+
 ### Localization
 Nano will return localized views, for a supported cultures, defined in ```AppOptions```. if no localized view can be found, or if no language is specified in the request, default culture is used.
+
+***
