@@ -33,7 +33,7 @@ The ```appsettings.{environment}.json``` contains the configurational informatio
 
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is serialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-The ```App``` section of the configuration file, is shown below. Default values listed.  
+See **[Appendix - App Settings](app-settings)** for details about the app section and the meaning of the variables.
 
 ##### App Section
 ```json
@@ -64,46 +64,6 @@ The ```App``` section of the configuration file, is shown below. Default values 
   }
 }
 ```
-
-##### App Variables
-**```Name```**  
-The name of the application.  
-Used with swagger-gen documentation.  
-
-**```Description```**:  
-A description of the application.  
-Used with swagger-gen documentation.  
-
-**```Version```**  
-The current version of the application.  
-Used with swagger-gen documentation.  
-
-**```TermsOfService```**  
-The terms of service associated with the application.  
-Used with swagger-gen documentation.  
-
-**```Contact```**:  
-The contact information of the person or organization.  
-Used with swagger-gen documentation.  
-* **```Name```**: The contact name.
-* **```Email```**: The contact email address.
-* **```Url```**: The contact url (if any).
-
-**```License```**:  
-The license information associated with the application.  
-Used with swagger-gen documentation.  
-* **```Name```**: The name of the license.   
-* **```Url```**: Reference to the license of the application.  
-
-**```Hosting```**  
-The configurable hosting parameters.  
-* **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
-* **```Ports```** The ports that the application will be configured to listen and respond to.  
-
-**```Cultures```**  
-The cultures supported by the application for requests and user-interface.  
-* **```Default```**: The default locale.  
-* **```Supported```**: Other supported locales.  
 
 *** 
 
