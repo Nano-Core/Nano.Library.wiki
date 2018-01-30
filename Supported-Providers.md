@@ -10,8 +10,14 @@
 * ```MySqlProvider```
 * ```SqlServerProvider```
 
+***
+
 ### Logging
 * ```SerilogProvider```
 
+***
+
 ### Eventing
 * ```EasyNetQProvider```
+
+***
