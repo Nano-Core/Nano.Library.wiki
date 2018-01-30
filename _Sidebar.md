@@ -13,10 +13,7 @@
   * [Criteria](models-criteria)
 * **[[Services]]**
 * [[Controllers]]
-* [[Api]]
 * [[Views]]
-* [Audit](models-audit)
-* [Eventing](controllers-eventing)
 #### [[Appendix]]
 * **[[App Settings]]**
   * **[App](App-Settings-app)**
@@ -25,3 +22,7 @@
   * **[Eventing](app-settings-eventing)**
 * [[Application Aspects]]
 * **[[Supported Providers]]**
+
+* [[Api]]
+* [Audit](models-audit)
+* [Eventing](controllers-eventing)
