@@ -11,7 +11,7 @@
   * **[[Eventing]]**
 * **[[Models]]**
   * [Criteria](models-criteria)
-* [[Services]]
+* **[[Services]]**
 * [[Controllers]]
 * [[Api]]
 * [[Views]]
