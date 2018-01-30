@@ -6,7 +6,7 @@ It's recommended to start out by following **[The Quick Guide](Quick-Guide)**, t
 
 Next, continue reading **[The Library](The-Library)** section, to get a more comprehensive understanding, and to learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano.  
 
-Last, use the **[The Appendix](Appendix)** as reference of key the aspects of Nano.  
+Last, use the **[The Appendix](Appendix)** as reference for key aspects of Nano.  
 
 *** 
 
