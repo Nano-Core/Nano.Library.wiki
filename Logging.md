@@ -1,6 +1,4 @@
-Nano implements the normal .Net Core logging interfaces.  
-
-#### Table of Contents
+### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Logging Provider](#logging-provider)
