@@ -6,7 +6,7 @@ That includes database creation, transaction management and object-relation-mapp
 * **[Configuration](#configuration)**
 * **[Data Context](#data-context)**
 * **[Data Provider](#data-provider)**
-* **[Data Model Mappings](#data-model-mappings)**
+* **[Model Mappings](#model-mappings)**
 * **[Dependency Injection](#data-dependency-injection)**
 
 *** 
@@ -81,7 +81,7 @@ The data providers currently supported by Nano, can be referenced in the **[Appe
 
 ***
 
-### Data Model Mappings
+### Model Mappings
 The models in the application, needs to be mapped and known to the data context.  
 
 When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
