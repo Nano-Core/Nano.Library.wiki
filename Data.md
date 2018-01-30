@@ -38,6 +38,7 @@ See [Appendix - App Settings - Data](app-settings-data) for details about the se
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseSoftDeletetion": true, 
+  "UseCreateDatabase": true,
   "ConnectionString": "Server={host};Database={database};Uid={userId};Pwd={password}"
 }
 ```
