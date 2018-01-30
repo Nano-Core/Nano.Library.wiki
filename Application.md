@@ -17,14 +17,13 @@ The following topics covers applications.
 A few abstractions and interfaces are used to control an application.  
 This resembles the ```startup.cs``` class you would normally implement, but includes much more.
 
-![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
-
 The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application.  
 
-The abstract class ```BaseApplication```, implements ```IApplication```.  
-Most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, responsible for initializing and configuring dependencies required by Nano. The ```appsettings``` configuration file defines the behavior of services registered by Nano.
+The abstract class ```BaseApplication```, implements ```IApplication```. Most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, responsible for initializing and configuring dependencies required by Nano. The ```appsettings``` configuration file defines the behavior of services registered by Nano.
 
-The ```DefaultApplication``` class derives from ```BaseApplication```. 
+The ```DefaultApplication``` class derives from ```BaseApplication```. It's the concrete implementation of the application startup class.  
+
+![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
 
 *** 
 
