@@ -3,7 +3,7 @@ Nano implements the normal .Net Core logging interfaces.
 #### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
-* [Logging Provider](#dependency-logging-provider)
+* [Logging Provider](#logging-provider)
 * [Dependency Injection](#dependency-injection)
 
 *** 
