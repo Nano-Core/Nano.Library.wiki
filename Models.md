@@ -165,7 +165,7 @@ public class MyEntity : DefaultEntity
 ***
 
 ### Validation Annotations
-The standard model state validation from .Net Core applies.  See [Model State Validation](controllers#model-state-validation) for further details.
+The standard model state validation from .Net Core applies.  See [Model Validation](controllers#model-validation) for further details.
 
 Nano implements a attribute for validating a phone number, the ```PhoneNumberAttribute```. 
 ##### Sample Implementation
