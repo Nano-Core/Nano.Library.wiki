@@ -2,7 +2,8 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Eventing Provider](#eventing-provider)
-* [Eventing Subscriptions](#eventing-subscriptions)
+* [Publish Event](#publish-event)
+* [Subscribe Event](#Subscribe-event)
 * [Dependency Injection](#dependency-injection)
 
 *** 
@@ -72,14 +73,54 @@ For a full list of supported dependencies, see [Appendix: Injected Dependencies]
 
 *** 
 
-### Eventing Subscriptions
+### Publish Event
+An event can be published from anywhere within the application.  
+
+Nano controllers has the ```IEventing``` dependency injected, and publishing from one of it's actions is recommended. Either override an existing inherited action or implement a new one.  
+
+##### Sample Implementation
+```csharp
+public Task Publish()
+{
+    var @event = new MyEvent();
+    this.Eventing.PublishAsync(@event);
+}
+```
+
+### Null Eventing
+By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation. 
+
+***
+
+### Subscribe Event
 Subscribing to an event requires an event handler implementation.  
 
-Implementing the interface ```IEventingHandler<TEvent>``` ensures that the event handler is registered during startup, and the subscription is configured to listen for incoming events. The method ```CallbackAsync(...)``` is invoked for evert event received.
+Implementing the interface ```IEventingHandler<TEvent>``` ensures that the event handler is registered during startup, and the subscription is configured to listen for incoming events. The method ```CallbackAsync(...)``` is invoked for evert event received.  
 
-It's recommended to share the event model, as both the publisher and subscriber must understand the object model.   
+It's recommended to share the event model, as both the publisher and subscriber must understand the object model.  
 
-#### Null Eventing
-By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation.  
+```csharp
+using System;
+using Nano.Eventing.Interfaces;
+using Nano.Services.Interfaces;
+
+namespace Org
+{
+    public class MyEventHandler : IEventingHandler<MyEvent>
+    {
+        protected virtual IService Service { get; }
+
+        public MyEventHandler(IService service)
+        {
+            this.Service = service;
+        }
+
+        public void CallbackAsync(MyEvent @event)
+        {
+            // Event logic.
+        }
+    }
+}
+```
 
 ***
