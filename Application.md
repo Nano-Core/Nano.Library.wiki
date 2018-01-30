@@ -5,11 +5,11 @@ The implementation isn't much different from the regular approach, when building
 The following topics covers applications.
 
 #### Table of Contents
-* **[Summary](#summary)**
-* **[Config](#config)**
-* **[Start-Up](#start-up)**
-* **[Build and Run](#build-and-run)**
-* **[Injected Services](#injected-services)**
+* [Summary](#summary)
+* [Config](#config)
+* [Start-Up](#start-up)
+* [Build and Run](#build-and-run)
+* [Injected Services](#injected-services)
 
 *** 
 
@@ -29,11 +29,11 @@ The ```DefaultApplication``` class derives from ```BaseApplication```. It's the 
 *** 
 
 ### Config
-The ```appsettings.{environment}.json``` contains the configurational information used by Nano, when initializing and building the application. Read more about the **[[Configuration]]**.  
+The ```appsettings.{environment}.json``` contains the configurational information used by Nano, when initializing and building the application. Read more about [The Configuration](configuration).  
 
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is serialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See **[Appendix - App Settings](app-settings)** for details about the app section and the meaning of the variables.
+See [Appendix - App Settings](app-settings) for details about the app section and the meaning of the variables.
 
 ##### App Section
 ```json
@@ -141,6 +141,6 @@ Nano configures the following, when building the ```WebHost```.
 * Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
  
-Additionally, Nano initializes and configures common application dependencies, for services like session, versioning, documentation, exception handling, localization, routing, serialization, data access, logging, and much more. For a full list of services, see **[[Application Aspects]]**.
+Additionally, Nano initializes and configures common application dependencies, for services like session, versioning, documentation, exception handling, localization, routing, serialization, data access, logging, and much more. For a full list of services, see [[Application Aspects]].
 
 ***
