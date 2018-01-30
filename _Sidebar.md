@@ -10,7 +10,7 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * [[Models]]
-  * [[Criteria]]
+  * [Criteria](models-criteria)
 * [[Services]]
 * [[Controllers]]
 * [[Api]]
