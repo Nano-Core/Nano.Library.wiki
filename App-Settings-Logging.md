@@ -18,6 +18,8 @@ Default values listed.
 }
 ```
 
+***
+
 ### Variables
 **```LogLevel```**  
 The minimum severity of which logging is performed.  
@@ -31,3 +33,5 @@ Only ```Console``` is currently supported.
 Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
 * **```Namespace```** The namespace.  
 * **```LogLevel```**  the log-level override for the namespace.
+
+***
