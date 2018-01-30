@@ -137,7 +137,19 @@ When a service receives an annotated event that is subscribes to, the build-in `
 
 
 ### Validation Annotations
-The standard model state validation in .Net Core applies.  
+The standard model state validation from .Net Core applies.  See [Model State Validation](controllers#model-state-validation) for further details.
 
+Nano implements a attribute for validating a phone number, the ```PhoneNumberAttribute```. 
+##### Sample Implementation
+```csharp
+using Nano.Models;
+using Nano.Models.Attributes;
 
-PhoneNumberAttribute
+public class MyEntity : DefaultEntity
+{
+    [PhoneNumber]
+    public virtual string PhoneNumber { get; set; }
+}
+```
+
+***
