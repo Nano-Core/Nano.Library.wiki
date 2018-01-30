@@ -10,6 +10,7 @@
 * [Error Handling](#error-handling)
 * [Model Validation](#model-validation)
 * [Publishing Events](#model-validation)
+* [Routing](#routing)
 
 *** 
 
@@ -88,6 +89,16 @@ When passing requests with entities as json body, they are deserialized, but rem
 
 When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
 
+```csharp
+var settings = new JsonSerializerSettings
+{
+    NullValueHandling = NullValueHandling.Ignore,
+    ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
+    PreserveReferencesHandling = PreserveReferencesHandling.None,
+    ContractResolver = new DefaultEntityContractResolver()
+};
+```
+
 ***
 
 ### Content Type Negotiation 
@@ -95,6 +106,7 @@ Content Type Negotiation (Json, xml, html, text)
 Xml, Json and Html Content-Type supported.  
 Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
 Working with web interfaces, use the controllers with Content-Type = "text/html" and View() will be returned. Otherwise raw response result data will be return in Json or Xml. 
+[Route("[controller]/[action]/{id}.{format?}")] https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting
 
 ***
 
@@ -112,5 +124,10 @@ When content type is html, the request is redirected to ```home/error/```, which
 ***
 
 ### Model Validation
+
+***
+
+### Routing
+```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
 
 ***
