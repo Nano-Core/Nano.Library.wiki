@@ -2,8 +2,7 @@ Providers are what you can call _almost required_ dependencies.
 
 #### Table of Contents
 * [Summary](providers#summary)
-* [Provider Order](providers#provider-order)
-* [Registering Providers](providers#registering-providers)
+* [Registration](providers#registering)
 
 *** 
 
@@ -13,66 +12,24 @@ Even though a provider may be omitted in the application, it's rarely the prefer
 
 The behavior and configuration of providers is defined in sections in ```appsettings.json``` file. Their dependencies are registered when building the application, and initialized when the applications starts up.  
 
-*** 
-
-### Provider Order!
-Be aware, that the order that the provider dependencies are registered and initialized matter!  
-
-The logging provider should be registered first, allowing other providers to inject dependency for logging. Next, the data provider and last eventing, as shown in the full provider sample below.
-
-
-**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
-
-
-```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-using Nano.App.Extensions;
-using Nano.Data.Providers.MySql;
-using Nano.Eventing.Providers.EasyNetQ;
-using Nano.Logging.Providers.Serilog;
-using Org.Data;
-
-namespace Org
-{
-    public class Program
-    {
-        public static void Main()
-        {
-            BaseApplication
-                .ConfigureApp<MyApplication>()
-                .ConfigureServices(x =>
-                {
-                    x.AddLogging<SerilogProvider>();
-                    x.AddDataContext<MySqlProvider, MyDbContext>();
-                    x.AddEventing<EasyNetQProvider>();
-                })
-                .Build()
-                .Run();
-        }
-    }
-}
-```
+The different providers are described in the sub-sections of this. This section emphasizes on registration and initialization of providers in general.  
 
 *** 
 
-### Registering Providers
-To finalize the application entry point implementation, provider dependencies needs to be registered, as shown by comment above. Nano supports three types of providers.
-* Data
-* Logging
-* Eventing
+### Registration
+To complete the application entry implementation, the dependencies for the providers must be registered.  
 
-Nano extends the ```IServiceCollection```, with methods for registering each provider type. Notice, that the data provider accepts a second generic parameter - the data context of entity framework core (see [[Data]] for details).  
+Nano extends the ```IServiceCollection```, with methods for registering the providers. 
 
-The snippet below, shows how each different provider type is registered and configured.
+##### Sample Implementation
 ```csharp
 .ConfigureServices(x =>
 {
-    x.AddLogging<SerilogProvider>(); // Logging Provider
-    x.AddDataContext<MySqlProvider, MyDbContext>(); // Data Provider
-    x.AddEventing<EasyNetQProvider>(); // Eventing Provider
+    x.AddLogging<TProvider>(); // Logging Provider
+    x.AddDataContext<TProvider, TContext>(); // Data Provider
+    x.AddEventing<TProvider>(); // Eventing Provider
 })
 ```
-For a full list of supported providers, see [Appendix: Supported Providers](supported-providers).
+**WARNING**: The order of which the dependencies are registered is important. It's recommended to register then provider for logging first, allowing subsequent registrations access to logging. Next, register the data provider, and last the provider for eventing.  
 
-***
+*** 
