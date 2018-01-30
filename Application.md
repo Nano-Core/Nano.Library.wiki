@@ -17,7 +17,7 @@ The following topics covers applications.
 A few abstractions and interfaces are used to control an application.  
 This resembles the ```startup.cs``` class you would normally implement, but includes much more.
 
-![Applications](../Images/Applications.png)
+![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
 
 The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application.  
 
