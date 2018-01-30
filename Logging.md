@@ -1,5 +1,4 @@
-
-Nano registers logging dependencies for the logging provider, and all logging is achieved through the registered interfaces ```ILogger``` and ```ILogger<T>```.  
+Nano implements the normal .Net Core logging interfaces.  
 
 #### Table of Contents
 * **[Summary](#summary)**
@@ -10,16 +9,17 @@ Nano registers logging dependencies for the logging provider, and all logging is
 *** 
 
 ### Summary
+Nano registers the interfaces ```ILogger``` and ```ILogger<T>``` during application startup. 
+
+The ```ILoggingProvider``` is registered during startup, and the implementing type defines the logging provider used in the application.  
 
 *** 
 
 ### Configuration
-The ```Logging``` section of the configuration defines the behavior related of logging.  
+The ```Logging``` section of the configuration defines the behavior and severity of logging in the application.  
 The section is serialized into an instance of ```LoggingOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See **[Appendix - App Settings - Logging](app-settings-logging)** for details about the section and the meaning of the variables.  
-
-This ```Logging``` section defines the behavior and severity of logging in the application.  
 
 ##### Logging Section
 ```json
@@ -38,44 +38,27 @@ This ```Logging``` section defines the behavior and severity of logging in the a
 }
 ```
 
-### Logging Provider
-Next, choose an implementation of ```ILoggingProvider```.  
-The interface contains a single method ```Configure(...)```, responsible for building the configuration required for the logging provider implementation.  
+***
 
-Nano currently supports the following provider types:
-* ```SerilogProvider```
+### Logging Provider
+Nano provides several logging providers (and more added on request), so usually there is no need to implement a custom data provider for your application.  
+
+Logging providers implements the interface ```ILoggingProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the logging provider.  
+
+The logging providers currently supported by Nano, can be referenced in the **[Appendix - Supported Providers](supported-providers)**.  
 
 *** 
 
 ### Logging Configuration
-Last, the logging provider must be registered as a dependency.  
+The logging provider must be registered as dependencies.
+Invoke the method .AddLogging<TProvider>(), using the logging provider implementation as generic type parameters.
 
-The sample below, shows how the ```Main()``` of ```program.cs``` should look, when using ```SerilogProvider``` as logging provider.  
-
-**WARNING**: The order of which provider dependencies gets configured, influences service availability during application initialization. It's recommended to follow the guide-lines described in [Provider Registration Order](Providers#provider-registration-order).  
+##### Sample Implementation
 ```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-using Nano.App.Extensions;
-using Nano.Logging.Providers.Serilog;
-
-namespace Org
+.ConfigureServices(x =>
 {
-    public class Program
-    {
-        public static void Main()
-        {
-            BaseApplication
-                .ConfigureApp<MyApplication>()
-                .ConfigureServices(x =>
-                {
-                    x.AddLogging<SerilogProvider>();
-                })
-                .Build()
-                .Run();
-        }
-    }
-}
+    x.AddLogging<SerilogProvider>();
+})
 ```
 
 *** 
