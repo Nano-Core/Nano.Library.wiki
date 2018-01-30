@@ -17,7 +17,7 @@ The ```IDataProvider``` is registered during startup, and the implementing type 
 
 The ```DbContext``` of Entity Framework is used in Nano, by the inheriting abstract class ```BaseDbContext```. Furthermore, the class ```DefaultDbContext``` derives from ```BaseDbContext```, and your custom data context implementation should derive from that. Both Nano data context implementations, overrides certain aspects of Entity Framework, in order to  extends it's functionality and to circumvent missing features.  
 
-Besides the above, the models in the application needs a corresponding data mapping implementation. This is covered in **[Data Mappings](models-mappings)**.  
+Besides the above, the models in the application needs a corresponding data mapping implementation. This is covered in **[Model Data Mappings](models-mappings)**.  
 
 ### Configuration
 The ```Data``` section of the configuration defines the behavior related of data access. The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
