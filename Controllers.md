@@ -139,10 +139,11 @@ When content type is html, the request is redirected to ```home/error/```, which
 ***
 
 ### Home Controller
-        public virtual IActionResult Index() // return Ok();
-        Error([FromRoute][FromQuery]string code) // return View(code)
-        [HttpGet] [ActionName("Ping")] public virtual IActionResult GetPing() // return Ok();
-        [HttpOptions] ActionName("Options")] GetOptions() // return Ok();
-        [HttpGet] [ActionName("Version")] GetVersion() // this.Ok(this.HttpContext.GetRequestedApiVersion())
-        [HttpGet] [HttpPost] [ActionName("Language")] SetLanguage([FromQuery][FromHeader(Name = "Accept-Language")][Required]string code, string returnUrl)
+* Index
+* Error
+* Ping
+* Options
+* Version
+* Language
 
+***
