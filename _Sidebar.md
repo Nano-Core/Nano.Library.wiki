@@ -16,6 +16,7 @@
   * [Request](controllers-request)
   * [Response](controllers-response)
 * **[[Views]]**
+* [[Api]]
 #### Appendix
 * **[[App Settings]]**
 * [[Application Aspects]]
