@@ -1,14 +1,12 @@
 Welcome to Nano Wiki.  
 
-*** 
-
 These pages covers documentation, guides and examples to assist comprehending and using Nano.  
 
-It's recommended to start out by following **[The Quick Guide](Quick-Guide)** implementing a simple service, to get familiarized with the various aspects of Nano. Optionally, check out this **[Sample Application](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
+It's recommended to start out, by following **[The Quick Guide](Quick-Guide)**, in order to get familiarized with the aspects of Nano. Alternatively, inspect the **[Sample Application](https://github.com/Nano-Core/Nano.Templates/tree/master/Nano.Templates.Simple)**.  
 
-Next, continue reading the library **[The Library](The-Library)** section, for a more comprehensive understanding, and learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano.  
+Next, continue reading **[The Library](The-Library)** section, to get a more comprehensive understanding, and to learn how to Configure, inject, extend, override and otherwise customize the behavior of Nano.  
 
-Last, use the **[The Appendix](Appendix)** to reference specific areas or facets or Nano.  
+Last, use the **[The Appendix](Appendix)** as reference of key the aspects of Nano.  
 
 *** 
 
