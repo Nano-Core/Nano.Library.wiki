@@ -11,7 +11,6 @@
   * **[[Eventing]]**
 * **[[Models]]**
 * **[[Services]]**
-  * **[Operations](services-operations)**
 * [[Controllers]]
   * [[Api]]
   * [[Routing]]
