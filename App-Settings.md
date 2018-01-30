@@ -1,7 +1,194 @@
 ### Table of Contents
-* [App Section](App-Settings-app)
-* [Data Section](app-settings-data)
-* [Logging Section](app-settings-logging)
-* [Eventing Section](app-settings-eventing)
+* [App Section](#app-section)
+* [Data Section](#data-section)
+* [Logging Section](#logging-section)
+* [Eventing Section](#eventing-section)
+
+***
+
+### Summary
+The different section of the Nano configuration file, loaded from ```appsettings.{environment}.json```.  
+Default values listed for all variables.  
+
+### App Section
+```json
+"App": {
+  "Name": "Application",
+  "Description": null,
+  "Version": "1.0.0",
+  "TermsOfService": null, 
+  "Contact": {
+    "Name": null,
+    "Email": null,
+    "Url": null
+  },
+  "License": {
+    "Name": null,
+    "Url": null
+  },
+  "Hosting": {
+    "Root": "api",
+    "Ports": [
+    ]
+  },
+  "Cultures": {
+    "Default": "en-US",
+    "Supported": [
+      "en-US"
+    ]
+  }
+}
+```
+**```Name```**  
+The name of the application.  
+Used with swagger-gen documentation.  
+
+**```Description```**:  
+A description of the application.  
+Used with swagger-gen documentation.  
+
+**```Version```**  
+The current version of the application.  
+Used with swagger-gen documentation.  
+
+**```TermsOfService```**  
+The terms of service associated with the application.  
+Used with swagger-gen documentation.  
+
+**```Contact```**:  
+The contact information of the person or organization.  
+Used with swagger-gen documentation.  
+* **```Name```**: The contact name.
+* **```Email```**: The contact email address.
+* **```Url```**: The contact url (if any).
+
+**```License```**:  
+The license information associated with the application.  
+Used with swagger-gen documentation.  
+* **```Name```**: The name of the license.   
+* **```Url```**: Reference to the license of the application.  
+
+**```Hosting```**  
+The configurable hosting parameters.  
+* **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
+* **```Ports```** The ports that the application will be configured to listen and respond to.  
+
+**```Cultures```**  
+The cultures supported by the application for requests and user-interface.  
+* **```Default```**: The default locale.  
+* **```Supported```**: Other supported locales.  
+
+***
+
+### Data Section
+```json
+"Data": {
+  "BatchSize": "25",
+  "BulkBatchSize": "500",
+  "BulkBatchDelay": "1000",
+  "UseAudit": true,
+  "UseMemoryCache": true,
+  "UseSoftDeletetion": true, 
+  "UseCreateDatabase": true,
+  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+}
+```
+**```BatchSize```**  
+The number of rows returned by data provider in each package.  
+
+**```BulkBatchSize```**  
+The number of rows executed in each batch of a bulk operation.
+
+**```BulkBatchDelay```**  
+The delay in milliseconds between batches of a bulk operation.  
+
+**```UseAudit```**  
+Enables or disables the use of audit transaction log.  
+
+**```UseMemoryCache```**  
+Enables or disables the use of distributed memory cache.  
+
+**```UseSoftDeletetion```**  
+Enables or disables soft deletion.  
+When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```).  
+
+**```UseCreateDatabase```**  
+Enables or disables the creation of the initial database on startup.
+
+**```ConnectionString```**  
+The connection-string used to establish a connection to the data provider.  
+A template for a connection-string is shown in the sample below. Any valid connection-string may be used.
+
+***
+
+### Logging Section
+```json
+"Logging": {
+  "LogLevel": "Information",
+  "Sinks": [
+    "Console"
+  ],
+  "LogLevelOverrides": 
+  [
+      {
+        "Namespace": "System",
+        "LogLevel": "Debug"
+      }
+    ]
+}
+```
+**```LogLevel```**  
+The minimum severity of which logging is performed.  
+Allowed values include: ```Fatal```, ```Error```, ```Warning```, ```Information``` and ```Debug```.  
+
+**```Sinks```**  
+Array of sinks.  
+Only ```Console``` is currently supported.  
+
+**```LogLevelOverrides```**  
+Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
+* **```Namespace```** The namespace.  
+* **```LogLevel```**  the log-level override for the namespace.
+
+***
+
+### Eventing Section
+```json
+"Eventing": {
+  "Host": null,
+  "VHost": null,
+  "Port": 5672,
+  "AuthenticationCredential": {
+    "Username": null,
+    "Password": null
+  },
+  "UseSsl": false,
+  "Timeout": 30,
+  "Heartbeat": 0
+}
+```
+**```Host```**  
+The url or ipaddress of the eventing host.  
+
+**```VHost```**  
+The virtual host, if any.  
+
+**```Port```**  
+The port number.  
+
+**```AuthenticationCredential```**  
+The authentication credentials required when connecting to the host. 
+* **```Username```** The namespace.  
+* **```Password```**  the log-level override for the namespace.  
+
+**```UseSsl```**  
+Whether to use ssl when connecting to the eventing provider.  
+
+**```Timeout```**  
+The connection timeout.  
+
+**```Heartbeat```**  
+The number of seconds between application sending heartbeat to eventing provider.  
+A value of zero means disabled.
 
 ***
