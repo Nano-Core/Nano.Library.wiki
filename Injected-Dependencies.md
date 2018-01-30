@@ -6,7 +6,7 @@
 ### Dependencies
 The following dependencies are registered by Nano during application startup, and available for injection throughout the application.
 
-#### Nano Dependencies
+##### Nano Dependencies
 * ```Nano.App.AppOptions```
 * ```Nano.App.Interfaces.IApplication```
 * ```Nano.Data.DataOptions```
