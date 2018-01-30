@@ -78,17 +78,13 @@ The data providers currently supported by Nano, can be referenced in the **[Appe
 ***
 
 ### Data Model Mappings
-The models in the application, must be mapped and known to the data context. Having both the model and the mapping, the 
-method ```builder.AddMapping<MyEntity, MyEntityMapping>()```
+The models in the application, needs to be mapped and known to the data context.  
 
-The concept of model mappings is covered in **[Model Data Mappings](models-mappings)**.  
+When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```builder.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
 
+The details about model mappings is covered in **[Model Data Mappings](models-mappings)**.  
 
-
-When implementing models, a mapping must be implemented as well, and associated like this
-```builder.AddMapping<MyEntity, MyEntityMapping>()``` in the ```OnModelCreating(builder)```. See [[Models Mappings]] for further details.  
-
-Through the model mapping implementations, models will be mapped to tables, and model properties to columns, in the database.  
+##### Sample Implementation 
 ```csharp
  protected override void OnModelCreating(ModelBuilder builder)
         {
