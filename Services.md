@@ -73,3 +73,5 @@ Deletes all the entities satisfying the provided criteria.
 
 Deletes all the entities satisfying the provided expression.  
 ```void DeleteManyAsync<IEntityDeletable>(expression);```  
+
+***
