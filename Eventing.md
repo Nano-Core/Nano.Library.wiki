@@ -125,3 +125,21 @@ namespace Org
 ```
 
 ***
+
+
+EVENTING:
+Entity events, defined with evenitng attributes, are published using a routing key matching the type name, e.g. ```MyEntity```. Notice, that ```Type.Name``` is used and not ```Type.FullName```. That is because the subscriber doesn't have any knowledge about which application publishes the event of which is subscribes, and it shouldn't. An therefore it's wouldn't know the full name of the entity type, but only the simple name. Though this means that no two identifical named entities should be published, or all consumers will pick up both, which normally wouldn't be desired. You want one service as master for your data.
+
+Nano would still work, but consumers would merge all events with the same name.
+
+
+
+CONSIDER:
+A. If both Publish and Subscribe attribute is found on a entity type, then the subscription handler registration is skipped, to avoid eventing looping.
+
+
+B. Just leave is, cause its really not a problem, since when a service first publish and then receive the event again, it doesn't do anything a there is no add or delete, so it fizzles. 
+            
+
+
+ONLY WORKS WITH TYPES OF IEntityIdentity<>
