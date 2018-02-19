@@ -120,7 +120,7 @@ See default ```appsettings.json``` [**here**](App-Settings).
   {
       public class MyDbContext : DefaultDbContext
       {
-          public MyDbContext(DbContextOptions options)
+          public MyDbContext(DbContextOptions dbContextOptions, DataOptions dataOptions)
               : base(options)
           {  }
 
