@@ -12,7 +12,7 @@ Getting started with Nano is easy.
 
 ### 1. Solution
 1.1 &nbsp; Create a solution.  
-1.2 &nbsp; Create a new .NET Core 2.0+ web project.  
+1.2 &nbsp; Create a new .NET Core 2.0+ web api project.  
 1.3 &nbsp; Optionally, add docker-compose project (recommended).  
 1.4 &nbsp; Add [NanoCore Nuget package](https://www.nuget.org/packages/NanoCore/) to the project.  
 1.5. Remember to update launchSettings.json, Project properties
