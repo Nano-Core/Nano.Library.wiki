@@ -76,7 +76,7 @@ Service (entry-point)
       {
           public static void Main()
           {
-              DefaultApplication
+              BaseApplication
                   .ConfigureApp<Application>()
                   .ConfigureServices(x =>
                   {
