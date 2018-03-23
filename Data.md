@@ -29,7 +29,7 @@ The ```Data``` section of the configuration defines the behavior related of data
 
 The section is serialized into an instance of ```DataOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
-See [Appendix - App Settings - Data](app-settings-data) for details about the section and the meaning of the variables.  
+See [App Settings](app-settings) for details about the section and the meaning of the variables.  
 
 ##### Data Section
 ```json
@@ -39,9 +39,11 @@ See [Appendix - App Settings - Data](app-settings-data) for details about the se
   "BulkBatchDelay": "1000",
   "UseAudit": true,
   "UseMemoryCache": true,
-  "UseSoftDeletetion": true, 
+  "UseLazyLoading": true,
   "UseCreateDatabase": true,
-  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+  "UseMigrateDatabase": true,
+  "UseSoftDeletetion": true,
+ "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
 
