@@ -27,8 +27,8 @@ Default values listed.
     "Root": "api",
     "Ports": [
     ],
-  "UseSsl": false,
-  "UseAuthentication": false
+    "UseSsl": false,
+    "UseAuthentication": false
   },
   "Cultures": {
     "Default": "en-US",
