@@ -1,9 +1,10 @@
 ### Table of Contents
-* [Dependencies](#dependencies)
+* [Nano Dependencies](#nano-dependencies)
+* [System Dependencies](#system-dependencies)
 
 ***
 
-### Dependencies
+### Nano Dependencies
 The following dependencies are registered by Nano during application startup, and available for injection throughout the application.
 * ```Nano.App.AppOptions```
 * ```Nano.App.Interfaces.IApplication```
@@ -23,5 +24,10 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Web.Middleware.HttpContentTypeMiddleware```
 * ```Nano.Web.Middleware.HttpExceptionHandlingMiddleware```
 * ```Nano.Web.Middleware.HttpRequestIdentifierMiddleware```
+
+***
+
+### System Dependencies
+Inspect the ```IServiceCollection``` for details about the dependencies registered by .NET Core and included packages.
 
 ***
