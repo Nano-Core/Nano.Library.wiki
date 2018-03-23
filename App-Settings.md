@@ -86,8 +86,10 @@ Default values listed.
   "BulkBatchDelay": "1000",
   "UseAudit": true,
   "UseMemoryCache": true,
-  "UseSoftDeletetion": true, 
+  "UseLazyLoading": true,
   "UseCreateDatabase": true,
+  "UseMigrateDatabase": true,
+  "UseSoftDeletetion": true, 
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
@@ -106,12 +108,18 @@ Enables or disables the use of audit transaction log.
 **```UseMemoryCache```**  
 Enables or disables the use of distributed memory cache.  
 
+**```UseLazyLoading```**  
+Enables or disables the use of lazy loading.  
+
+**```UseCreateDatabase```**  
+Enables or disables the initial creation of the database on startup.
+
+**```UseMigrateDatabase```**  
+Enables or disables the migration of the database on startup.
+
 **```UseSoftDeletetion```**  
 Enables or disables soft deletion.  
 When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```).  
-
-**```UseCreateDatabase```**  
-Enables or disables the creation of the initial database on startup.
 
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
