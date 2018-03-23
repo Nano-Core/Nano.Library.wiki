@@ -13,7 +13,7 @@
 * **[[Services]]**
 * [[Controllers]]
 * **[[Views]]**
-* **[[Api]]**
+* [[Api]]
 #### Appendix
 * **[[App Settings]]**
 * **[[Supported Providers]]**
