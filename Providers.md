@@ -6,7 +6,7 @@
 *** 
 
 ### Summary
-Providers are what you can call _almost required_ dependencies.  
+Providers are what you can call _almost required_ dependencies for most applications.  
 Even though a provider may be omitted in the application, it's rarely the preferred approach, and not recommended. 
 
 The behavior and configuration of providers is defined in sections in ```appsettings.json``` file. Their dependencies are registered when building the application, and initialized when the applications starts up.  
