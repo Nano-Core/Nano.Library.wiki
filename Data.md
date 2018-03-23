@@ -43,7 +43,7 @@ See [App Settings](app-settings) for details about the section and the meaning o
   "UseCreateDatabase": true,
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true,
- "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
 
@@ -119,7 +119,7 @@ The models in the application, needs to be mapped and known to the data context.
 
 When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
 
-The details about model mappings is covered in [Models - Data Mappings](models-mappings).  
+The details about model mappings is covered in [Models - Data Mappings](models#data-mappings).  
 
 ##### Sample Implementation 
 ```csharp
