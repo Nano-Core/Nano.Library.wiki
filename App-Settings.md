@@ -26,7 +26,9 @@ Default values listed.
   "Hosting": {
     "Root": "api",
     "Ports": [
-    ]
+    ],
+  "UseSsl": false,
+  "UseAuthentication": false
   },
   "Cultures": {
     "Default": "en-US",
@@ -74,6 +76,12 @@ The configurable hosting parameters.
 The cultures supported by the application for requests and user-interface.  
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
+
+**```UseSsl```**  
+Whether to forced Ssl.  
+
+**```UseAuthentication```**  
+Whether to enable jwt token authentication.  
 
 ***
 
