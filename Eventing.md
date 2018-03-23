@@ -71,6 +71,9 @@ Invoke the method ```.AddEventing<TProvider>();```, using the eventing provider 
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
 
+##### Null Eventing
+By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation. 
+
 *** 
 
 ### Publishing Event
@@ -86,9 +89,6 @@ public void Publish()
     this.Eventing.PublishAsync(@event);
 }
 ```
-
-#### Null Eventing
-By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation. 
 
 ***
 
