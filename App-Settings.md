@@ -71,17 +71,13 @@ Used with swagger-gen documentation.
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
+* **```UseSsl```** Whether to forced Ssl.  
+* **```UseAuthentication```** Whether to enable jwt token authentication.  
 
 **```Cultures```**  
 The cultures supported by the application for requests and user-interface.  
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
-
-**```UseSsl```**  
-Whether to forced Ssl.  
-
-**```UseAuthentication```**  
-Whether to enable jwt token authentication.  
 
 ***
 
