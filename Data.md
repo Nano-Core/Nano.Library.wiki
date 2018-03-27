@@ -5,6 +5,7 @@
 * [Data Provider](#data-provider)
 * [Data Registration](#data-registration)
 * [Model Mappings](#model-mappings)
+* [Migration](#data-migration)
 
 *** 
 
@@ -129,6 +130,19 @@ protected override void OnModelCreating(ModelBuilder builder)
 
     builder
         .AddMapping<MyEntity, MyEntityMapping>();
+}
+```
+
+***
+
+### Migration
+Entity framework's support for database migration is made easy with Nano.  
+Creating migration scripts at design-time, which in-turn are applied when running the application, can be accomplished simply by including an implementation of ```BaseDbContextFactory<TProvider, TContext>```. It's similar to the registration done in startup, and no additional implementation is needed.
+
+```csharp
+public class CompanieDbContextFactory : BaseDbContextFactory<MySqlProvider, MyDbContext>
+{
+
 }
 ```
 
