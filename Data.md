@@ -145,5 +145,10 @@ public class MyDbContextFactory : BaseDbContextFactory<MySqlProvider, MyDbContex
 
 }
 ```
+Next, open NuGet PM console from VS -> Tools -> NuGet Package Manager -> Package Manager Console, and run the following command (replace parameters).  
+
+```PM> Add-Migration -name {name} -StartUpProject {project} -ConfigurationType {environment}```  
+
+_Name_ is the name of the migration, _project_ is the project where the ```DbContext``` implementation is located and where the migration script will be saved to. Last, the _environment_ is the configuration to use, and it's important the connection-string in the settings file of the environment is valid, otherwise an error occurs and the migration fails.
 
 ***
