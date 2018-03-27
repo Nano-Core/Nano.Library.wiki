@@ -27,7 +27,7 @@ The top-most interface definition for a model, is ```IEntity```. Many parts of N
 
 Most of the other interfaces defines the kind of operation is supported by the model. The repository pattern implemented by ```IService```, expects models to implements the interfaces associated with the create, read, update and delete (CRUD) operations. See [Services Operations](services#operations) for further details on operations used with models.  
 
-The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```.  
+The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property - ```Id```. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```. Note, that it's possible to specify the identifier when creating entities through controller create action.
 
 ##### Object Model Interfaces Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
