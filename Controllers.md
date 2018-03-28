@@ -29,6 +29,8 @@ The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class
 * ```TIdentity```, defines the identity type used by the entity related to finding entity by a unique identifier.
 * ```TCriteria```, defines the query criteria implementation related to querying the entity.  
 
+Read-only and writable controller classes also available...  
+
 The implementation also contains a number of methods for managing the entity, as shown further below.  
 
 Normally, controllers would not need to be derived directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>``` implementation, but instead from ```DefaultController<MyEntity, MyQueryCriteria>```, as shown below. This would use the ```DefaultService``` implementation, and expect identifiers of entities to be of type ```System.Guid```.  
@@ -146,4 +148,6 @@ When content type is html, the request is redirected to ```home/error/```, which
 * Version
 * Language
 
+### Audit Controller
+...
 ***
