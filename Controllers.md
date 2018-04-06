@@ -107,6 +107,11 @@ var settings = new JsonSerializerSettings
 };
 ```
 
+TODO:
+* Serialization of request and response for Enumerables (Collections) deriving from Ientity  
+* Serialization of request and response for IentityIdentity<>
+
+
 ***
 
 ### Content Type Negotiation 
