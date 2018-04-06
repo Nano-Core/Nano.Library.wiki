@@ -4,7 +4,7 @@
 * [[Quick Guide]]
 #### The Library
 * **[[Application]]**
-* **[[Security]]**
+* [[Security]]
 * **[[Configuration]]**
 * **[[Providers]]**
   * **[[Data]]**
