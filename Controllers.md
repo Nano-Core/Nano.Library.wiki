@@ -14,6 +14,7 @@ Request / Response samples (json and xml) - consider in appendix
 * [Model Validation](#model-validation)
 * [Publishing Events](#model-validation)
 * [Routing](#routing)
+* [Authorization](#authorization)
 
 *** 
 
@@ -155,4 +156,11 @@ When content type is html, the request is redirected to ```home/error/```, which
 
 ### Audit Controller
 ...
+
 ***
+
+### Authorization
+...
+
+***
+
