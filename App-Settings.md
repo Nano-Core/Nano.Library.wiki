@@ -79,16 +79,14 @@ The configurable hosting parameters.
 **```Documentation```**:  
 * **```Contact```**:  
 The contact information of the person or organization.  
-Used with swagger-gen documentation.  
-* **```Name```**: The contact name.
-* **```Email```**: The contact email address.
-* **```Url```**: The contact url (if any).
+  * **```Name```**: The contact name.
+  * **```Email```**: The contact email address.
+  * **```Url```**: The contact url (if any).
 
 * **```License```**:  
-The license information associated with the application.  
-Used with swagger-gen documentation.  
-* **```Name```**: The name of the license.   
-* **```Url```**: Reference to the license of the application.  
+The license information associated with the application.    
+  * **```Name```**: The name of the license.   
+  * **```Url```**: Reference to the license of the application.  
 
 ***
 
