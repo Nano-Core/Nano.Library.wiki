@@ -1,6 +1,9 @@
 ### Table of Contents
 * [App Section](#app-section)
+* [Web Section](#web-section)
+* [Console Section](#console-section)
 * [Data Section](#data-section)
+* [Security Section](#security-section)
 * [Logging Section](#logging-section)
 * [Eventing Section](#eventing-section)
 
@@ -14,22 +17,6 @@ Default values listed.
   "Description": null,
   "Version": "1.0.0",
   "TermsOfService": null, 
-  "Contact": {
-    "Name": null,
-    "Email": null,
-    "Url": null
-  },
-  "License": {
-    "Name": null,
-    "Url": null
-  },
-  "Hosting": {
-    "Root": "api",
-    "Ports": [
-    ],
-    "UseSsl": false,
-    "UseAuthentication": false
-  },
   "Cultures": {
     "Default": "en-US",
     "Supported": [
@@ -54,30 +41,64 @@ Used with swagger-gen documentation.
 The terms of service associated with the application.  
 Used with swagger-gen documentation.  
 
-**```Contact```**:  
+**```Cultures```**  
+The cultures supported by the application for requests and user-interface.  
+* **```Default```**: The default locale.  
+* **```Supported```**: Other supported locales.  
+
+### Web Section
+Default values listed.
+
+```json
+"Web": {
+  "Hosting": {
+    "Root": "api",
+    "Ports": [
+    ],
+    "UseSsl": false
+  },
+  "Documentation": {
+    "Contact": {
+      "Name": null,
+      "Email": null,
+      "Url": null
+    },
+    "License": {
+      "Name": null,
+      "Url": null
+    }
+  }
+}
+```
+**```Hosting```**  
+The configurable hosting parameters.  
+* **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
+* **```Ports```** The ports that the application will be configured to listen and respond to.  
+* **```UseSsl```** Whether to force https and rewrite http.  
+
+**```Documentation```**:  
+* **```Contact```**:  
 The contact information of the person or organization.  
 Used with swagger-gen documentation.  
 * **```Name```**: The contact name.
 * **```Email```**: The contact email address.
 * **```Url```**: The contact url (if any).
 
-**```License```**:  
+* **```License```**:  
 The license information associated with the application.  
 Used with swagger-gen documentation.  
 * **```Name```**: The name of the license.   
 * **```Url```**: Reference to the license of the application.  
 
-**```Hosting```**  
-The configurable hosting parameters.  
-* **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
-* **```Ports```** The ports that the application will be configured to listen and respond to.  
-* **```UseSsl```** Whether to force https and rewrite http.  
-* **```UseAuthentication```** Whether to enable jwt token authentication.  
+***
 
-**```Cultures```**  
-The cultures supported by the application for requests and user-interface.  
-* **```Default```**: The default locale.  
-* **```Supported```**: Other supported locales.  
+### Console Section
+Default values listed.
+```json
+{
+
+}
+```
 
 ***
 
@@ -128,6 +149,44 @@ When invoking methods for deleting entities, instead of actually remove the data
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
 A template for a connection-string is shown in the sample below. Any valid connection-string may be used.
+
+***
+### Security Section
+Default values listed.
+```json
+"Security": {
+  "Jwt": {
+    "Issuer": "issuer",
+    "Audience": "audience",
+    "SecretKey": null,
+    "ExpirationInHours": 72
+  },
+  "User": {
+    "AdminUsername": "admin",
+    "AdminPassword": "password",
+    "AdminEmailAddress": "admin@nobody.com",
+    "RequireUniqueEmail": true,
+    "AllowedUserNameCharacters": null
+  },
+  "SignIn": {
+    "RequireConfirmedEmail": false,
+    "RequireConfirmedPhoneNumber": false
+  },
+  "Lockout": {
+    "AllowedForNewUsers": true,
+    "MaxFailedAccessAttempts": 3,
+    "DefaultLockoutTimeSpan": "00:30:00"
+  },
+  "Password": {
+    "RequireDigit": true,
+    "RequireNonAlphanumeric": true,
+    "RequireLowercase": true,
+    "RequireUppercase": true,
+    "RequiredLength": 12,
+    "RequiredUniqueCharecters": 3
+  }
+}
+```
 
 ***
 
