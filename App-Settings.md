@@ -46,6 +46,8 @@ The cultures supported by the application for requests and user-interface.
 * **```Default```**: The default locale.  
 * **```Supported```**: Other supported locales.  
 
+***
+
 ### Web Section
 Default values listed.
 
