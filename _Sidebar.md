@@ -12,9 +12,11 @@
   * **[[Eventing]]**
 * **[[Models]]**
 * **[[Services]]**
-* [[Controllers]]
-* **[[Views]]**
-* [[Api]]
+* [[Console]]
+* [[Web]]
+  * [[Api]]
+  * [[Controllers]]
+  * **[[Views]]**
 * [[Testing]]
 #### Appendix
 * **[[App Settings]]**
