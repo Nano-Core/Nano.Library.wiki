@@ -178,6 +178,9 @@ Two additional tables are created in the database for audit data storage.
 * ```__EFAuditProperties```  
 The tables are created even when ```UseAudit``` is disabled, but they will remain empty. This is in order to be able to switch at a later time, without having to worry about database migrations. The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
 
+To include a model for audit, just implement the empty interface ```IEntityAuditable```. Though normally this isn't required explicitly as all models is included when deriving from ```DefaultEntity``` and auditing is enabled for the application.  
+To exclude models implement the ```IEntityAuditableNegated``` or ```ExcludeAttribute```
+
 The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus) project.
 
 ***
