@@ -146,6 +146,6 @@ Additionally, Nano initializes and configures common application dependencies, f
 * Exception Handling
 * And More
 
-For a full list of services, see [[Injected Dependencies]] or [Feature Highlights](highlights#service-dependencies)
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
