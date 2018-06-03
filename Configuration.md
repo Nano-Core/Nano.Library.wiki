@@ -62,7 +62,7 @@ Last, register the dependency in ```Program.Main()```, passing section name.
 })
 ```
 
-##### Registered dependencies, registered
+##### Registered dependencies
 * ```MyOptions```
 * ```IOptions<MyOptions>```
 
