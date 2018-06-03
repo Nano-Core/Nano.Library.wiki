@@ -8,7 +8,8 @@
  
 ### Summary
 The configuration using ```appsettings.{environment}.json```.  
-
+The environment is determined by the value of ```$ENV:ASPNETCORE_ENVIRONMENT```. Defaults to "Development".  
+ 
 It's divided into four sections - App, Data, Logging and Eventing. An object model translates to the structure for each section, and all are registered as dependencies during startup, thus available to be injected in your application, if needed.
 
 The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
@@ -23,7 +24,7 @@ When initializing the application, the```IConfiguration``` interface is register
 ##### Config Manager
 Nano comes with a static ```ConfigManager``` implementation. Since all dependencies are registered for later injection, it's purpose is mainly for accessing the instance of ```IConfiguration``` internally by Nano, throughout application startup.  
 
-The ```ConfigManager``` defines a property holding the application environment (```$ENV:ASPNETCORE_ENVIRONMENT```) and the base application path.  
+The ```ConfigManager``` defines a property holding the application environment and the base application path.  
 
 ***
 
