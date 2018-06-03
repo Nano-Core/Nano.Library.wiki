@@ -3,7 +3,6 @@
 * [Registration](#registration)
 * [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
-* [[App Settings]]
 
 ***
  
@@ -14,7 +13,7 @@ It's divided into four sections - App, Data, Logging and Eventing. An object mod
 
 The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
 
-Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).
+**Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).**
 
 ***
 
