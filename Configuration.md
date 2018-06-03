@@ -58,7 +58,7 @@ Last, register the dependency in ```Program.Main()```, passing section name.
 ```csharp
 .ConfigureServices(x =>
 {
-    x.AddOptions<MyOptions>("mySection");
+    x.AddConfigOptions<MyOptions>("mySection");
 })
 ```
 
