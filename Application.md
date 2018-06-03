@@ -137,7 +137,17 @@ Nano configures the following, when building the ```WebHost```.
 * Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
  
-Additionally, Nano initializes and configures common application dependencies, for services like session, versioning, documentation, exception handling, localization, routing, serialization, data access, logging, and much more.  
+Additionally, Nano initializes and configures common application dependencies, for services like 
+* Session, 
+* Versioning, 
+* Documentation, 
+* Exception Handling, 
+* Localization, 
+* Routing, 
+* Serialization, 
+* Data access, 
+* Logging, 
+* And More.  
 
 For a full list of services, see [[Injected Dependencies]].
 
