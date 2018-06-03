@@ -83,6 +83,9 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 ***
 
 ### Documentation Generation
+- Swagger adds all embedded xml files in a dll.
+- And for all assemblies containing types deriving from BaseController. 
+- Also adds models assembly by convention.
 
 ***
 
