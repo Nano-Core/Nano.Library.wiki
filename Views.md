@@ -5,9 +5,7 @@
 *** 
 
 ### Summary
-Nano contains embedded views for Index, Details, Create, Update and Delete.  
-
-The views provides a simple web interface for administering models implementing by ```DefaultController<TEntity, TCriteria>```. They can be overridden i your own applications, to provide a customized more user-friendly interface.  
+Nano contains generic embedded views for Index, Details, Create, Update and Delete. The views provides a simple interface for all controller to manage the models of the application.
 
 The ```HomeController``` is also associated with embedded views in Nano. That includes views for Index and Error actions. 
 
