@@ -10,7 +10,7 @@
 ### Summary
 In Nano, an application refers to the part of defining, building and running a host process.  
 
-The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and then executed. During startup dependencies are registered, and components are configured and initialized. A supplied configuration, allows easy control over the behavior of Nano.  
+The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and then executed. During startup dependencies are registered, and components are configured and initialized. A supplied configuration (```appsettings.json```), allows easy control over the behavior of Nano.  
 
 A few abstractions and interfaces are used to control an application. This resembles the ```startup.cs``` class you would normally implement, but includes much more.
 
@@ -22,7 +22,9 @@ Most importantly, it contains a static method ```ConfigureApp<TApplication>(...)
 The ```DefaultApplication``` class derives from ```BaseApplication```. It's the concrete implementation of the application startup class.  
 
 ##### Object Model Diagram
-![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)
+![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)  
+
+Normally, they would be no need to implement a derived application class. Nano contains an implementation of a ```WebApplication``` and ```ConsoleApplication```. In case its required, make sure to derive from one of the before mentioned ```IApplication``` implementations.
 
 *** 
 
