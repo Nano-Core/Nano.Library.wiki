@@ -47,11 +47,10 @@ public class MyOptions
     // Properties...
 }
 ```
-Second, add section to ```appsetings.json```, matching the structure of the options model above.
+Second, add a section to ```appsetings.json```, matching the structure of the options model above.
 ```json
 {
     "MySection": {
-
     }
 }
 ```
