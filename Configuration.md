@@ -21,7 +21,8 @@ The majority of variables are associated with a default value, and may be omitte
 When initializing the application, the```IConfiguration``` interface is registered as a dependency, as well as all object models for all Nano configuration sections.  
 
 ##### Config Manager
-Nano comes with a static ```ConfigManager``` implementation. Since all dependencies are registered for later injection, it's purpose is mainly for accessing the instance of ```IConfiguration``` internally, throughout application startup.  
+Nano comes with a static ```ConfigManager``` implementation.  
+Since all dependencies are registered for later injection, it's purpose is mainly for accessing the instance of ```IConfiguration``` internally by Nano, throughout application startup.  
 
 The ```ConfigManager``` defines a property holding the application environment (```$ENV:ASPNETCORE_ENVIRONMENT```) and the base application path.  
 
