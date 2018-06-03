@@ -25,7 +25,7 @@ The ```DefaultApplication``` class derives from ```BaseApplication```. It's the 
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)  
 
 Normally, they would be no need to implement a derived application class.  
-Nano contains an implementation of a ```WebApplication``` and ```ConsoleApplication```. In case its required, make sure to derive from one of the before mentioned ```IApplication``` implementations.
+Nano contains an implementation of a ```WebApplication``` and ```ConsoleApplication```. In case it's required anyway, ensure to derive the implementation from one of the before mentioned classes.
 
 *** 
 
