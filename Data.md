@@ -41,7 +41,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseLazyLoading": true,
-  "UseCreateDatabase": true,
+  "UseCreateDatabase": false,
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
