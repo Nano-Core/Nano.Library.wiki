@@ -9,6 +9,8 @@ Nano contains generic embedded views for Index, Details, Create, Update and Dele
 
 The ```HomeController``` is also associated with embedded views in Nano. That includes views for Index and Error actions. 
 
+_**BE AWARE:** Not supported before version 2.0._
+
 ***
 
 ### Localization
