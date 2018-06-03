@@ -3,7 +3,7 @@
 * [Registration](#registration)
 * [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
-* [Appendix - App Settings](app-settings)
+* [[App Settings]]
 
 ***
  
