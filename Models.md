@@ -4,6 +4,7 @@
 * [Data Mappings](#data-mappings)
 * [Query Criteria](#query-criteria)
 * [Import Annotations](#import-annotations)
+* [Include Annotations](#include-annotations)
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
 * [Audit](#audit)
