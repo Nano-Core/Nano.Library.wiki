@@ -61,9 +61,9 @@ Last, register the dependency in ```Program.Main()```, passing section name.
     x.AddConfigOptions<MyOptions>("mySection");
 })
 ```
-The dependencies, registered.
+
+##### Registered dependencies, registered
 * ```MyOptions```
 * ```IOptions<MyOptions>```
-
 
 ***
