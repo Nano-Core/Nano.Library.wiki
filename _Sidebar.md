@@ -10,7 +10,7 @@
   * **[[Data]]**
   * **[[Logging]]**
   * **[[Eventing]]**
-* **[[Models]]**
+* [[Models]]
 * **[[Services]]**
 * [[Console]]
 * [[Web]]
