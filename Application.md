@@ -138,16 +138,13 @@ Nano configures the following, when building the ```WebHost```.
 * Enabling capture startup errors, ```.CaptureStartupErrors(true)```
  
 Additionally, Nano initializes and configures common application dependencies, for services like 
-* Session, 
-* Versioning, 
-* Documentation, 
-* Exception Handling, 
-* Localization, 
-* Routing, 
-* Serialization, 
-* Data access, 
-* Logging, 
-* And More.  
+* Session
+* Logging
+* Versioning
+* Localization
+* Documentation
+* Exception Handling
+* And More
 
 For a full list of services, see [[Injected Dependencies]].
 
