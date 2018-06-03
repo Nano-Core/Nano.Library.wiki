@@ -51,7 +51,7 @@ Second, add section to ```appsetings.json```, matching the structure of the opti
 ```json
 {
     "MySection": {
-      // Properties...
+
     }
 }
 ```
