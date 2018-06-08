@@ -65,7 +65,7 @@ When adding the initial database migration snapshot, Nano includes models and ma
 Nano comes with the following predefined users and Roles.  
 
 ##### Users
-* Administrator
+* Admin
 
 ##### Roles
 * Administrator
@@ -75,7 +75,7 @@ Nano comes with the following predefined users and Roles.
 * Guest
 
 ##### Policies
-No policies is defined by default.  
+* None  
 
 ***
 
@@ -94,6 +94,6 @@ Nano offers configurable authentication scheme.
 Nano supports both role-based and policy-based authorization.  
 By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
 
-See more about authorization and controller actions **[Here](../controllers#authorization)**.  
+See **[Controller Authorization](../controllers#authorization)** for details about authorization.    
 
 *** 
