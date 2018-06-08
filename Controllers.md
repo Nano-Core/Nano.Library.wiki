@@ -4,7 +4,7 @@
 * [Injected Dependencies](#injected-dependencies)
 * [Inherited Actions](#inherited-actions)
 * [Documentation Generation](#documentation-generation)
-* [Serialization / Deserialization](#serialization--Deserialization)
+* [Serialization / Deserialization](#serialization--deserialization)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Error Handling](#error-handling)
 * [Model Validation](#model-validation)
