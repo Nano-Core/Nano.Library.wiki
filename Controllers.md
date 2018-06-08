@@ -4,7 +4,7 @@
 * [Injected Dependencies](#injected-dependencies)
 * [Inherited Actions](#inherited-actions)
 * [Documentation Generation](#documentation-generation)
-* [Serialization](#serialization)
+* [Serialization / Deserialization](#serialization-Deserialization)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Error Handling](#error-handling)
 * [Model Validation](#model-validation)
@@ -86,7 +86,7 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 
 ***
 
-### Serialization
+### Serialization / Deserialization
 When passing requests with entities as json body, they are deserialized, but remain disconnected from the data context. That means passing a nested navigational reference, always result in that entity being created, and set as foreign-key reference on it's parent. Setting the foreign-key, simply requires setting the shadow property of the reference, ```{PropertyName}Id```. It's recommended to use the controller actions atomically (if possible).  
 
 When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
