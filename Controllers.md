@@ -3,11 +3,11 @@
 * [Object Model](#object-model)
 * [Injected Dependencies](#injected-dependencies)
 * [Inherited Actions](#inherited-actions)
-* [Documentation Generation](#documentation-generation)
-* [Serialization / Deserialization](#serialization--deserialization)
-* [Content Type Negotiation](#content-type-negotiation)
-* [Error Handling](#error-handling)
 * [Model Validation](#model-validation)
+* [Error Handling](#error-handling)
+* [Documentation](#documentation)
+* [Content Type Negotiation](#content-type-negotiation)
+* [Serialization / Deserialization](#serialization--deserialization)
 * [Publishing Events](#model-validation)
 * [Routing](#routing)
 * [Authorization](#authorization)
@@ -79,46 +79,9 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 
 ***
 
-### Documentation Generation
-- Swagger adds all embedded xml files in a dll.
-- And for all assemblies containing types deriving from BaseController. 
-- Also adds models assembly by convention.
+### Model Validation
 
-***
-
-### Serialization / Deserialization
-When passing requests with entities as json body, they are deserialized, but remain disconnected from the data context. That means passing a nested navigational reference, always result in that entity being created, and set as foreign-key reference on it's parent. Setting the foreign-key, simply requires setting the shadow property of the reference, ```{PropertyName}Id```. It's recommended to use the controller actions atomically (if possible).  
-
-When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
-
-Use shadow properties to pass references for models being sent  to controllers as json. 
-
-
-```csharp
-var settings = new JsonSerializerSettings
-{
-    NullValueHandling = NullValueHandling.Ignore,
-    ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
-    PreserveReferencesHandling = PreserveReferencesHandling.None,
-    ContractResolver = new EntityContractResolver()
-};
-```
-
-TODO:
-* Serialization of request and response for Enumerables (Collections) deriving from Ientity  
-* Serialization of request and response for IentityIdentity<>
-
-
-***
-
-### Content Type Negotiation 
-Content Type Negotiation (Json, xml, html, text) 
-Xml, Json and Html Content-Type supported.  
-Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
-Working with web interfaces, use the controllers with Content-Type = "text/html" and View() will be returned. Otherwise raw response result data will be return in Json or Xml. 
-[Route("[controller]/[action]/{id}.{format?}")] https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting
-
-***
+*** 
 
 ### Error Handling
 Error handling for json and xml content types, results in a Error response. The object model for the response looks like this.
@@ -133,7 +96,38 @@ When content type is html, the request is redirected to ```home/error/```, which
 
 ***
 
-### Model Validation
+### Documentation
+- Swagger adds all embedded xml files in a dll.
+- And for all assemblies containing types deriving from BaseController. 
+- Also adds models assembly by convention.
+
+***
+
+### Content Type Negotiation 
+Content Type Negotiation (Json, xml, html, text) 
+Xml, Json and Html Content-Type supported.  
+Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
+Working with web interfaces, use the controllers with Content-Type = "text/html" and View() will be returned. Otherwise raw response result data will be return in Json or Xml. 
+[Route("[controller]/[action]/{id}.{format?}")] https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting
+
+***
+
+### Serialization / Deserialization
+When passing requests with entities as json body, they are deserialized, but remain disconnected from the data context. That means passing a nested navigational reference, always result in that entity being created, and set as foreign-key reference on it's parent. Setting the foreign-key, simply requires setting the shadow property of the reference, ```{PropertyName}Id```. It's recommended to use the controller actions atomically (if possible).  
+
+When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
+
+Use shadow properties to pass references for models being sent  to controllers as json. 
+
+```csharp
+var settings = new JsonSerializerSettings
+{
+    NullValueHandling = NullValueHandling.Ignore,
+    ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
+    PreserveReferencesHandling = PreserveReferencesHandling.None,
+    ContractResolver = new EntityContractResolver()
+};
+```
 
 ***
 
