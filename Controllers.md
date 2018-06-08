@@ -4,7 +4,6 @@
 * [Injected Dependencies](#injected-dependencies)
 * [Inherited Actions](#inherited-actions)
 * [Documentation Generation](#documentation-generation)
-* [Request Localization](#request-localization)
 * [Serialization](#serialization)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Error Handling](#error-handling)
@@ -84,10 +83,6 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 - Swagger adds all embedded xml files in a dll.
 - And for all assemblies containing types deriving from BaseController. 
 - Also adds models assembly by convention.
-
-***
-
-### Request Localization
 
 ***
 
