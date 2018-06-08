@@ -89,7 +89,7 @@ No policies is defined by default.
 *** 
 
 ### Identity Models
-When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. 
+When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity```.
 
 *** 
 
