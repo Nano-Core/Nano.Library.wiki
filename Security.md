@@ -3,7 +3,7 @@
 * [Config](#config)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
-* [Identity Model](#identity-model)
+* [Identity Models](#identity-models)
 
 *** 
 
@@ -73,17 +73,23 @@ By default Nano uses jwt bearer authentication, but other schemes are also suppo
 ### Authorization
 Nano supports both role-based and policy-based authorization.  
 
-##### Role-based 
-Coming...  
+By decorating a derived class of ```BaseController``` with ```AuthorizeAttribute```, and defining the rules for either roles or policies, allows for overridding the default controller action authorization.
 
-##### Policy-based 
-Coming...  
+##### Roles
+The following roles are automatically created by Nano
+* Administrator
+* Service 
+* Writer 
+* Reader 
+* Guest
+
+##### Policies
+No policies is defined by default.  
 
 *** 
 
-### Identity Model (Users, Groups Roles, Policies)
-Roles = "Administrator, Service, Writer, Reader, Guest")
-
+### Identity Models
+When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. 
 
 *** 
 
