@@ -3,6 +3,7 @@
 * [Config](#config)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
+* [Identity Model](#identity-model)
 
 *** 
 
@@ -59,28 +60,28 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 *** 
 
 ### Authentication
-Nano supports different schemes for authentication.  
-Jwt bearer token is recommended, and is also default.
+By default Nano uses jwt bearer authentication, but other schemes are also supported, as shown below
 
-Supported Schemes
-* N/A (disabled) (v2.0)
-* JWT
+##### Supported Schemes
+* Jwt
 * Basic (v2.0)
 * OAuth (v2.0)
+* N/A (disabled) (v2.0)
+
+***
 
 ### Authorization
+Nano supports both role-based and policy-based authorization.  
 
 ##### Role-based 
+Coming...  
 
 ##### Policy-based 
-
-Policy-based authorization
-External support (Facebook, Google)
-Disable authentication / authorization.
+Coming...  
 
 *** 
 
-### Identity (Users, Groups Roles, Policies)
+### Identity Model (Users, Groups Roles, Policies)
 Roles = "Administrator, Service, Writer, Reader, Guest")
 
 
