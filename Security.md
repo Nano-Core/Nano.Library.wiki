@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Config](#config)
-* [Identity Models](#identity-models)
+* [Object Model](#object-model)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
 
@@ -59,7 +59,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 
 *** 
 
-### Identity Models
+### Object Model
 When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
 Nano comes with the following built-in identity model instances.  
