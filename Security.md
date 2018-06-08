@@ -62,20 +62,10 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Identity Models
 When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
-Nano comes with the following predefined users and Roles.  
-
-##### Users
-* Admin
-
-##### Roles
-* Administrator
-* Service 
-* Writer 
-* Reader 
-* Guest
-
-##### Policies
-* None  
+Nano comes with the following built-in identity model instances.  
+* **Users:** ```Admin```.  
+* **Roles:** ```Administrator```, ```Service```, ```Writer```, ```Reader```, ```Guest```.  
+* **Policies:** ```None```.  
 
 ***
 
