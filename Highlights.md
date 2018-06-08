@@ -12,9 +12,9 @@ This ranges from data context interface, logging, configuration, documentation, 
 
 You Implement | Nano Provides
 --------------|-------------
-You implement your models. | Application, Configuration, Logging, Advanced Data Access, Eventing.
-You implement data mappings for your models. | Security, Hosting, Routing, Documentation, Exception Handling.
-You implement query criteria for your models. | Api-Client, Validation, Versioning, Dependency Injection.
+You implement your models. | Application, Configuration, Logging, Advanced Data Access, Eventing, Security.
+You implement data mappings for your models. | Hosting, Routing, Documentation, Exception Handling, Api-Client, Validation
+You implement query criteria for your models. | Versioning, Dependency Injection.
 You implement derived controllers for your models. | Audit, Authentication, Authorization, **and I could continue**.
 
 *** 
