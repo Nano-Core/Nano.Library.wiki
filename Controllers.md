@@ -1,8 +1,8 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
-* [Inherited Actions](#inherited-actions)
 * [Injected Dependencies](#injected-dependencies)
+* [Inherited Actions](#inherited-actions)
 * [Documentation Generation](#documentation-generation)
 * [Request Localization](#request-localization)
 * [Serialization](#serialization)
@@ -17,7 +17,7 @@
 *** 
 
 ### Summary
-Nano controllers are groups of actions, accessible through http(s).  
+Nano ships with a set of base controller classes, from which among other model validation, content-type negotiation (request / response), exception handling and more can be inherited.  
 
 ***
 
