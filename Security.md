@@ -1,9 +1,9 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Config](#config)
+* [Identity Models](#identity-models)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
-* [Identity Models](#identity-models)
 
 *** 
 
@@ -59,6 +59,24 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 
 *** 
 
+### Identity Models
+When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
+
+Nano comes with the following predefined users and Roles.  
+
+##### Users
+* Administrator
+
+##### Roles
+* Administrator
+* Service 
+* Writer 
+* Reader 
+* Guest
+
+##### Policies
+No policies is defined by default.  
+
 ### Authentication
 Nano offers configurable authentication scheme.  
 
@@ -74,27 +92,6 @@ Nano offers configurable authentication scheme.
 Nano supports both role-based and policy-based authorization.  
 By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
 
-See more about authorization and controller actions **[here](controllers#authorization)**
-*** 
-
-### Identity Models
-When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity```.
-
-
-##### Roles
-The following roles are automatically created by Nano
-* Administrator
-* Service 
-* Writer 
-* Reader 
-* Guest
-
-##### Policies
-No policies is defined by default.  
-
-
-
+See more about authorization and controller actions **[Here](../controllers#authorization)**.  
 
 *** 
-
-
