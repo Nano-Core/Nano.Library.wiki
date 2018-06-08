@@ -84,6 +84,6 @@ Nano offers configurable authentication scheme.
 Nano supports both role-based and policy-based authorization.  
 By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
 
-See **[Controller Authorization](../controllers#authorization)** for details about authorization.    
+See **[Controller Authorization](controllers#authorization)** for details about authorization.    
 
 *** 
