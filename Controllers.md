@@ -107,7 +107,7 @@ var settings = new JsonSerializerSettings
     NullValueHandling = NullValueHandling.Ignore,
     ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
     PreserveReferencesHandling = PreserveReferencesHandling.None,
-    ContractResolver = new DefaultEntityContractResolver()
+    ContractResolver = new EntityContractResolver()
 };
 ```
 
