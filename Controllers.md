@@ -1,6 +1,3 @@
-
-Request / Response samples (json and xml) - consider in appendix
-
 ### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
