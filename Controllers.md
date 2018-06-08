@@ -15,7 +15,9 @@
 *** 
 
 ### Summary
-Nano ships with a set of base controller classes, from which among other model validation, content-type negotiation (request / response), exception handling and more can be inherited.  
+Nano ships with a set of base controller classes, from which among other model validation, content-type negotiation (request / response), exception handling and more can be directly inherited. Furthermore, the controllers implements actions for get, query, add, update and delete in different shades and variations.  
+
+The following sections describes the most important parts of controllers and how they are enriched through Nano.
 
 ***
 
