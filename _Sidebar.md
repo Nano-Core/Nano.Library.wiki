@@ -14,7 +14,7 @@
 * **[[Services]]**
 * [[Controllers]]
 * **[[Views]]**
-* [[Testing]]
+* **[[Testing]]**
 #### Appendix
 * **[[App Settings]]**
 * **[[Supported Providers]]**
