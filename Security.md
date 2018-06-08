@@ -73,10 +73,10 @@ Nano comes with the following built-in identity model instances.
 Nano currently only supports ```Jwt bearer``` authentication.
 Claims are adding to the token based on the user, issuer, audience, secret-key in addition to the claims configured by the identity models.  
 
-Future vesrions, might include additional authentication schemes, such as ```OAuth```.  
+Future versions, might include additional authentication schemes, such as ```OAuth```.  
 
-
-The admin username and password is defined in the security configuration, as shown below.  
+The admin username and password is defined in the security configuration, as shown below. Later, when authenticating and retrieving a Jwt-token, this is the default username and password to use.  
+ 
 ```
 "Security": {
   "User": {
@@ -85,7 +85,6 @@ The admin username and password is defined in the security configuration, as sho
   }
 }
 ```
-Later, when authenticating and retrieving a Jwt-token, this is the default username and password to use.  
 
 ***
 
