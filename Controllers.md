@@ -51,6 +51,17 @@ namespace Org.Service.Controllers
 }
 ```
 
+#### Auth Controller
+* Login
+* logout
+
+#### Audit Controller
+* Read-only methods
+
+#### Home Controller
+* Index
+* Error
+
 *** 
 
 ### Injected Dependencies
@@ -135,18 +146,6 @@ var settings = new JsonSerializerSettings
 
 ***
 
-### Home Controller
-* Index
-* Error
-* Ping
-* Options
-* Version
-* Language
-
-### Audit Controller
-...
-
-***
 
 ### Authorization
 ...
