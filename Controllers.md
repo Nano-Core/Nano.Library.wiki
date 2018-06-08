@@ -154,15 +154,6 @@ var settings = new JsonSerializerSettings
 
 ***
 
-
-
-
-### Table of Contents
-* [Summary](#summary)
-* [Conventions](#conventions)
-
-*** 
-
 ### Generic Api-Client
 Nano contains a generic facade implementation for accessing controller endpoints.  
  
