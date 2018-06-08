@@ -12,7 +12,7 @@
 * [Publishing Events](#model-validation)
 * [Routing](#routing)
 * [Authorization](#authorization)
-* [Generic Api-Client](#Generic-api-client)
+* [Generic Api-Client](#generic-api-client)
 
 *** 
 
