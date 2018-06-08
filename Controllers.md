@@ -6,6 +6,7 @@
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
 * [Documentation](#documentation)
+* [Versioning](#versioning)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
 * [Routing](#routing)
