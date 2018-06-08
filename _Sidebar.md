@@ -4,6 +4,8 @@
 * [[Quick Guide]]
 #### The Library
 * **[[Application]]**
+  * [[Console]]
+  * [[Web]]
 * **[[Security]]**
 * **[[Configuration]]**
 * **[[Providers]]**
@@ -12,7 +14,6 @@
   * **[[Eventing]]**
 * **[[Models]]**
 * **[[Services]]**
-* [[Console]]
 * [[Controllers]]
 * **[[Views]]**
 * [[Testing]]
