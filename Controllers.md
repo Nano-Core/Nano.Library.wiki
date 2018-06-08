@@ -12,6 +12,7 @@
 * [Publishing Events](#model-validation)
 * [Routing](#routing)
 * [Authorization](#authorization)
+* [Generic Api-Client](#Generic-api-client)
 
 *** 
 
@@ -173,7 +174,7 @@ When content type is html, the request is redirected to ```home/error/```, which
 
 *** 
 
-### Summary
+### Generic Api-Client
 Nano contains a generic facade implementation for accessing controller endpoints.  
  
 The abstract ```BaseApi``` implementation requires an ```ApiConnect``` passed to it's constructor when initializing. Deriving an implementation, passing the correct api connection properties to the base constructor, allows the concrete api to have a parameterless constructor and be injected into constructors of dependent classes.  
@@ -193,9 +194,7 @@ public class MyApi : BaseApi
 } 
 ``` 
 
-***
-
-### Conventions
+##### Conventions
 ```Nano.Api``` supports resolving ```ApiConnect``` by convention, eliminating the need to build concrete derived implementations of ```BaseApi``` for all controllers of a micro-service.
 
 ***
