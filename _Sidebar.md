@@ -11,7 +11,6 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * **[[Models]]**
-  * **[[Types]]**
 * **[[Services]]**
 * [[Console]]
 * [[Web]]
