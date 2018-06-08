@@ -77,6 +77,8 @@ Nano comes with the following predefined users and Roles.
 ##### Policies
 No policies is defined by default.  
 
+***
+
 ### Authentication
 Nano offers configurable authentication scheme.  
 
