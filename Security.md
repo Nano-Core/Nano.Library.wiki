@@ -1,14 +1,17 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Config](#config)
+* [Authentication](#authentication)
+* [Authorization](#authorization)
 
 *** 
 
 ### Summary
-Nano ships with both authentication and authorization.  
+Nano supports several popular authentication schemes, and has authorization enabled for all controller actions. During start-up, a built-in administrator is created. The administrator is authorized to invoke any actions of the service. Custom application users may be created, having different kind of privileges and rules for authorization, than the administrator.  
+
+The identity model required to manage users, groups, roles, claims and policies, is handled automatically by Nano. No need to manually create tables or other kind of data storage.  
 
 
- 
 *** 
 
 ### Config
@@ -51,6 +54,27 @@ See [Appendix - App Settings](app-settings) for details about the app section an
   }
 }
 ```
+
+*** 
+
+### Authentication
+Nano supports different schemes for authentication.  
+Jwt bearer token is recommended, and is also default.
+
+Supported Schemes
+* jwt
+* Basic (
+* OAuth
+
+### Authorization
+
+##### Role-based 
+
+##### Policy-based 
+
+Policy-based authorization
+External support (Facebook, Google)
+Disable authentication / authorization.
 
 *** 
 
