@@ -8,9 +8,9 @@ Next, continue reading **[The Library](The-Library)** section, to get a more com
 
 Last, use the **[The Appendix](Appendix)** as reference for key aspects of Nano.  
 
-*** 
 
-#### _Nano in-a-nutshell._  
+#### Nano in-a-nutshell.  
+-----------------------------------------------------------------------
 _You implement your models. You implement mappings for your models. You implement query criteria for your models. You implement derived controllers for your models._  
 
 _Nano provides Application, Configuration, Logging, Advanced Data Access, Eventing, Security, Hosting, Routing, Documentation, Exception Handling, Api-Client, Validation, Versioning, Dependency Injection, Audit, Authentication, Authorization, and I could continue._  
