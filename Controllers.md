@@ -113,11 +113,15 @@ When content type is html, the request is redirected to ```home/error/```, which
 ***
 
 ### Documentation
-- Swagger adds all embedded xml files in a dll.
-- And for all assemblies containing types deriving from BaseController. 
-- Also adds models assembly by convention.
+When documentation is enabled in the configuration file, a web-interface documenting the service, it's endpoints and it's models - is created and deployed. The documentation is based on **[Swashbuckle.AspNetCore](https://github.com/domaindrivendev/Swashbuckle.AspNetCore)**. 
 
 ***
+
+### Versioning
+Pretty much as standard Net Core.  
+
+***
+
 
 ### Content-Type Negotiation 
 Content Type Negotiation (Json, xml, html, text) 
