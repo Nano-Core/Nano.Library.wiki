@@ -8,7 +8,6 @@
 * [Documentation](#documentation)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Publishing Events](#model-validation)
 * [Routing](#routing)
 * [Authorization](#authorization)
 * [Generic Api-Client](#generic-api-client)
