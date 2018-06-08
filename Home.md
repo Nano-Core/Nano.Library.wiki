@@ -10,7 +10,6 @@ Last, use the **[The Appendix](Appendix)** as reference for key aspects of Nano.
 
 *** 
 
-### In-a-nutshell
 You Implement | Nano Provides
 --------------|-------------
 You implement your models. | Application, Configuration, Logging, Advanced Data Access, Eventing.
