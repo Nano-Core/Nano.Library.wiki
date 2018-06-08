@@ -82,6 +82,9 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 * DeleteConfirm (POST / DELETE)
 * DeleteConfirms (POST / DELETE)
 
+##### Routing
+```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
+
 ***
 
 ### Injected Dependencies
@@ -151,11 +154,6 @@ var settings = new JsonSerializerSettings
     ContractResolver = new EntityContractResolver()
 };
 ```
-
-***
-
-### Routing
-```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
 
 ***
 
