@@ -1,8 +1,8 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Object Model](#object-model)
-* [Injected Dependencies](#injected-dependencies)
 * [Inherited Actions](#inherited-actions)
+* [Injected Dependencies](#injected-dependencies)
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
 * [Documentation](#documentation)
@@ -64,14 +64,6 @@ namespace Org.Service.Controllers
 
 *** 
 
-### Injected Dependencies
-Nano controllers has three dependencies injected into the constructor, all registered when building the application, and controller implementations may have additional dependencies injected, as needed. 
-* ```ILogger```, is the interface for logging in the controller. 
-* ```IService```, is the interface for get, add, update, delete and query data in the controller.
-* ```IEventing```, is the interface for publishing events in the controller.
-
-*** 
-
 ### Inherited Actions
 Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or ```BaseController<TService, TEntity, TIdentity, TCriteria>```, enriches the implementation with the following actions.
 * Index (GET / POST)
@@ -89,12 +81,21 @@ Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or
 
 ***
 
+### Injected Dependencies
+Nano controllers has three dependencies injected into the constructor, all registered when building the application, and controller implementations may have additional dependencies injected, as needed. 
+* ```ILogger```, is the interface for logging in the controller. 
+* ```IService```, is the interface for get, add, update, delete and query data in the controller.
+* ```IEventing```, is the interface for publishing events in the controller.
+
+*** 
+
 ### Model Validation
 
 *** 
 
 ### Error Handling
-Error handling for json and xml content types, results in a Error response. The object model for the response looks like this.
+Error handling for json and xml content types, results in a Error response. The object model for the response looks like this.  
+
 ```csharp
 public class Error
 {
@@ -113,7 +114,7 @@ When content type is html, the request is redirected to ```home/error/```, which
 
 ***
 
-### Content Type Negotiation 
+### Content-Type Negotiation 
 Content Type Negotiation (Json, xml, html, text) 
 Xml, Json and Html Content-Type supported.  
 Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
