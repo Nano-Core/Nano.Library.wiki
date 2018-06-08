@@ -92,6 +92,9 @@ Nano controllers has three dependencies injected into the constructor, all regis
 *** 
 
 ### Model Validation
+When deriving a controller implementation from ```BaseController```, model validation is automatically enabled. Based on the annotations (attributes) which model properties is decorated with. When a model fails validation, a bad request with the validation errors is returned.  
+
+Other than that, then validation isn't any different from normal.  
 
 *** 
 
