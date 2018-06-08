@@ -12,10 +12,12 @@ Last, use the **[The Appendix](Appendix)** as reference for key aspects of Nano.
 
 #### _Nano in-a-nutshell._
 _You implement your models._  
-_You implement mappings for your models. You implement query criteria for your models._  
+_You implement mappings for your models._  
+_You implement query criteria for your models._  
 _You implement derived controllers for your models._  
 
-_Nano provides Application, Configuration, Logging, Advanced Data Access, Eventing, Security, Hosting, Routing, Documentation, Exception Handling, Api-Client, Validation, Versioning, Dependency Injection, Audit, Authentication, Authorization, and I could continue. All customizable through one single configuration file._
+_Nano provides Application, Configuration, Logging, Advanced Data Access, Eventing, Security, Hosting, Routing, Documentation, Exception Handling, Api-Client, Validation, Versioning, Dependency Injection, Audit, Authentication, Authorization, and I could continue._  
+_All customizable through one single configuration file._
 
 
 *** 
