@@ -16,8 +16,8 @@ You Implement | Nano Provides
 You implement your models. | Application, Configuration, Logging, Advanced Data Access, Eventing.
 You implement mappings for your models. | Security, Hosting, Routing, Documentation, Exception Handling.
 You implement query criteria for your models. | Api-Client, Validation, Versioning, Dependency Injection.
-You implement derived controllers for your models. | Audit, Authentication, Authorization, and I could continue.
- 
+You implement derived controllers for your models. | Audit, Authentication, Authorization, **and I could continue**.
+
 *** 
 
 #### _Something you don't understand? Don't hesitate to ask._
