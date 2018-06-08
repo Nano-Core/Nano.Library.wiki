@@ -157,9 +157,10 @@ var settings = new JsonSerializerSettings
 
 ***
 
-
 ### Authorization
-...
+Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or more of the five predefined roles permission. Alternatively, add custom policies.  
+
+See [Security - Authorization](Security#authorization) for further details about authorization.
 
 ***
 
