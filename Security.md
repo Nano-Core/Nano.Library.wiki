@@ -7,9 +7,7 @@
 *** 
 
 ### Summary
-Nano has support for several popular authentication schemes. Authorization is enabled for all controller actions. When the application starts, a built-in administrator user is created. The administrator is authorized to invoke any actions of the service, and able to access and use any features. 
-
-Custom application users may be created, having different kind of privileges and rules for authorization, than the administrator.  
+Nano has support for several popular authentication schemes. Authorization is enabled for all controller actions. When the application starts, a built-in administrator user is created. The administrator is authorized to invoke any actions of the service, and able to access and use any features. Custom users may be created, having different kind of privileges and rules for authorization, than the administrator.  
 
 The identity model required to manage users, groups, roles, claims and policies, is handled automatically by Nano. No need to manually create tables or other kind of data storage.  
 
