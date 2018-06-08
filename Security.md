@@ -67,6 +67,21 @@ Nano comes with the following built-in identity model instances.
 * **Roles:** ```Administrator```, ```Service```, ```Writer```, ```Reader```, ```Guest```.  
 * **Policies:** ```None```.  
 
+The admin username and password is defined in the security configuration, as shown below.  
+```
+"Security": {
+  "User": {
+    "AdminUsername": "admin",
+    "AdminPassword": "password",
+  }
+}
+```
+
+
+
+
+
+
 ***
 
 ### Authentication
