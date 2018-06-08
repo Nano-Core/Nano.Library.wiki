@@ -10,6 +10,7 @@ Supported data providers.
 * ```InMemoryProvider```
 * ```MySqlProvider```
 * ```SqlServerProvider```
+* ```SqlLiteProvider```
 
 ***
 
