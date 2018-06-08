@@ -60,20 +60,26 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 *** 
 
 ### Authentication
-By default Nano uses jwt bearer authentication, but other schemes are also supported, as shown below
+Nano offers configurable authentication scheme.  
 
-##### Supported Schemes
+##### Schemes
 * Jwt
-* Basic (v2.0)
-* OAuth (v2.0)
-* N/A (disabled) (v2.0)
+* Basic
+* OAuth
+* N/A (disabled)
 
 ***
 
 ### Authorization
 Nano supports both role-based and policy-based authorization.  
+By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
 
-By decorating a derived class of ```BaseController``` with ```AuthorizeAttribute```, and defining the rules for either roles or policies, allows for overridding the default controller action authorization.
+See more about authorization and controller actions **[here](controllers#authorization)**
+*** 
+
+### Identity Models
+When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity```.
+
 
 ##### Roles
 The following roles are automatically created by Nano
@@ -86,10 +92,8 @@ The following roles are automatically created by Nano
 ##### Policies
 No policies is defined by default.  
 
-*** 
 
-### Identity Models
-When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity```.
+
 
 *** 
 
