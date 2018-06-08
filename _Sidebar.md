@@ -13,10 +13,8 @@
 * **[[Models]]**
 * **[[Services]]**
 * [[Console]]
-* [[Web]]
-  * [[Api]]
-  * [[Controllers]]
-  * **[[Views]]**
+* [[Controllers]]
+* **[[Views]]**
 * [[Testing]]
 #### Appendix
 * **[[App Settings]]**
