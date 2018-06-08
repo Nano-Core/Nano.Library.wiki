@@ -76,10 +76,7 @@ The admin username and password is defined in the security configuration, as sho
   }
 }
 ```
-
-
-
-
+Later, when authenticating and retrieving a Jwt-token, this is the default username and password to use.  
 
 
 ***
