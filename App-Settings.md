@@ -155,6 +155,7 @@ A template for a connection-string is shown in the sample below. Any valid conne
 Default values listed.
 ```json
 "Security": {
+  "IsEnabled": false,
   "Jwt": {
     "Issuer": "issuer",
     "Audience": "audience",
