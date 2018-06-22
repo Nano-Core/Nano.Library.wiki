@@ -47,7 +47,7 @@ Nano uses Entity Framework for mapping models to database tables.
 
 The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```.OnModelCreating(...)``` method. The mapping implementations themselves, should derive from either ```BaseEntityMapping<TEntity>``` or ```DefaultEntityMapping<TEntity>```, depending from which base class the mode is deriving.  
 
-The base mappings implementations, maps the properties of which they are responsible, and additionally set a query filter for ```IsActive=True```. 
+The base mappings implementations, maps the properties of which they are responsible, and additionally set a query filter for ```IsDeleted=0```. 
 
 ##### Sample Implementation
 ```csharp
@@ -189,5 +189,10 @@ To include a model for audit, just implement the empty interface ```IEntityAudit
 To exclude models implement the ```IEntityAuditableNegated``` or ```ExcludeAttribute```
 
 The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus) project.
+
+***
+
+### Soft Delete
+Coming...  
 
 ***
