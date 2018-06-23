@@ -30,6 +30,11 @@ The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class
 
 Normally, there is no reason to derive implementations directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>```. Deriving from the ```DefaultController<MyEntity, MyQueryCriteria>```is equivalent to ```BaseController<DefaultService, TEntity, Guid, TCriteria>```, where as shown, the ```TService``` parameter is defined as ```DefaultService```, and ```TIdentity```is of type ```System.Guid```. 
 
+In situations where only read-only actions is permitted on the model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
+
+##### Object Model Diagram
+![Controller Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Controller-Classes.png)
+
 ##### Sample Implementation
 ```csharp 
 using Microsoft.Extensions.Logging;
@@ -49,27 +54,6 @@ namespace Org.Service.Controllers
     }
 }
 ```
-
-In situations where only read-only actions is permitted on the model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
-
-##### Object Model Diagram
-The complete object model and hierarchy of Nano controllers is shown below.  
-
-![Controller Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Controller-Classes.png)
-
-##### Other Controllers
-Besides the base class controllers, used for deriving rich functionality for business implementations, Nano also has a few other controllers.  
-
-The ```HomeController``` contains a simple index (ping) action. It also contains an action for handling http errors, as well. The controller has the following endpoints.  
-* ```/{root}/home/index/```
-* ```/{root}/home/error/```  
-
-Next, an read-only ```AuditController```, providing access to entries in the audit trail managed by Nano. See later for specific methods implemented by the ```DefaultControllerReadOnly```.  
-
-Last, a ```AuthController``` responsible for handling authentication, such as login and logout. The controller has the following actions.  
-* ```/{root}/auth/login/```
-* ```/{root}/auth/logout/```
-* ```/{root}/auth/forbidden/```
 
 *** 
 
