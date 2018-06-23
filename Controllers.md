@@ -51,9 +51,9 @@ namespace Org.Service.Controllers
 }
 ```
 
-In situations where only read-only actions must be permitted on a model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
+In situations where only read-only actions is permitted on the model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
 
-The complete object model hierarchy of Nano controllers is shown below
+The complete object model and hierarchy of Nano controllers is shown below.
 
 
 #### Auth Controller
