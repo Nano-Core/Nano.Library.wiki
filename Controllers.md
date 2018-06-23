@@ -9,7 +9,6 @@
 * [Versioning](#versioning)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Routing](#routing)
 * [Authorization](#authorization)
 * [Generic Api-Client](#generic-api-client)
 
@@ -53,44 +52,57 @@ namespace Org.Service.Controllers
 
 In situations where only read-only actions is permitted on the model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
 
-The complete object model and hierarchy of Nano controllers is shown below.
+##### Object Model Diagram
+The complete object model and hierarchy of Nano controllers is shown below.  
 
+![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
-#### Auth Controller
-* Login
-* logout
+##### Other Controllers
+Besides the base class controllers, used for deriving rich functionality for business implementations, Nano also has a few other controllers.  
 
-#### Audit Controller
-* Read-only methods
+The ```HomeController``` contains a simple index (ping) action. It also contains an action for handling http errors, as well. The controller has the following endpoints.  
+* ```/{root}/home/index/```
+* ```/{root}/home/error/```  
 
-#### Home Controller
-* Index
-* Error
+Next, an read-only ```AuditController```, providing access to entries in the audit trail managed by Nano. See later for specific methods implemented by the ```DefaultControllerReadOnly```.  
+
+Last, a ```AuthController``` responsible for handling authentication, such as login and logout. The controller has the following actions.  
+* ```/{root}/auth/login/```
+* ```/{root}/auth/logout/```
+* ```/{root}/auth/forbidden/```
 
 *** 
 
 ### Inherited Actions
-Deriving a controller from ```DefaultController<MyEntity, MyQueryCriteria>``` or ```BaseController<TService, TEntity, TIdentity, TCriteria>```, enriches the implementation with the following actions.
-* Index (GET / POST)
-* Details (GET / POST)
-* Query (GET / POST)
-* Create (GET)
-* Create (POST)
-* Creates (POST) 
-* Edit (GET)
-* Edit (POST)
-* Edits (POST)
-* Delete (POST / DELETE)
-* DeleteConfirm (POST / DELETE)
-* DeleteConfirms (POST / DELETE)
+When deriving a controller implementation from ```DefaultController<MyEntity, MyQueryCriteria>```, a rich set of action methods are inherited through the ```BaseControllerReadOnly<MyEntity, MyQueryCriteria>``` and the ```BaseControllerWriteable<MyEntity, MyQueryCriteria>``` abstract controller implementations. 
 
 ##### Routing
-```http(s)://{host}:{port}/{path}/{app}/{controller}/{action}/{Id}```
+Routing requests to controller actions, is done using the default convention, as shown below 
+* ```http(s)://{host}:{port}/{root}/{controller}/{action}/{Id?}```
+
+##### Read-Only Actions
+* ```Index (GET / POST) // get a list of models (pagination, ordering)```
+* ```Details (GET) // get details about a model.``` 
+* ```Details Many (POST) // get details about many models.``` 
+* ```Query (GET / POST) // query for many models.``` 
+
+##### Writable Actions
+* ```Create (GET) // get the html 'create' view.```
+* ```Create (POST) // create a model.```
+* ```Create Many (POST) // create many models.```
+* ```Edit (GET) // get the html 'edit' view.```
+* ```Edit (POST / PUT) // update a model.```
+* ```Edit Many (POST / PUT) // update many models.```
+* ```Edit Many Query (POST / PUT) // update many models based on a query.```
+* ```Delete (POST / DELETE) // gets the html 'delete' view.```
+* ```Delete (POST / DELETE) // delete a model.```
+* ```Delete Many (POST / DELETE) // delete many models.```
+* ```Delete Many Query (POST / DELETE) // delete many models based on a query.```
 
 ***
 
 ### Injected Dependencies
-Nano controllers has three dependencies injected into the constructor, all registered when building the application, and controller implementations may have additional dependencies injected, as needed. 
+Nano controllers has three dependencies injected into the constructor, all of which is registered when building the application. Derived controller implementations can add further injections as needed.  
 * ```ILogger```, is the interface for logging in the controller. 
 * ```IService```, is the interface for get, add, update, delete and query data in the controller.
 * ```IEventing```, is the interface for publishing events in the controller.
@@ -111,10 +123,11 @@ Error handling for json and xml content types, results in a Error response. The 
 public class Error
 {
     public virtual string Summary { get; set; }
-    public virtual string[] Errors { get; set; } = new string[0];
+    public virtual string[] Exceptions { get; set; }
+    public virtual int StatusCode { get; set; }
 }
 ``` 
-When content type is html, the request is redirected to ```home/error/```, which displays the summary and list of errors using the Error view.
+When content type is html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
 
 ***
 
