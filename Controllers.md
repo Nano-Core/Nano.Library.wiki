@@ -95,7 +95,12 @@ Nano controllers has three dependencies injected into the constructor, all of wh
 *** 
 
 ### Authentication
+When authentication has been enabled and configured, and the application is running, users authenticate in order to gain access to the controllers and their actions. Nano has a ```AuthController``` implementation, responsible for this. It contains three actions, as shown below.
+* ```Login //  login the user, with the passed username and password, and receive a access token in response.```
+* ```Logout``` // logout the user.
+* ```Forbidden``` // when user is not allowed access.
 
+Nano supports various methods of authentication as described in [Security - Authentication](security#authentication) section.  
 
 ***
 
@@ -124,7 +129,7 @@ public class Error
     public virtual int StatusCode { get; set; }
 }
 ``` 
-When content type is html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
+When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
 
 ***
 
