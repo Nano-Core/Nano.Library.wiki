@@ -24,6 +24,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ##### Security Section
 ```
 "Security": {
+  "IsEnabled": false,
   "Jwt": {
     "Issuer": "issuer",
     "Audience": "audience",
@@ -86,6 +87,8 @@ The admin username and password is defined in the security configuration, as sho
 }
 ```
 
+See [Controller Authentication](controllers#authentication) for details about how to authenticate with your application.   
+
 ***
 
 ### Authorization
@@ -93,6 +96,6 @@ Nano supports both role-based and policy-based authorization.
 
 By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
 
-See **[Controller Authorization](controllers#authorization)** for details about authorization.    
+See [Controller Authorization](controllers#authorization) for details about authorization.  
 
 *** 
