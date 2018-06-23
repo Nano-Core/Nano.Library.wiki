@@ -3,13 +3,14 @@
 * [Object Model](#object-model)
 * [Inherited Actions](#inherited-actions)
 * [Injected Dependencies](#injected-dependencies)
+* [Authentication](#authentication)
+* [Authorization](#authorization)
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
 * [Documentation](#documentation)
-* [Versioning](#versioning)
+* [Api Versioning](#api-versioning)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Authorization](#authorization)
 * [Generic Api-Client](#generic-api-client)
 
 *** 
@@ -93,6 +94,18 @@ Nano controllers has three dependencies injected into the constructor, all of wh
 
 *** 
 
+### Authentication
+
+
+***
+
+### Authorization
+Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or more of the five predefined roles permission. Alternatively, add custom policies.  
+
+See [Security - Authorization](Security#authorization) for further details about authorization.
+
+***
+
 ### Model Validation
 When deriving a controller implementation from ```BaseController```, model validation is automatically enabled. Based on the annotations (attributes) which model properties is decorated with. When a model fails validation, a bad request with the validation errors is returned.  
 
@@ -122,7 +135,7 @@ The documentation is based on [Swashbuckle.AspNetCore](https://github.com/domain
 
 ***
 
-### Versioning
+### Api Versioning
 Pretty much as standard Net Core.  
 
 ***
@@ -153,13 +166,6 @@ var settings = new JsonSerializerSettings
     ContractResolver = new EntityContractResolver()
 };
 ```
-
-***
-
-### Authorization
-Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or more of the five predefined roles permission. Alternatively, add custom policies.  
-
-See [Security - Authorization](Security#authorization) for further details about authorization.
 
 ***
 
