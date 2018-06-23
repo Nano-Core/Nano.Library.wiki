@@ -129,7 +129,7 @@ public class MyEntity : DefaultEntity
 *** 
 
 ### Include Annotations
-Coming...
+Annotating a property with the ```IncludeAttribte```, instructs the repository layer to fetch additional data when querying the entity. It works similar to the ```IQueryable.Include(...)``` extension, but allows for design-time definition. The property must be a type of ```IEntity```, otherwise the annotation is ignored.   
 
 ***
 
