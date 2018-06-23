@@ -55,7 +55,7 @@ In situations where only read-only actions is permitted on the model associated 
 ##### Object Model Diagram
 The complete object model and hierarchy of Nano controllers is shown below.  
 
-![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
+![Controller Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Controller-Classes.png)
 
 ##### Other Controllers
 Besides the base class controllers, used for deriving rich functionality for business implementations, Nano also has a few other controllers.  
