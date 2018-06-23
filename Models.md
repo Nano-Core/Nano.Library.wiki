@@ -33,9 +33,7 @@ The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identi
 ##### Object Model Interfaces Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
-The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The property ```IsDeleted``` is used with soft deletion. If soft deletion is disabled, values will always remain true, and the property can be ignored.  
-
-The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created.  
+The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created.  
 
 ##### Object Model Base Classes Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Classes.png)
