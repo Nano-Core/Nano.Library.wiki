@@ -29,11 +29,9 @@ See [Appendix - App Settings - Eventing](app-settings-eventing) for details abou
 "Eventing": {
   "Host": null,
   "VHost": null,
+  "Username": null,
+  "Password": null,
   "Port": 5672,
-  "AuthenticationCredential": {
-    "Username": null,
-    "Password": null
-  },
   "UseSsl": false,
   "Timeout": 30,
   "Heartbeat": 0
