@@ -191,6 +191,14 @@ The audit implementation is based on the [EntityFramework Plus](https://github.c
 ***
 
 ### Soft Delete
-Coming...  
+In order for soft deletion to be enabled, it much be enabled in the data section of the configuration.  
+
+When implementing the interface ```IEntityDeletableSoft```, or when deriving a model implementation from the ```DefaultEntity```, the entity will be soft deleted when removed from the data context. When soft deleted, the data doesn't get removed, but the row gets flagged as deleted, and filtered out in future queries.  
+
+##### Unique Indexes
+When dealing with soft deleted entities, together with unique indexes, a conflict can arise having one or more deleted entities with duplicate unique values. Nano automatically adjusts unique indexes, appending the ```IsDeleted``` property. This is with the exception of the property defined as primary key.
+
+##### Cascade Delete
+As, when using regular delete, soft-deleting entities behave much in the same fashion, when it comes to cascade delete of related entities. When an entity is removed, Nano automatically flags related entities as deleted as well, keeping the integrity of the data store.  
 
 ***
