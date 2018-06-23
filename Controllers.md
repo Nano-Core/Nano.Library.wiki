@@ -98,7 +98,7 @@ Nano controllers has three dependencies injected into the constructor, all of wh
 When authentication has been enabled and configured, and the application is running, users authenticate in order to gain access to the controllers and their actions. Nano has a ```AuthController``` implementation, responsible for this. It contains three actions, as shown below.
 * ```Login //  login the user.```
 * ```Logout // logout the user.```
-* ```Forbidden // access denied.```
+* ```Forbidden // access denied redirect.```
 
 Nano supports various methods of authentication as described in [Security - Authentication](security#authentication) section.  
 
