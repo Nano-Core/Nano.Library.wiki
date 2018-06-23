@@ -16,9 +16,9 @@
 *** 
 
 ### Summary
-Nano ships with a set of base controller classes, from which among other model validation, content-type negotiation (request / response), exception handling and more can be directly inherited. Furthermore, the controllers implements actions for get, query, add, update and delete in different shades and variations.  
+Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.
 
-The following sections describes the most important parts of controllers and how they are enriched through Nano.
+The following sections describes all the aspects gained from Nano controllers.  
 
 ***
 
@@ -29,12 +29,9 @@ The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class
 * ```TIdentity```, defines the identity type used by the entity related to finding entity by a unique identifier.
 * ```TCriteria```, defines the query criteria implementation related to querying the entity.  
 
-Read-only and writable controller classes also available...  
+Normally, there is no reason to derive implementations directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>```. Deriving from the ```DefaultController<MyEntity, MyQueryCriteria>```is equivalent to ```BaseController<DefaultService, TEntity, Guid, TCriteria>```, where as shown, the ```TService``` parameter is defined as ```DefaultService```, and ```TIdentity```is of type ```System.Guid```. 
 
-The implementation also contains a number of methods for managing the entity, as shown further below.  
-
-Normally, controllers would not need to be derived directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>``` implementation, but instead from ```DefaultController<MyEntity, MyQueryCriteria>```, as shown below. This would use the ```DefaultService``` implementation, and expect identifiers of entities to be of type ```System.Guid```.  
-
+##### Sample Implementation
 ```csharp 
 using Microsoft.Extensions.Logging;
 using Nano.Eventing.Interfaces;
@@ -53,6 +50,11 @@ namespace Org.Service.Controllers
     }
 }
 ```
+
+In situations where only read-only actions must be permitted on a model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
+
+The complete object model hierarchy of Nano controllers is shown below
+
 
 #### Auth Controller
 * Login
