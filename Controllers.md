@@ -109,6 +109,8 @@ Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or
 
 See [Security - Authorization](Security#authorization) for further details about authorization.
 
+**Connect with Security section, missing to explain how roles is used on AuthorizeAttrbute (admin, service, etc)**
+
 ***
 
 ### Model Validation
