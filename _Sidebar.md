@@ -12,7 +12,7 @@
   * **[[Eventing]]**
 * **[[Models]]**
 * **[[Services]]**
-* [[Controllers]]
+* **[[Controllers]]**
 * **[[Views]]**
 * **[[Testing]]**
 #### Appendix
