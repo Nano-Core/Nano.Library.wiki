@@ -8,6 +8,8 @@
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
 * [Audit](#audit)
+* [Soft Delete](#soft-delete)
+
 *** 
 
 ### Summary
