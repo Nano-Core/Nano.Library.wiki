@@ -81,10 +81,10 @@ Routing requests to controller actions, is done using the default convention, as
 * ```http(s)://{host}:{port}/{root}/{controller}/{action}/{Id?}```
 
 ##### Read-Only Actions
-* ```Index (GET / POST) // get a list of models (pagination, ordering)```
+* ```Index (GET / POST) // get a list of models (pagination, ordering).```
 * ```Details (GET) // get details about a model.``` 
 * ```Details Many (POST) // get details about many models.``` 
-* ```Query (GET / POST) // query for many models.``` 
+* ```Query (GET / POST) // query for many models (criteria, pagination, ordering).``` 
 
 ##### Writable Actions
 * ```Create (GET) // get the html 'create' view.```
