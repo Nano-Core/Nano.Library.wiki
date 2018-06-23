@@ -143,7 +143,9 @@ The documentation is based on [Swashbuckle.AspNetCore](https://github.com/domain
 ***
 
 ### Api Versioning
-Pretty much as standard Net Core.  
+During application startup, Nano registers dependencies for enabling api versioning. Obviously, since most controller actions will be inherited from one or more of the base controller implementations, versioning has to be annotated in derived controller classes. Additionally, versioned action methods must be overridden in the derived controller, as the versioning would otherwise apply to all derived controller implementations.  
+
+Besides that, versioning follows the standard Net Core approach.  
 
 ***
 
