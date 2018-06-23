@@ -66,23 +66,23 @@ Routing requests to controller actions, is done using the default convention, as
 * ```http(s)://{host}:{port}/{root}/{controller}/{action}/{Id?}```
 
 ##### Read-Only Actions
-* ```Index (GET / POST) // get a list of models (pagination, ordering).```
-* ```Details (GET) // get details about a model.``` 
-* ```Details Many (POST) // get details about many models.``` 
-* ```Query (GET / POST) // query for many models (criteria, pagination, ordering).``` 
+* ```Index (GET / POST)```, get a list of models (pagination, ordering).
+* ```Details (GET)```, get details about a model.
+* ```Details Many (POST)```, get details about many models.
+* ```Query (GET / POST)```, query for many models (criteria, pagination, ordering).
 
 ##### Writable Actions
-* ```Create (GET) // get the html 'create' view.```
-* ```Create (POST) // create a model.```
-* ```Create Many (POST) // create many models.```
-* ```Edit (GET) // get the html 'edit' view.```
-* ```Edit (POST / PUT) // update a model.```
-* ```Edit Many (POST / PUT) // update many models.```
-* ```Edit Many Query (POST / PUT) // update many models based on a query.```
-* ```Delete (POST / DELETE) // gets the html 'delete' view.```
-* ```Delete (POST / DELETE) // delete a model.```
-* ```Delete Many (POST / DELETE) // delete many models.```
-* ```Delete Many Query (POST / DELETE) // delete many models based on a query.```
+* ```Create (GET)```, get the html 'create' view.
+* ```Create (POST)```, create a model.
+* ```Create Many (POST)```, create many models.
+* ```Edit (GET)```, get the html 'edit' view.
+* ```Edit (POST / PUT)```, update a model.
+* ```Edit Many (POST / PUT)```, update many models.
+* ```Edit Many Query (POST / PUT)```, update many models based on a query.
+* ```Delete (POST / DELETE)```, gets the html 'delete' view.
+* ```Delete (POST / DELETE)```, delete a model.
+* ```Delete Many (POST / DELETE)```, delete many models.
+* ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 
 ***
 
@@ -96,9 +96,9 @@ Nano controllers has three dependencies injected into the constructor, all of wh
 
 ### Authentication
 When authentication has been enabled and configured, and the application is running, users authenticate in order to gain access to the controllers and their actions. Nano has a ```AuthController``` implementation, responsible for this. It contains three actions, as shown below.
-* ```Login //  login the user.```
-* ```Logout // logout the user.```
-* ```Forbidden // access denied redirect.```
+* ```Login```, login the user.
+* ```Logout```, logout the user.
+* ```Forbidden```, access denied redirect.
 
 Nano supports various methods of authentication as described in [Security - Authentication](security#authentication) section.  
 
