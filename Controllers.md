@@ -109,18 +109,6 @@ Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or
 
 See [Security - Authorization](Security#authorization) for further details about authorization.  
 
-#### Roles
-Nano include five user roles. 
-guest
-reader
-writer
-service
-administrator
-
-By default the administrator and the service role, is authorized to use all controller actions. The ```writer``` is allowed writable operations, while the ```reader``` is only allowed reading operations.
-
-**Connect with Security section, missing to explain how roles is used on AuthorizeAttrbute (admin, service, etc)**
-
 ***
 
 ### Model Validation
