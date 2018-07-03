@@ -94,8 +94,21 @@ See [Controller Authentication](controllers#authentication) for details about ho
 ### Authorization
 Nano supports both role-based and policy-based authorization.  
 
-By default all controller actions are accessible by the administrator and the service role. Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
-
 See [Controller Authorization](controllers#authorization) for details about authorization.  
+
+#### Roles
+Nano comes with five built-in user roles, as shown below.  
+* Guest
+* Reader
+* Writer
+* Service
+* Administrator
+
+By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any.  
+
+Controllers can be decorated with ```AuthorizeAttribute```, overridding the default Nano authorization, and allowing custom roles and policies defined.  
+
+#### Policies
+Coming...
 
 *** 
