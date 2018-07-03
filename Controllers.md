@@ -9,6 +9,7 @@
 * [Error Handling](#error-handling)
 * [Documentation](#documentation)
 * [Api Versioning](#api-versioning)
+* [Custom Headers](#custom-headers)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
 * [Generic Api-Client](#generic-api-client)
@@ -150,6 +151,15 @@ Besides that, versioning follows the standard Net Core approach.
 
 ***
 
+### Custom Headers
+During application startup, Nano initializes middleware that adds custom headers to all action responses. The custom headers is listed below.
+
+* ```requestId``` (a unique trace identifier of the request, added to all logging context)
+* ```username``` (the username of the authenticated user) 
+
+Additionally, headers related to authentication is appended as well, but may differ depending on the security scheme.  
+
+*** 
 
 ### Content-Type Negotiation 
 Content Type Negotiation (Json, xml, html, text) 
