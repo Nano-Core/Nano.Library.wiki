@@ -68,6 +68,7 @@ Routing requests to controller actions, is done using the default convention, as
 * ```http(s)://{host}:{port}/{root}/{controller}/{action}/{Id?}```
 
 ##### Read-Only Actions
+* ```Options (OPTIONS)```, get a http options (OPTION method can be used with all actions).
 * ```Index (GET / POST)```, get a list of models (pagination, ordering).
 * ```Details (GET)```, get details about a model.
 * ```Details Many (POST)```, get details about many models.
