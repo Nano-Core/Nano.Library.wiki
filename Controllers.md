@@ -105,7 +105,7 @@ Nano supports various methods of authentication as described in [Security - Auth
 ***
 
 ### Authorization
-Decorate controllers and actions with ```AuthorizeAttribute```, and grant one or more of the five predefined roles permission. Alternatively, add custom policies.  
+By default, authorization to controller actions is handling by the built-in roles and policies defined by Nano. Controllers may be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.
 
 See [Security - Authorization](Security#authorization) for further details about authorization.  
 
