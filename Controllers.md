@@ -152,8 +152,9 @@ Besides that, versioning follows the standard Net Core approach.
 ***
 
 ### Custom Headers
-During application startup, Nano initializes middleware that adds custom headers to all action responses. The custom headers is listed below.
+During application startup, Nano initializes middleware that adds custom headers to all action responses.  
 
+The custom headers is listed below.
 * ```requestId``` (a unique trace identifier of the request, added to all logging context)
 * ```username``` (the username of the authenticated user) 
 
