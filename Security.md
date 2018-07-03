@@ -94,8 +94,6 @@ See [Controller Authentication](controllers#authentication) for details about ho
 ### Authorization
 Nano supports both role-based and policy-based authorization.  
 
-See [Controller Authorization](controllers#authorization) for details about authorization.  
-
 #### Roles
 Nano comes with five built-in user roles, as shown below.  
 * Guest
