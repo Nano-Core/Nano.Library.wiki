@@ -96,6 +96,8 @@ Nano supports both role-based and policy-based authorization.
 
 Controllers can be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.  
 
+See [Controller Authorization](controllers#authorization) for details about how to authorization with your application.   
+
 #### Roles
 Nano comes with five built-in user roles, as shown below.  
 * Guest
