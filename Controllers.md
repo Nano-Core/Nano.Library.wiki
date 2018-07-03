@@ -16,7 +16,9 @@
 *** 
 
 ### Summary
-Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.
+Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.  
+
+Additionally, Nano includes a home (default) controller, a controller for read-only access to audit data and a controller for authentication.  
 
 The following sections describes all the aspects gained from Nano controllers.  
 
