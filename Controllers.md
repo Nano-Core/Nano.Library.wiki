@@ -163,11 +163,15 @@ Additionally, headers related to authentication is appended as well, but may dif
 *** 
 
 ### Content-Type Negotiation 
-Content Type Negotiation (Json, xml, html, text) 
-Xml, Json and Html Content-Type supported.  
-Passing 'Accept' or 'Content-Type' in request header, will result in response of same type. Also setting querystring ?format={type} will do the same.   
-Working with web interfaces, use the controllers with Content-Type = "text/html" and View() will be returned. Otherwise raw response result data will be return in Json or Xml. 
-[Route("[controller]/[action]/{id}.{format?}")] https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting
+Nano supports several different formats (listed below) for the requests and responses of the controller actions.  
+
+The format, also known as content-type may be specified, either through the ```Content-Type``` or   ```Accept``` header, or by appending the following querystring parameter: ```?format={format}```. The later is default by ([Microsoft Formatting](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/formatting)), by any of the three methods will work with Nano.
+
+##### Supported formats
+* Json
+* Xml
+* Html
+* Text
 
 ***
 
