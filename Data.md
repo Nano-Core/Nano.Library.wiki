@@ -5,6 +5,7 @@
 * [Data Provider](#data-provider)
 * [Data Registration](#data-registration)
 * [Model Mappings](#model-mappings)
+* [Caching](#data-caching)
 * [Migration](#data-migration)
 
 *** 
@@ -132,6 +133,11 @@ protected override void OnModelCreating(ModelBuilder builder)
         .AddMapping<MyEntity, MyEntityMapping>();
 }
 ```
+
+***
+
+### Caching
+Simple memory caching can be enabled, by setting ```Data.UseMemoryCache = true``` in the configuration. The cache stores queries once executed, for future invocations. 
 
 ***
 
