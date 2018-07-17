@@ -109,6 +109,7 @@ Default values listed.
   "BatchSize": "25",
   "BulkBatchSize": "500",
   "BulkBatchDelay": "1000",
+  "QueryIncludeDepth": "4",
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseLazyLoading": true,
@@ -126,6 +127,9 @@ The number of rows executed in each batch of a bulk operation.
 
 **```BulkBatchDelay```**  
 The delay in milliseconds between batches of a bulk operation.  
+
+**```QueryIncludeDepth```**  
+The maximum depth for nested property includes when querying.  
 
 **```UseAudit```**  
 Enables or disables the use of audit transaction log.  
