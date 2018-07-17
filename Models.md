@@ -140,9 +140,7 @@ When building micro-service applications, managing relations and dependencies of
 
 Eventing attributes is similar to database foregin-key relations, just in between services. The ```PublishAttribute``` publishes an ```EntityEvent``` whenever an instance is either created or deleted. When receiving an event subscribed to by a model annotated with the ```SubscribeAttribute```, the built-in ```EntityEventHandler``` handles the event, and likewise creates or deletes the instance.  
 
-The contract between the publisher and the subscriber is the type ```EntityEvent```, using the entity type name (```Type.Name```, and not ```Type.FullName```), when routing the event. The subscriber doesn't have any knowledge about the event being fired, and shouldn't. By convention, the relationship is loosely coupled.
-
-_**BE AWARE**: Defining more than one type with the same name, should be avoided. Only one service should be the master (publisher), and the rest as slaves (subscriber). ._  
+The contract between the publisher and the subscriber is the type ```EntityEvent```, using the entity type name (```Type.Name```, and not ```Type.FullName```), when routing the event. The subscriber doesn't have any knowledge about the event being fired, and shouldn't. By convention, the relationship is loosely coupled.  
 
 ##### Sample Implementation
 ```csharp
