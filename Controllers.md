@@ -176,7 +176,7 @@ Nano has a custom contract serializer implementation.
 
 The serializer derives from the regular implementation, but removes empty lists and system properties, related to soft-deletion and lazy-loading for instance. The serializer applies to deserializing incoming requests, though this process does nothing out of the ordinary. It also applies when serializing models into response content.  
 
-The below snippet shows the ```JsonSerializerSettings``` used.  
+##### JsonSerializerSettings
 ```csharp
 var settings = new JsonSerializerSettings
 {
