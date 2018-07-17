@@ -172,12 +172,11 @@ Working with web interfaces, use the controllers with Content-Type = "text/html"
 ***
 
 ### Serialization / Deserialization
-When passing requests with entities as json body, they are deserialized, but remain disconnected from the data context. That means passing a nested navigational reference, always result in that entity being created, and set as foreign-key reference on it's parent. Setting the foreign-key, simply requires setting the shadow property of the reference, ```{PropertyName}Id```. It's recommended to use the controller actions atomically (if possible).  
+Nano has a custom contract serializer implementation.  
 
-When a response is returned to the caller, no nested references is serialized. Instead, the same shadow property is set and serialized.
+The serializer derives from the regular implementation, but removes empty lists and system properties, related to soft-deletion and lazy-loading for instance. The serializer applies to deserializing incoming requests, though this process does nothing out of the ordinary. It also applies when serializing models into response content.  
 
-Use shadow properties to pass references for models being sent  to controllers as json. 
-
+The below snippet shows the ```JsonSerializerSettings``` used.  
 ```csharp
 var settings = new JsonSerializerSettings
 {
