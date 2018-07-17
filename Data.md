@@ -39,6 +39,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "BatchSize": "25",
   "BulkBatchSize": "500",
   "BulkBatchDelay": "1000",
+  "QueryIncludeDepth": "4",
   "UseAudit": true,
   "UseMemoryCache": true,
   "UseLazyLoading": true,
