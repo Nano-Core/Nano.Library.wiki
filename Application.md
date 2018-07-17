@@ -5,8 +5,6 @@
 * [Build and Run](#build-and-run)
 * [Injected Services](#injected-services)
 
-**_NOTE: Update content for Console vs Web_**
-
 *** 
 
 ### Summary
