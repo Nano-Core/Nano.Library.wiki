@@ -50,6 +50,8 @@ Coming...
 *** 
 
 ### Injected Services
-Coming...
+When building the ```ConsoleHost```, dependencies related to hosting is configured and initialized. This evolves around defining the process and environment in which the application is executing in.  
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
