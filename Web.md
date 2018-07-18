@@ -6,7 +6,8 @@
 *** 
 
 ### Summary
-Coming...
+The ```WebApplication``` derives from ```DefaultApplication```.  
+As the names states, the implementation is for web based applications.  
 
 *** 
 
