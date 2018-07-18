@@ -1,6 +1,19 @@
+### Table of Contents
+* [Summary](#summary)
+* [Configuration](#configuration)
+* [Injected Services](#injected-services)
+
+*** 
+
+### Summary
 Coming...
 
+*** 
 
+### Configuration
+Coming...
+
+*** 
 
 ### Injected Services
 When building the ```WebHost```, dependencies related to hosting is configured and initialized. This evolves around defining the hosting process, registering urls, managing environments, and so on.  
