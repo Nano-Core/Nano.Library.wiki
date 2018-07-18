@@ -9,6 +9,25 @@
 The ```WebApplication``` derives from ```DefaultApplication```.  
 As the names states, the implementation is for web based applications.  
 
+##### Sample implementation
+```csharp
+public class Program
+{
+    public static void Main()
+    {
+        WebApplication
+            .ConfigureApp()
+            .ConfigureServices(x =>
+            {
+                // Additional dependencies...
+            })
+            .Build()
+            .Run();
+    }
+}
+```
+
+
 *** 
 
 ### Configuration
