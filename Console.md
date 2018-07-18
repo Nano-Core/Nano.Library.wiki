@@ -1,12 +1,15 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
+* [Console Host Builder](#console-host-builder)
 * [Injected Services](#injected-services)
 
 *** 
 
 ### Summary
-Coming...
+The ```ConsoleApplication``` derives from ```DefaultApplication```. It initializes the required services and into a service collection, and is able to handle and resolve dependencies, similar to a web application. This is explained in details further down.    
+
+Use the ```ConsoleApplication``` when you require to construct a background-worker, cloud function or similar single executing application.  
 
 *** 
 
@@ -20,6 +23,11 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 "Console": {
 }
 ```
+
+*** 
+
+### Console Host Builder
+Coming...  
 
 *** 
 
