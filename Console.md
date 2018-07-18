@@ -11,6 +11,8 @@ The ```ConsoleApplication``` derives from ```DefaultApplication```. It initializ
 
 Use the ```ConsoleApplication``` when you require to construct a background-worker, cloud function or similar single executing application.  
 
+**NOTE: This feature is currently experimental.**  
+
 *** 
 
 ### Configuration
