@@ -34,18 +34,18 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 
 ##### App Section
 ```json
-  "App": {
-    "Name": "Application",
-    "Description": null,
-    "Version": "1.0.0",
-    "TermsOfService": null,
-    "Cultures": {
-      "Default": "en-US",
-      "Supported": [
-        "en-US"
-      ]
-    }
+"App": {
+  "Name": "Application",
+  "Description": null,
+  "Version": "1.0.0",
+  "TermsOfService": null,
+  "Cultures": {
+    "Default": "en-US",
+    "Supported": [
+      "en-US"
+    ]
   }
+}
 ```
 
 *** 
