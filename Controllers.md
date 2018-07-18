@@ -121,6 +121,8 @@ When deriving a controller implementation from ```BaseController```, model valid
 
 Other than that, then validation isn't any different from normal.  
 
+See the official Microsoft documentation here: [Model Validation Documentation](https://docs.microsoft.com/en-us/aspnet/core/mvc/models/validation?view=aspnetcore-2.1)  
+
 *** 
 
 ### Error Handling
@@ -162,7 +164,7 @@ During application startup, Nano registers dependencies for enabling api version
 
 Besides that, versioning follows the standard Net Core approach.  
 
-See the official Microsoft documentation here: [Versioning Documentation](https://docs.microsoft.com/en-us/dotnet/core/versions/)
+See the official Microsoft documentation here: [Versioning Documentation](https://docs.microsoft.com/en-us/dotnet/core/versions/)  
 
 ***
 
