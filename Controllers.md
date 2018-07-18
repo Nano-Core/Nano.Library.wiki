@@ -146,7 +146,7 @@ The following culture providers are registered, and in that order.
 2. ```CookieRequestCultureProvider```
 3. ```AcceptLanguageHeaderRequestCultureProvider```
 
-See the official Microsoft documentation about localization here: [Microsoft Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
+See the official Microsoft documentation about localization here: [Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
 
 ***
 
@@ -161,6 +161,8 @@ The documentation is based on [Swashbuckle.AspNetCore](https://github.com/domain
 During application startup, Nano registers dependencies for enabling api versioning. Obviously, since most controller actions will be inherited from one or more of the base controller implementations, versioning has to be annotated in derived controller classes. Additionally, versioned action methods must be overridden in the derived controller, as the versioning would otherwise apply to all derived controller implementations.  
 
 Besides that, versioning follows the standard Net Core approach.  
+
+See the official Microsoft documentation here: [Versioning Documentation](https://docs.microsoft.com/en-us/dotnet/core/versions/)
 
 ***
 
