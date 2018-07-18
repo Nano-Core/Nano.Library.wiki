@@ -146,8 +146,7 @@ The following culture providers are registered, and in that order.
 2. ```CookieRequestCultureProvider```
 3. ```AcceptLanguageHeaderRequestCultureProvider```
 
-See the official Microsoft documentation about localization here:
-* [Microsoft Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
+See the official Microsoft documentation about localization here: [Microsoft Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
 
 ***
 
