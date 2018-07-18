@@ -21,4 +21,4 @@
 #### Appendix
 * **[[App Settings]]**
 * **[[Supported Providers]]**
-* [[Injected Dependencies]]
+* **[[Injected Dependencies]]**
