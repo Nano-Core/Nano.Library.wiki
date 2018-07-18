@@ -5,7 +5,7 @@
 * [[Extension Samples]]
 #### The Library
 * **[[Application]]**
-  * **[[Console]]**
+  * [[Console]]
   * **[[Web]]**
 * **[[Security]]**
 * **[[Configuration]]**
