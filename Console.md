@@ -11,6 +11,24 @@ The ```ConsoleApplication``` derives from ```DefaultApplication```. It initializ
 
 Use the ```ConsoleApplication``` when you require to construct a background-worker, cloud function or similar single executing application.  
 
+##### Sample implementation
+```csharp
+public class Program
+{
+    public static void Main()
+    {
+        ConsoleApplication
+            .ConfigureApp()
+            .ConfigureServices(x =>
+            {
+                // Additional dependencies...
+            })
+            .Build()
+            .Run();
+    }
+}
+```
+
 *** 
 
 ### Configuration
