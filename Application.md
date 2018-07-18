@@ -35,32 +35,18 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 
 ##### App Section
 ```json
-"App": {
-  "Name": "Application",
-  "Description": null,
-  "Version": "1.0.0",
-  "TermsOfService": null,
-  "Contact": {
-    "Name": null,
-    "Email": null,
-    "Url": null
-  },
-  "License": {
-    "Name": null,
-    "Url": null
-  },
-  "Hosting": {
-    "Root": "api",
-    "Ports": [
-    ]
-  },
-  "Cultures": {
-    "Default": "en-US",
-    "Supported": [
-      "en-US"
-    ]
+  "App": {
+    "Name": "Application",
+    "Description": null,
+    "Version": "1.0.0",
+    "TermsOfService": null,
+    "Cultures": {
+      "Default": "en-US",
+      "Supported": [
+        "en-US"
+      ]
+    }
   }
-}
 ```
 
 *** 
