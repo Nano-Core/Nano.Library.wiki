@@ -22,18 +22,17 @@ Nano includes a few base controller classes, providing derived functionality for
 
 Additionally, Nano includes a home (default) controller, a controller for read-only access to audit data and a controller for authentication.  
 
-#### Home
-The home controller contains three actions.  
+The **Home** controller contains three actions.  
 * An ```index``` action, just returning a ```200 OK``` response.  
 * An ```error``` action, accepting an ```Error``` model.  
 * A ```language``` action, setting the passed language in a cookie, for use with localization.  
 
-#### Auth
+The **Auth** controller also contains three actions.  
 * A ```logon``` action, expected a ```username``` ```password```, and authenticating the user.  
 * A ```logoff``` action, ending the users session.
+* A ```forbidden``` action, used for unauthenticated access (access denied).
 
-#### Audit
-* All read-only actions
+The **Audit** controller contains all the read-only actions (see later).  
 
 ***
 
