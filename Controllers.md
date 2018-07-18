@@ -7,6 +7,7 @@
 * [Authorization](#authorization)
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
+* [Localization](#localization)
 * [Documentation](#documentation)
 * [Api Versioning](#api-versioning)
 * [Custom Headers](#custom-headers)
@@ -134,6 +135,19 @@ public class Error
 }
 ``` 
 When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
+
+***
+
+### Localization
+Nano supports the built in methods for specifying the language when invoking requests.  
+
+The following culture providers are registered, and in that order.  
+1. ```QueryStringRequestCultureProvider```
+2. ```CookieRequestCultureProvider```
+3. ```AcceptLanguageHeaderRequestCultureProvider```
+
+See the official Microsoft documentation about localization here:
+* [Microsoft Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
 
 ***
 
