@@ -133,6 +133,8 @@ Annotating a property with the ```IncludeAttribte```, instructs the repository l
 
 The maximum query (join) depth for a model having properties decorated with ```IncludeAttribte```, can be set in the data options of the configuration, ```QueryIncludeDepth```.  
 
+Last, be aware that navigations, are only included when using the details action, querying by key, and where only a single result is returned. Actions that returns collections of results, will not make use of the ```IncludeAttribte``` annotations.  
+
 ***
 
 ### Eventing Annotations
