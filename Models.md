@@ -129,7 +129,7 @@ public class MyEntity : DefaultEntity
 *** 
 
 ### Include Annotations
-Annotating a property with the ```IncludeAttribte```, instructs the repository layer to fetch additional data when querying the entity. It works similar to the ```IQueryable.Include(...)``` extension, but allows for design-time definition. The property must be a type of ```IEntity``` (or a collection of ```IEntity```), otherwise the annotation is ignored.   
+Annotating a property with the ```IncludeAttribte```, instructs the repository layer to fetch additional data when querying the entity. It works similar to the ```IQueryable.Include(...)``` extension, but allows for design-time definition. The property must be a class and have a navigation relations, otherwise the annotation is ignored.   
 
 The maximum query (join) depth for a model having properties decorated with ```IncludeAttribte```, can be set in the data options of the configuration, ```QueryIncludeDepth```.  
 
