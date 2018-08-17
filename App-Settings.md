@@ -109,6 +109,7 @@ Default values listed.
   "BatchSize": "25",
   "BulkBatchSize": "500",
   "BulkBatchDelay": "1000",
+  "QueryRetryCount": "0",
   "QueryIncludeDepth": "4",
   "UseAudit": true,
   "UseMemoryCache": true,
@@ -116,6 +117,7 @@ Default values listed.
   "UseCreateDatabase": true,
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true, 
+  "UseSensitiveDataLogging": false,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
@@ -127,6 +129,9 @@ The number of rows executed in each batch of a bulk operation.
 
 **```BulkBatchDelay```**  
 The delay in milliseconds between batches of a bulk operation.  
+
+**```QueryRetryCount```**  
+The number of retries a query will perform, on timeouts errors and similar system faults.  
 
 **```QueryIncludeDepth```**  
 The maximum depth for nested property includes when querying.  
@@ -149,6 +154,9 @@ Enables or disables the migration of the database on startup.
 **```UseSoftDeletetion```**  
 Enables or disables soft deletion.  
 When invoking methods for deleting entities, instead of actually remove the data, the entity is marked as inactive (```IsActive = false```).  
+
+**```UseSensitiveDataLogging```**  
+Enables or disables logging of sensitive data. Typically this would be enabled for development (local) environments.  
 
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
