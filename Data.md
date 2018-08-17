@@ -39,6 +39,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "BatchSize": "25",
   "BulkBatchSize": "500",
   "BulkBatchDelay": "1000",
+  "QueryRetryCount": 0,
   "QueryIncludeDepth": "4",
   "UseAudit": true,
   "UseMemoryCache": true,
@@ -46,6 +47,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseCreateDatabase": false,
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true,
+  "UseSensitiveDataLogging": false,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
