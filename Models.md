@@ -203,6 +203,6 @@ When implementing the interface ```IEntityDeletableSoft```, or when deriving a m
 When dealing with soft deleted entities, together with unique indexes, a conflict can arise having one or more deleted entities with duplicate unique values. Nano automatically adjusts unique indexes, appending the ```IsDeleted``` property. This is with the exception of the property defined as primary key.
 
 ##### Cascade Delete
-As, when using regular delete, soft-deleting entities behave much in the same fashion, when it comes to cascade delete of related entities. When an entity is removed, Nano automatically flags related entities as deleted as well, keeping the integrity of the data store.  
+Opposite of using regular delete, soft-deleting entities doesn't support cascading deletes.
 
 ***
