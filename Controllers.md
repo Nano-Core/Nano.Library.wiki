@@ -211,10 +211,11 @@ The serializer derives from the regular implementation, but removes empty lists 
 ```csharp
 var settings = new JsonSerializerSettings
 {
-    NullValueHandling = NullValueHandling.Ignore,
-    ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
-    PreserveReferencesHandling = PreserveReferencesHandling.None,
-    ContractResolver = new EntityContractResolver()
+    Culture = CultureInfo.CurrentCulture;
+    NullValueHandling = NullValueHandling.Ignore;
+    ReferenceLoopHandling = ReferenceLoopHandling.Ignore;
+    PreserveReferencesHandling = PreserveReferencesHandling.None;
+    ContractResolver = new EntityContractResolver();
 };
 ```
 
