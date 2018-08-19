@@ -1,7 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
-* [Console Host](#console-host-builder)
 * [Injected Services](#injected-services)
 
 *** 
@@ -41,13 +40,6 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 "Console": {
 }
 ```
-
-*** 
-
-### Console Host
-The ```ConsoleHost``` is a mirrored implementation of ```WebHost```, and is responsible for managing registered dependencies and initializes required services during application startup. Similar to the ```WebHostBuilder``` implementation, Nano has a ```ConsoleHostBuilder```, that is used to build the ```ConsoleHost```.  
-
-The ```ConsoleHostBuilder``` may be used in the same fluent way, as the ```WebHostBuilder```.  
 
 *** 
 
