@@ -2,7 +2,6 @@
 * **[[Home]]**
 * **[[Highlights]]**
 * [[Quick Guide]]
-* [[Extension Samples]]
 #### The Library
 * **[[Application]]**
   * **[[Console]]**
