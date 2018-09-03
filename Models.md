@@ -74,6 +74,8 @@ Nano uses the [DynamicExpression](https://github.com/vivet/DynamicExpression) li
 
 Query criteria defines a contract for a model. It's used when invoking the ```Query(...)``` method of the controller of the model. Adding properties to the contract and overridding the method ```GetExpression<TEntity>()```, mapping the contract properties to the actual entity, will at runtime dynamically build the ```Expression<T>``` used in Linq queries by Entity Framework (or for that matter any Linq provider).  
 
+Obviously, since query criteria is only used by controller actions, there is no need for them when building console applications.  
+
 #### Query
 The base query class contains pagination (number, count) and ordering (by, direction) properties. Naturally, these are used by controller actions and data queries to control the number of returned results as well as the order of which they are sorted.  
 
