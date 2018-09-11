@@ -4,6 +4,7 @@
 * [Object Model](#object-model)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
+* [Security Manager](#security-manager)
 
 *** 
 
@@ -110,5 +111,10 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 
 #### Policies
 Coming...
+
+*** 
+
+### Security Manager
+The security manager, contains easy access to the underlying Identity implementation. For web applications, the security manager is invoked when using the different ```AuthController``` actions. For console applications, it's used upon start-up and shutdown of the application process.  
 
 *** 
