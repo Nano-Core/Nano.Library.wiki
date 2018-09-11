@@ -19,6 +19,9 @@ The ```BaseService<TContext>``` implementation contains various methods for gett
 The methods definitions of ```IService```, has different generic type constraints, depending on the operation. For instance ```AddAsync<TEntity>```, is constrained to models implementing ```IEntityCreatable```.  
 
 #### Get Operations
+Gets the raw entity set, for advanced query operations.
+```DbSet<TEntity> GetEntitySet<TEntity>()```
+
 Finds the entity with the provided unique key.  
 ```IEntity GetAsync<IEntity>(key)```
 
