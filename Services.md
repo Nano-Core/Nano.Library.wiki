@@ -27,6 +27,8 @@ Type | Method | Description
 --------------|-------------|-------------
 Get | ```IEntity GetAsync<IEntity>(key)``` | Finds the entity with the provided unique key.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
+Get | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
+Get | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
@@ -34,11 +36,13 @@ Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provi
 Add | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
 Update | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
+Update | ```void UpdateManyAsync<TEntity, TCriteria>(criteria, update)```| Updates the entities satisfying the query.
 Update | ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);``` | Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
 Add / Update | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
 Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
 Delete | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
 Delete | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
+Delete | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
 
 ***
