@@ -62,7 +62,7 @@ Updates the entities satisfying the provided selectExpr, and updates all entitie
 
 #### Delete Operations
 Deletes the provided entity.  
-```IEntityDeletableDeleteAsync<IEntityDeletable>(entity);```  
+```void DeletableDeleteAsync<IEntityDeletable>(entity);```  
 
 Deletes the provided array of entities.  
 ```void DeleteManyAsync<IEntityDeletable>(entities);```  
