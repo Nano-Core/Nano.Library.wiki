@@ -27,12 +27,8 @@ Finds all entities with a key in the provided keys array.
 
 Finds all entities satisfying the expression.  
 ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);```  
-
-Finds all entities satisfying the criteria, pagination and ordering of the query criteria.  
-```IEnumerable<IEntity> GetManyAsync<IEntity, IQueryCriteria>(queryCriteria);```  
-
-Finds all entities satisfying the pagination and ordering of the query.  
-```IEnumerable<IEntity> GetAllAsync<IEntity>(query);```  
+```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);```  
+```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);```  
 
 #### Add Operations
 Adds the provided entity.  
@@ -55,9 +51,6 @@ Updates the provided entity.
 Updates the provided array of entities.  
 ```void UpdateManyAsync<IEntityUpdatable>(entities);```  
 
-Updates the entities satisfying the provided criteria, and updates all entities with the property values of the provided update entity.  
-```void UpdateManyAsync<IEntityUpdatable>(criteria, update);```  
-
 Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
 ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);```  
 
@@ -67,9 +60,6 @@ Deletes the provided entity.
 
 Deletes the provided array of entities.  
 ```void DeleteManyAsync<IEntityDeletable>(entities);```  
-
-Deletes all the entities satisfying the provided criteria.  
-```void DeleteManyAsync<IEntityDeletable>(criteria);```  
 
 Deletes all the entities satisfying the provided expression.  
 ```void DeleteManyAsync<IEntityDeletable>(expression);```  
