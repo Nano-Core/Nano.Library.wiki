@@ -115,6 +115,8 @@ Coming...
 *** 
 
 ### Security Manager
-The security manager, contains easy access to the underlying Identity implementation. For web applications, the security manager is invoked when using the different ```AuthController``` actions. For console applications, it's used upon start-up and shutdown of the application process.  
+The ```SecurityManager```, contains easy access to the underlying Identity implementation. For web applications, the ```SecurityManager``` is invoked when using the different ```AuthController``` actions. For console applications, it's used upon start-up and shutdown of the application process.  
+
+None of the public visible methods of the ```SecurityManager``` implementation, needs to be invoked manually.  
 
 *** 
