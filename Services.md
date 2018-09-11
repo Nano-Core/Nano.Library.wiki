@@ -23,51 +23,22 @@ The ```IService``` also contains a property, to access the underlying ```DbSet``
 
 Use it for advanced operations not directly supported by the service implementation.  
 
-#### Get Operations
-
-Finds the entity with the provided unique key.  
-```IEntity GetAsync<IEntity>(key)```
-
-Finds all entities with a key in the provided keys array.  
-```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);```  
-
-Finds all entities satisfying the expression.  
-```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);```  
-```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);```  
-```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);```  
-
-#### Add Operations
-Adds the provided entity.  
-```EntityCreatable AddAsync<IEntityCreatable>(entity);```  
-
-Adds the provided array of entities.  
-```void AddManyAsync<IEntityCreatable>(entities);```  
-
-#### Add or Update Operations
-Adds or updates the provided entity.  
-```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);```  
-
-Adds or updates the provided array of entities.  
-```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);```  
-
-#### Update Operations
-Updates the provided entity.  
-```IEntityUpdatable Update<IEntityUpdatable>(entity);```  
-
-Updates the provided array of entities.  
-```void UpdateManyAsync<IEntityUpdatable>(entities);```  
-
-Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.  
-```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);```  
-
-#### Delete Operations
-Deletes the provided entity.  
-```void DeletableDeleteAsync<IEntityDeletable>(entity);```  
-
-Deletes the provided array of entities.  
-```void DeleteManyAsync<IEntityDeletable>(entities);```  
-
-Deletes all the entities satisfying the provided expression.  
-```void DeleteManyAsync<IEntityDeletable>(expression);```  
+Type | Method | Description
+--------------|-------------|-------------
+Get | ```IEntity GetAsync<IEntity>(key)``` | Finds the entity with the provided unique key.
+Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
+Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
+Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
+Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
+Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
+Add | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
+Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
+Update | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
+Update | ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);``` | Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.
+Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
+Add / Update | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
+Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
+Delete | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
+Delete | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
 
 ***
