@@ -37,7 +37,6 @@ Add | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided a
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
 Update | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
 Update | ```void UpdateManyAsync<TEntity, TCriteria>(criteria, update)```| Updates the entities satisfying the query.
-Update | ```void UpdateManyAsync<IEntityUpdatable>(selectExpr, updateExpr);``` | Updates the entities satisfying the provided selectExpr, and updates all entities with the property values of the provided updateExpr.
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
 Add / Update | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
 Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
