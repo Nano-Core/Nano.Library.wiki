@@ -5,23 +5,23 @@
 *** 
 
 ### Summary
-Services represents data repositories within an application.  
+Repositories represents data repositories within an application.  
 
-The ```IService``` interface contains methods for getting, querying, adding, updating and deleting models in the application. The ```BaseService<TContext>``` implements the interface, and ensures data is stored and retrieved through the data context defined by the generic class parameter and injected into the constructor when resolved at runtime.  
+The ```IRepository``` interface contains methods for getting, querying, adding, updating and deleting models in the application. The ```BaseRepository<TContext>``` implements the interface, and ensures data is stored and retrieved through the data context defined by the generic class parameter and injected into the constructor when resolved at runtime.  
 
-The ```DefaultService``` derives from ```BaseService<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
+The ```RepositoryService``` derives from ```BaseRepository<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
 
 The services follow the ```UnitOfWork``` pattern.  
 
 ### Operations
-The ```BaseService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
+The ```RepositoryService<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
 
-The methods definitions of ```IService```, has different generic type constraints, depending on the operation. For instance ```AddAsync<TEntity>```, is constrained to models implementing ```IEntityCreatable```.  
+The methods definitions of ```IRepository```, has different generic type constraints, depending on the operation. For instance ```AddAsync<TEntity>```, is constrained to models implementing ```IEntityCreatable```.  
 
-The ```IService``` also contains a property, to access the underlying ```DbSet``` of an entity, 
+The ```IRepository``` also contains a property, to access the underlying ```DbSet``` of an entity, 
 * ```DbSet<TEntity> GetEntitySet<TEntity>()```   
 
-Use it for advanced operations not directly supported by the service implementation.  
+Use it for advanced operations not directly supported by the repository implementation.  
 
 Type | Method | Description
 --------------|-------------|-------------
