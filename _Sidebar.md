@@ -13,7 +13,7 @@
   * **[[Logging]]**
   * **[[Eventing]]**
 * **[[Models]]**
-* **[[Services]]**
+* **[[Repositories]]**
 * **[[Controllers]]**
 * **[[Views]]**
 * **[[Testing]]**
