@@ -37,13 +37,13 @@ The **Audit** controller contains all the read-only actions (see later).
 ***
 
 ### Object Model
-The ```BaseController<TService, TEntity, TIdentity, TCriteria>``` abstract class implementation, is as shown defined by four generic type parameters. 
-* ```TService```, defines the underlying implementation of the ```IService``` interface. 
+The ```BaseController<TRepository, TEntity, TIdentity, TCriteria>``` abstract class implementation, is as shown defined by four generic type parameters. 
+* ```TRepository```, defines the underlying implementation of the ```IRepository``` interface. 
 * ```TEntity```, defines the entity of the controller.
 * ```TIdentity```, defines the identity type used by the entity related to finding entity by a unique identifier.
 * ```TCriteria```, defines the query criteria implementation related to querying the entity.  
 
-Normally, there is no reason to derive implementations directly from the ```BaseController<TService, TEntity, TIdentity, TCriteria>```. Deriving from the ```DefaultController<MyEntity, MyQueryCriteria>```is equivalent to ```BaseController<DefaultService, TEntity, Guid, TCriteria>```, where as shown, the ```TService``` parameter is defined as ```DefaultService```, and ```TIdentity```is of type ```System.Guid```. 
+Normally, there is no reason to derive implementations directly from the ```BaseController<TRepository, TEntity, TIdentity, TCriteria>```. Deriving from the ```DefaultController<MyEntity, MyQueryCriteria>```is equivalent to ```BaseController<DefaultRepository, TEntity, Guid, TCriteria>```, where as shown, the ```TRepository``` parameter is defined as ```DefaultRepository```, and ```TIdentity```is of type ```System.Guid```. 
 
 In situations where only read-only actions is permitted on the model associated with a controller, Nano has the ```DefaultControllerReadOnly``` to support that. When deriving from that, only query actions are inherited.  
 
@@ -54,17 +54,17 @@ In situations where only read-only actions is permitted on the model associated 
 ```csharp 
 using Microsoft.Extensions.Logging;
 using Nano.Eventing.Interfaces;
-using Nano.Services.Interfaces;
+using Nano.Repositories.Interfaces;
 using Nano.Web.Controllers;
-using Org.Service.Models;
-using Org.Service.Models.Criterias;
+using Org.Models;
+using Org.Models.Criterias;
 
 namespace Org.Service.Controllers
 {
     public class MyController : DefaultController<MyEntity, MyQueryCriteria>
     {
-        public MyController(ILogger logger, IService service, IEventing eventing)
-            : base(logger, service, eventing)
+        public MyController(ILogger logger, IRepository repository, IEventing eventing)
+            : base(logger, repository, eventing)
         { }
     }
 }
@@ -104,7 +104,7 @@ Routing requests to controller actions, is done using the default convention, as
 ### Injected Dependencies
 Nano controllers has three dependencies injected into the constructor, all of which is registered when building the application. Derived controller implementations can add further injections as needed.  
 * ```ILogger```, is the interface for logging in the controller. 
-* ```IService```, is the interface for get, add, update, delete and query data in the controller.
+* ```IRepository```, is the interface for get, add, update, delete and query data in the controller.
 * ```IEventing```, is the interface for publishing events in the controller.
 
 *** 
