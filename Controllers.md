@@ -141,9 +141,10 @@ Error handling for json and xml content types, results in a Error response. The 
 ```csharp
 public class Error
 {
-    public virtual string Summary { get; set; }
-    public virtual string[] Exceptions { get; set; }
-    public virtual int StatusCode { get; set; }
+    public virtual string Summary { get; set; } // Summary of the error.
+    public virtual string[] Exceptions { get; set; } // Array of exceptions.
+    public virtual int StatusCode { get; set; } // The http status code.
+    public virtual long TranslationCode { get; set; } // The code to reference translation (optional, custom).
 }
 ``` 
 When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
