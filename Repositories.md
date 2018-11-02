@@ -25,7 +25,7 @@ Use it for advanced operations not directly supported by the repository implemen
 
 Type | Method | Description
 --------------|-------------|-------------
-Get | ```IEntity GetAsync<IEntity>(key)``` | Finds the entity with the provided unique key.
+Get | ```IEntity GetAsync<IEntity, TIdentity>(key)``` | Finds the entity with the provided unique key. Overloads exists for int, long, string and Guid (to avoid specify the ```TIdentity``` type parameter.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
 Get | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
 Get | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
@@ -44,5 +44,8 @@ Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes th
 Delete | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
 Delete | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
 Delete | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
+Count | ```void CountAsync<TEntity>(expression)```| Gets the count of elements satisfying the provided expression.
+Sum | ```void SumAsync<TEntity>(whereExpr, sumExpr)```| Gets the sum of a property, of elements satisfying the provided expression.
+Average | ```void AverageAsync<TEntity>(whereExpr, sumExpr)```| Gets the average of a property, of elements satisfying the provided expression.
 
 ***
