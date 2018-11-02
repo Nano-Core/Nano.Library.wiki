@@ -25,7 +25,7 @@ Use it for advanced operations not directly supported by the repository implemen
 
 Type | Method | Description
 --------------|-------------|-------------
-Get | ```IEntity GetAsync<IEntity, TIdentity>(key)``` | Finds the entity with the provided unique key. Overloads exists for int, long, string and Guid (to avoid specify the ```TIdentity``` type parameter.
+Get | ```IEntity GetAsync<IEntity, TIdentity>(key)``` | Finds the entity with the provided unique key. Overloads exists for ```int```, ```long```, ```string``` and ```Guid``` (to avoid specify the ```TIdentity``` type parameter.
 Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
 Get | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
 Get | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
