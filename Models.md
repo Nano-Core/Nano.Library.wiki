@@ -58,7 +58,6 @@ using Nano.Models;
 using Nano.Models.Interfaces;
 
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
-    where TEntity : DefaultEntity, IEntityIdentity<Guid>
 {
     public override void Map(EntityTypeBuilder<MyEntity> builder)
     {
@@ -85,7 +84,6 @@ using Nano.Models;
 using Nano.Models.Interfaces;
 
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
-    where TEntity : DefaultEntity, IEntityIdentity<Guid>
 {
     public override void Map(EntityTypeBuilder<MyEntity> builder)
     {
