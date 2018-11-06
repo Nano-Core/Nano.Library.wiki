@@ -2,6 +2,7 @@
 * [Summary](#summary)
 * [Object Model](#object-model)
 * [Data Mappings](#data-mappings)
+* [Triggers](#triggers)
 * [Query Criteria](#query-criteria)
 * [Import Annotations](#import-annotations)
 * [Include Annotations](#include-annotations)
@@ -63,10 +64,46 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
     {
         base.Map(builder);
 
-        // EF Mapping code.
+        // Entity Framework mapping code.
     }
 }
 ```
+
+***
+
+### Triggers
+Nano supports mapping triggers for the models. 
+Note, these triggers are executed on code-level, as part of saving changes to the context of Entity Framework, and not to be confused with database triggers. The implementation is based on the [EntityFramework.Triggers](https://github.com/NickStrupat/EntityFramework.Triggers) library, recommended by Microsoft.  
+
+The triggers are defined as part of the mapping implementation, and may be associated with either insert, update and delete. Furthermore, the action can be invoked either before or after the triggering action.  
+
+##### Sample Implementation
+```csharp
+using System;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+using Nano.Models;
+using Nano.Models.Interfaces;
+
+public class MyEntityMapping : DefaultEntityMapping<MyEntity>
+    where TEntity : DefaultEntity, IEntityIdentity<Guid>
+{
+    public override void Map(EntityTypeBuilder<MyEntity> builder)
+    {
+        base.Map(builder);
+        
+        builder
+            .OnUpdated(entry =>
+            {
+                var dbContext = entry.Context;
+                var entity = entry.Entity;
+
+                // action implementation.
+            });
+    }
+}
+```
+
+For more details about triggers and how to use them, consult the docucmenation of [EntityFramework.Triggers](https://github.com/NickStrupat/EntityFramework.Triggers).  
 
 ***
 ### Query Criteria
