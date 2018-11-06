@@ -103,6 +103,14 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 }
 ```
 
+Nano supports the following triggers.  
+* On Inserted
+* On Inserting
+* On Updated
+* On Updating
+* On Deleted
+* On Deleting
+
 For more details about triggers and how to use them, consult the docucmenation of [EntityFramework.Triggers](https://github.com/NickStrupat/EntityFramework.Triggers).  
 
 ***
