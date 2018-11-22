@@ -224,24 +224,54 @@ When serializing responses, if lazy-loading entities is enabled in data configur
 ***
 
 ### Api-Client (Generic)
-Nano contains a generic facade implementation for accessing controller endpoints.  
- 
-The abstract ```BaseApi``` implementation requires an ```ApiConnect``` passed to it's constructor when initializing. Deriving an implementation, passing the correct api connection properties to the base constructor, allows the concrete api to have a parameterless constructor and be injected into constructors of dependent classes.  
+Nano provides a generic api-client implementation, that can be used by other services to seamlessly connect and communicate with your micro-service. The implementation consists of an abstract ```BaseApi``` class implementation, from which the concrete and specific implementation of the micro-service can be derived. The base class provides methods for accessing all controllers and actions, using generic methods and conventions.  
 
-All derived implementations of ```BaseApi``` will automatically be registered in the service collection, and available for dependency injection.  
+The constructor of the ```BaseApi``` implementation, requires an instance of ```ApiOptions```. The implementation of ```ApiOptions``` can is shown below.  
 
-Basic methods for finding, querying, adding, deleting and updating are inherited.  
+```csharp
+public class ApiOptions
+{
+    public virtual string Host { get; set; } = "localhost";
+    public virtual string Root { get; set; } = "api";
+    public virtual int Port { get; set; } = 80;
+    public virtual bool UseSsl { get; set; } = false;
+    public virtual Login Login { get; set; }
+}
+```
+When deriving from a concrete implementation from ```BaseApi```, it's automatically registered during startup as dependency and may be injected throughout the application. The ```ApiOptions```, get resolved automatically as well, reading the values from ```appsettings.json```. For each api create a sections, named identical to the concrete class implementation of ```BaseApi```.
 
 ##### Sample Implementation
 ```csharp 
-public class MyApi : BaseApi 
-{ 
-     public MyApi() : base(MyApi.Connect) 
-     {   
-     
-     } 
-} 
+using Nano.Web.Api;
+
+namespace Api.Messaging.Models.Api
+{
+    public class MyApi : BaseApi
+    {
+        public MyApi(ApiOptions options)
+            : base(options)
+        {
+
+        }
+    }
+}
 ``` 
+##### Sample Configuration
+```json
+"myApi": {
+  "Host": "localhost",
+  "Root": "api",
+  "Port": 80,
+  "UseSsl": false,
+  "Login": {
+    "Username": "myUsername",
+    "Password": "myPassword"
+}
+```
+  
+Methods are available for all nano controller actions, such as finding, querying, adding, deleting and updating. Additionally, the api-client contains a custom action implementation, where both controller and action can be set at execution-time.  
+
+Authentication happens under-the-hood, using the login credentials supplied in the configuration.  
 
 ##### Conventions
 ```Nano.Api``` supports resolving ```ApiConnect``` by convention, eliminating the need to build concrete derived implementations of ```BaseApi``` for all controllers of a micro-service.
