@@ -265,8 +265,6 @@ Authentication happens under-the-hood, using the login credentials supplied in t
 When Nano is building the url to invoke, the base part is made up from the properties on ```ApiOptions```, like this.
 * http({UseSsl})://{Host}:{Port}/{Root}/  
 
-The controller part, relates to the generic entity type, specified as generic type parameter, when invoking one of the api-client methods. The pluralized name of the entity is used for the name of the controller. Thus, having an model named ```User```, the corresponding controller should be named ```UsersController```.  
-
-**NOTE: When nano pluralizes model names, simply and 's' is applied.**  
+The controller part, relates to the generic entity type, specified as generic type parameter, when invoking one of the api-client methods. The pluralized name of the entity is used for the name of the controller. Thus, having an model named ```User```, the corresponding controller should be named ```UsersController```. Be aware, that when Nano pluralizes the name of the entity, just and 's' is appended to the name. So in order to use the api-client properly, always name your controllers like: ```{EntityTypeName}s```.
 
 ***
