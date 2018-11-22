@@ -262,6 +262,12 @@ Methods are available for all nano controller actions, such as finding, querying
 Authentication happens under-the-hood, using the login credentials supplied in the configuration.  
 
 ##### Conventions
-```Nano.Api``` supports resolving ```ApiConnect``` by convention, eliminating the need to build concrete derived implementations of ```BaseApi``` for all controllers of a micro-service.
+When building the REST url to invoke, the base part of the url is made up from the ```ApiOptions```.
+* http({UseSsl})://{Host}:{Port}/{Root}/  
+
+The controller part, relates to the generic entity type, specified as generic type parameter, when invoking any of the api-client methods. The pluralized name of the entity is used for the name of the controller. Thus, having an model named ```User```, the corresponding controller should be named ```UsersController```.  
+NOTE: When nano pluralizes model names, simply and 's' is applied.  
+
+The action part of the url, is applied by each different method implementation.  
 
 ***
