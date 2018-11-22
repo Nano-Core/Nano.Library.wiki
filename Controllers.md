@@ -13,7 +13,7 @@
 * [Custom Headers](#custom-headers)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Api-Client (Generic)](#generic-api-client)
+* [Api-Client (Generic)](#api-client-generic)
 
 *** 
 
