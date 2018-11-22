@@ -13,7 +13,7 @@
 * [Custom Headers](#custom-headers)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Generic Api-Client](#generic-api-client)
+* [Api-Client (Generic)](#generic-api-client)
 
 *** 
 
@@ -223,7 +223,7 @@ When serializing responses, if lazy-loading entities is enabled in data configur
 
 ***
 
-### Generic Api-Client
+### Api-Client (Generic)
 Nano contains a generic facade implementation for accessing controller endpoints.  
  
 The abstract ```BaseApi``` implementation requires an ```ApiConnect``` passed to it's constructor when initializing. Deriving an implementation, passing the correct api connection properties to the base constructor, allows the concrete api to have a parameterless constructor and be injected into constructors of dependent classes.  
