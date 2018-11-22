@@ -226,19 +226,7 @@ When serializing responses, if lazy-loading entities is enabled in data configur
 ### Api-Client (Generic)
 Nano provides a generic api-client implementation, that can be used by other services to seamlessly connect and communicate with your micro-service. The implementation consists of an abstract ```BaseApi``` class implementation, from which the concrete and specific implementation of the micro-service can be derived. The base class provides methods for accessing all controllers and actions, using generic methods and conventions.  
 
-The constructor of the ```BaseApi``` implementation, requires an instance of ```ApiOptions```. The implementation of ```ApiOptions``` can is shown below.  
-
-```csharp
-public class ApiOptions
-{
-    public virtual string Host { get; set; } = "localhost";
-    public virtual string Root { get; set; } = "api";
-    public virtual int Port { get; set; } = 80;
-    public virtual bool UseSsl { get; set; } = false;
-    public virtual Login Login { get; set; }
-}
-```
-When deriving from a concrete implementation from ```BaseApi```, it's automatically registered during startup as dependency and may be injected throughout the application. The ```ApiOptions```, get resolved automatically as well, reading the values from ```appsettings.json```. For each api create a sections, named identical to the concrete class implementation of ```BaseApi```.
+The constructor of the ```BaseApi``` implementation, requires an instance of ```ApiOptions```. When deriving from a concrete implementation from ```BaseApi```, it's automatically registered during startup as dependency and may be injected throughout the application. The ```ApiOptions```, get resolved automatically as well, reading the values from ```appsettings.json```. For each api create a sections, named identical to the concrete class implementation of ```BaseApi```.
 
 ##### Sample Implementation
 ```csharp 
@@ -258,7 +246,7 @@ namespace Api.Messaging.Models.Api
 ``` 
 ##### Sample Configuration
 ```json
-"myApi": {
+"MyApi": {
   "Host": "localhost",
   "Root": "api",
   "Port": 80,
