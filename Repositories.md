@@ -26,12 +26,13 @@ Use it for advanced operations not directly supported by the repository implemen
 Type | Method | Description
 --------------|-------------|-------------
 Get | ```IEntity GetAsync<IEntity, TIdentity>(key)``` | Finds the entity with the provided unique key. Overloads exists for ```int```, ```long```, ```string``` and ```Guid``` (to avoid specify the ```TIdentity``` type parameter.
-Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
-Get | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
-Get | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
-Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
-Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
-Get | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
+Get First | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds the first entity, matching the expression.
+Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
+Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
+Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
+Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
+Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
+Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
 Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
 Add | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
