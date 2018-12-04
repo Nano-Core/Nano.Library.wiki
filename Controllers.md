@@ -85,6 +85,7 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Details (GET)```, get details about a model.
 * ```Details Many (POST)```, get details about many models.
 * ```Query (GET / POST)```, query for many models (criteria, pagination, ordering).
+* ```Query First (GET / POST)```, query for first model (criteria, pagination, ordering).
 
 ##### Writable Actions
 * ```Create (GET)```, get the html 'create' view.
