@@ -235,7 +235,7 @@ using Nano.Web.Api;
 
 namespace Api.Messaging.Models.Api
 {
-    public class MyApi : BaseApi
+    public class MyApi : DefaultApi
     {
         public MyApi(ApiOptions options)
             : base(options)
