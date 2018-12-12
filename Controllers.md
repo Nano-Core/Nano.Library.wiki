@@ -245,6 +245,8 @@ namespace Api.Messaging.Models.Api
     }
 }
 ``` 
+Note, that it's also possible to derived form the ```BaseApi``` abstract implementation, in cases where a only the custom methods are needed. This is typically the case, when controllers all derive from ```BaseController```, instead of ```DefaultController```.
+
 ##### Sample Configuration
 ```json
 "MyApi": {
