@@ -254,6 +254,7 @@ Note, that it's also possible to derived form the ```BaseApi``` abstract impleme
   "Root": "api",
   "Port": 80,
   "UseSsl": false,
+  "UseExposeErrors": false,
   "Login": {
     "Username": "myUsername",
     "Password": "myPassword"
