@@ -6,6 +6,7 @@
 * [Security Section](#security-section)
 * [Logging Section](#logging-section)
 * [Eventing Section](#eventing-section)
+* [Api Sections](#api-sections)
 
 ***
 
@@ -273,5 +274,40 @@ The connection timeout.
 **```Heartbeat```**  
 The number of seconds between application sending heartbeat to eventing provider.  
 A value of zero means disabled.
+
+***
+
+### Api Sections
+Default values listed.
+```json
+"MyApi": {
+  "Host": "api.my",
+  "Root": "api",
+  "Port": 80,
+  "UseSsl": false,
+  "UseExposeErrors": false,
+  "Login": {
+    "Username": "admin",
+    "Password": "abc12|+d34DadD"
+}
+```
+**```Host```**  
+The url or ipaddress of the api host.  
+
+**```Root```**  
+The root path of api routing. ```http://0.0.0.0/{root}/```.
+
+**```Port```**  
+The port that the api is configured to listen and respond to.  
+
+**```UseSsl```**  
+Whether to use http or https.  
+
+**```UseExposeErrors```**  
+Whether exceptions and error messages should be exposed to the caller.
+
+**```Login```**  
+* **```Username```** The username for login to the api.  
+* **```Password```**  The password for login to the api.
 
 ***
