@@ -59,6 +59,15 @@ Default values listed.
     "Ports": [
     ],
     "UseSsl": false
+    "UseHsts":  false,
+    "UseNoCache": false,
+    "UseXRobotsTag": false,
+    "UseXDownloadOptions": false,
+    "UseRedirectValidation": false,
+    "UseXContentTypeOptions": false,
+    "ReferrerPolicy": "Disabled",
+    "XFrameOptionsPolicy": "Disabled",
+    "XXssProtectionPolicy": "Disabled"
   },
   "Documentation": {
     "Contact": {
@@ -78,6 +87,15 @@ The configurable hosting parameters.
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```UseSsl```** Whether to force https and rewrite http.  
+* **```UseHsts```** .  
+* **```UseNoCache```** No caching enabled, every request / page will be reloaded.  
+* **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
+* **```UseXDownloadOptions```** .  
+* **```UseRedirectValidation```** .  
+* **```UseXContentTypeOptions```** .  
+* **```ReferrerPolicy```** .  
+* **```XFrameOptionsPolicy```** .  
+* **```XXssProtectionPolicy```** .  
 
 **```Documentation```**:  
 * **```Contact```**:  
