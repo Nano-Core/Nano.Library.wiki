@@ -15,7 +15,6 @@
 * **[[Models]]**
 * **[[Repositories]]**
 * **[[Controllers]]**
-* **[[Views]]**
 * **[[Testing]]**
 #### Appendix
 * **[[App Settings]]**
