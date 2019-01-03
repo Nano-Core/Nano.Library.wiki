@@ -281,7 +281,7 @@ A value of zero means disabled.
 Default values listed.
 ```json
 "MyApi": {
-  "Host": "api.my",
+  "Host": "localhost",
   "Root": "api",
   "Port": 80,
   "UseSsl": false,
