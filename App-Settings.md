@@ -108,7 +108,7 @@ The configurable hosting parameters.
 | OriginWhenCrossOrigin	| Referrer-Policy: origin-when-cross-origin |
 | StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
 | UnsafeUrl | Referrer-Policy: unsafe-url |
-* **```XFrameOptionsPolicy```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
+* **```XFrameOptionsPolicy```** Adds ```Referrer-Policy: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
@@ -116,12 +116,20 @@ The configurable hosting parameters.
 | policy="Deny" | X-Frame-Options: Deny | 
 | policy="SameOrigin" | X-Frame-Options: SameOrigin | 
 
+* **```XXssProtectionPolicy```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
+
+| Configuration	| Resulting header | 
+| ------------- | ---------------- | 
+| policy="Disabled" | None |
+| policy="FilterDisabled" | X-XSS-Protection: 0 |
+| policy="FilterEnabled" | X-XSS-Protection: 1 |
+| policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
+
 
 
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 * **```UseXDownloadOptions```** .  
 * **```UseXContentTypeOptions```** .  
-* **```XXssProtectionPolicy```** .  
 
 **```Documentation```**:  
 * **```Contact```**:  
