@@ -125,11 +125,24 @@ The configurable hosting parameters.
 | policy="FilterEnabled" | X-XSS-Protection: 1 |
 | policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
 
+* **```UseXContentTypeOptions```** Adds ```X-Content-Type-Options: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
 
+| Configuration	| Resulting header | 
+| ------------- | ---------------- | 
+| enabled="false" | None |
+| enabled="true" | X-Content-Type-Options: nosniff |
+
+* **```UseXDownloadOptions```** Adds ```X-Content-Type-Options: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
+
+| Configuration	| Resulting header | 
+| ------------- | ---------------- | 
+| enabled="false" | None |
+| enabled="true" | X-Download-Options: noopen |
 
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
-* **```UseXDownloadOptions```** .  
-* **```UseXContentTypeOptions```** .  
+
+
+
 
 **```Documentation```**:  
 * **```Contact```**:  
