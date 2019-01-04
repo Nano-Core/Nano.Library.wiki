@@ -78,7 +78,7 @@ Default values listed.
       "UseNoFollow":  false,
       "UseNoSnippet":  false,
       "UseNoArchive":  false,
-      "UseNoOpenDirectory":  false,
+      "UseNoODP":  false,
       "UseNoTranslate":  false,
       "UseNoImageIndex":  false
     }
@@ -135,17 +135,20 @@ The configurable hosting parameters.
 | policy="FilterEnabled" | X-XSS-Protection: 1 |
 | policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
 
-* **```Hsts```** Adds Hsts header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
-  * **```IsEnabled```** Enables or disables the use of Strict Transport Security.
+* **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
+  * **```IsEnabled```** Enables or disables the use of Hsts.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
   * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
-
-
-* **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
-
-
-
+* **```Robots```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
+  * **```IsEnabled```** Enables or disables the use of x-robots header.
+  * **```UseNoIndex```** Instructs search engines to not index the page.
+  * **```UseNoFollow```** Instructs search engines to not follow links on the page.
+  * **```UseNoSnippet```** Instructs search engines to not display a snippet for the page in search results.
+  * **```UseNoArchive```** Instructs search engines to not offer a cached version of the page in search result.
+  * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
+  * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
+  * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
 
 **```Documentation```**:  
 * **```Contact```**:  
