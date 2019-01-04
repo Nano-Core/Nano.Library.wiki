@@ -99,7 +99,8 @@ Default values listed.
 }
 ```
 **```CompatabilityVersion```**:  
-The mvc compatibility version. Possible values are all values supported by Microsoft. Possible values are:
+The mvc compatibility version. Possible values are all values supported by Microsoft.  
+Possible values are:
   * ```Version_2_0```
   * ```Version_2_1```
   * ```Version_2_2```
