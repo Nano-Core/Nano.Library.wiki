@@ -93,7 +93,9 @@ The configurable hosting parameters.
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
 * **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
 * **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).  
-* **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
+
+
+* **```ReferrerPolicy```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
 | -------------- | ---------------- |
@@ -106,11 +108,19 @@ The configurable hosting parameters.
 | OriginWhenCrossOrigin	| Referrer-Policy: origin-when-cross-origin |
 | StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
 | UnsafeUrl | Referrer-Policy: unsafe-url |
+* **```XFrameOptionsPolicy```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
+
+| Configuration	| Resulting header | 
+| ------------- | ---------------- | 
+| policy="Disabled" | None |  
+| policy="Deny" | X-Frame-Options: Deny | 
+| policy="SameOrigin" | X-Frame-Options: SameOrigin | 
+
+
 
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 * **```UseXDownloadOptions```** .  
 * **```UseXContentTypeOptions```** .  
-* **```XFrameOptionsPolicy```** .  
 * **```XXssProtectionPolicy```** .  
 
 **```Documentation```**:  
