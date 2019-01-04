@@ -86,8 +86,8 @@ Default values listed.
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
-* **```UseSsl```** Whether to force https and rewrite http. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
-* **```UseHsts```** Enables or disables the use of Strict Transport Security.  
+* **```UseSsl```** Whether to force https and rewrite http.    
+* **```UseHsts```** Enables or disables the use of Strict Transport Security. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
   * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
