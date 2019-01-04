@@ -58,8 +58,9 @@ Default values listed.
     "Root": "api",
     "Ports": [
     ],
-    "UseSsl": false,
     "UseNoCache": false,
+    "UseHttpsRequired": false,
+    "UseHttpsRedirect": false,
     "UseXDownloadOptions": false,
     "UseRedirectValidation": false,
     "UseXContentTypeOptions": false,
@@ -100,8 +101,9 @@ Default values listed.
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
-* **```UseSsl```** Whether to force https and rewrite http.    
 * **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
+* **```UseHttpsRequired```** Forces https.  
+* **```UseHttpsRedirect```** Automatically redirects http requests to https.  
 * **```UseXDownloadOptions```** When enabled, adds ```X-Content-Type-Options: noopen ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
 * **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).  
 * **```UseXContentTypeOptions```** When enabled, adds ```X-Content-Type-Options: nosniff ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
