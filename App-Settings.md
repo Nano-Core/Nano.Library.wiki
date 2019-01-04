@@ -54,6 +54,7 @@ Default values listed.
 
 ```json
 "Web": {
+  "CompatabilityVersion": "Version_2_2",
   "Hosting": {
     "Root": "api",
     "Ports": [
@@ -97,6 +98,13 @@ Default values listed.
   }
 }
 ```
+**```CompatabilityVersion```**:  
+The mvc compatibility version. Possible values are all values supported by Microsoft. Possible values are:
+  * ```Version_2_0```
+  * ```Version_2_1```
+  * ```Version_2_2```
+  * ```Latest```
+
 **```Hosting```**:  
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
