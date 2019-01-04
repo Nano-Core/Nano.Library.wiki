@@ -88,12 +88,25 @@ The configurable hosting parameters.
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```UseSsl```** Whether to force https and rewrite http.  
 * **```UseHsts```** .  
-* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html)  
+* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
+* **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).
+* **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. Possible values are listed below. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).
+| Configuration  | Resulting header |
+| -------------- | ---------------- |
+| Disabled | None | 
+| NoReferrer | Referrer-Policy: no-referrer | 
+| NoReferrerWhenDowngrade | Referrer-Policy: no-referrer-when-downgrade | 
+| SameOrigin | Referrer-Policy: same-origin | 
+| Origin | Referrer-Policy: origin |
+| StrictOrigin | Referrer-Policy: strict-origin |
+| OriginWhenCrossOrigin	| Referrer-Policy: origin-when-cross-origin |
+| StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
+| UnsafeUrl | Referrer-Policy: unsafe-url |
+
+
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 * **```UseXDownloadOptions```** .  
-* **```UseRedirectValidation```** .  
 * **```UseXContentTypeOptions```** .  
-* **```ReferrerPolicy```** .  
 * **```XFrameOptionsPolicy```** .  
 * **```XXssProtectionPolicy```** .  
 
