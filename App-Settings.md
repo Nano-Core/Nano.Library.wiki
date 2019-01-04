@@ -59,15 +59,29 @@ Default values listed.
     "Ports": [
     ],
     "UseSsl": false,
-    "UseHsts":  false,
     "UseNoCache": false,
-    "UseXRobotsTag": false,
     "UseXDownloadOptions": false,
     "UseRedirectValidation": false,
     "UseXContentTypeOptions": false,
     "ReferrerPolicy": "Disabled",
     "XFrameOptionsPolicy": "Disabled",
-    "XXssProtectionPolicy": "Disabled"
+    "XXssProtectionPolicy": "Disabled",
+    "Hsts": {
+      "IsEnabled": false,
+      "MaxAge": null,
+      "Preload": false,
+      "IncludeSubdomains": false
+    },
+    "Robots": {
+      "IsEnabled": false,
+      "UseNoIndex":  false,
+      "UseNoFollow":  false,
+      "UseNoSnippet":  false,
+      "UseNoArchive":  false,
+      "UseNoOpenDirectory":  false,
+      "UseNoTranslate":  false,
+      "UseNoImageIndex":  false
+    }
   },
   "Documentation": {
     "Contact": {
@@ -87,14 +101,10 @@ The configurable hosting parameters.
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```UseSsl```** Whether to force https and rewrite http.    
-* **```UseHsts```** Enables or disables the use of Strict Transport Security. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
-  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
-  * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
-  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
 * **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
+* **```UseXDownloadOptions```** When enabled, adds ```X-Content-Type-Options: noopen ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
 * **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).  
-
-
+* **```UseXContentTypeOptions```** When enabled, adds ```X-Content-Type-Options: nosniff ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
 * **```ReferrerPolicy```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
@@ -125,19 +135,12 @@ The configurable hosting parameters.
 | policy="FilterEnabled" | X-XSS-Protection: 1 |
 | policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
 
-* **```UseXContentTypeOptions```** Adds ```X-Content-Type-Options: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
+* **```Hsts```** Adds Hsts header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
+  * **```IsEnabled```** Enables or disables the use of Strict Transport Security.
+  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
+  * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
+  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
 
-| Configuration	| Resulting header | 
-| ------------- | ---------------- | 
-| enabled="false" | None |
-| enabled="true" | X-Content-Type-Options: nosniff |
-
-* **```UseXDownloadOptions```** Adds ```X-Content-Type-Options: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
-
-| Configuration	| Resulting header | 
-| ------------- | ---------------- | 
-| enabled="false" | None |
-| enabled="true" | X-Download-Options: noopen |
 
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 
