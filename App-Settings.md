@@ -82,15 +82,18 @@ Default values listed.
   }
 }
 ```
-**```Hosting```**  
+**```Hosting```**:  
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
-* **```UseSsl```** Whether to force https and rewrite http.  
-* **```UseHsts```** .  
-* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
-* **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).
-* **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).
+* **```UseSsl```** Whether to force https and rewrite http. [**Read more...**]().  
+* **```UseHsts```** Enables or disables the use of Strict Transport Security.  
+  * **```MaxAge```** The maximum age (timespan).  
+  * **```Preload```** Whether the ```preload="true"``` header should be specified.  
+  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be specified.  
+* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
+* **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).  
+* **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
 | -------------- | ---------------- |
@@ -103,7 +106,6 @@ The configurable hosting parameters.
 | OriginWhenCrossOrigin	| Referrer-Policy: origin-when-cross-origin |
 | StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
 | UnsafeUrl | Referrer-Policy: unsafe-url |
-
 
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 * **```UseXDownloadOptions```** .  
