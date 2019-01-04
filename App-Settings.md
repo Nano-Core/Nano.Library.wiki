@@ -91,6 +91,7 @@ The configurable hosting parameters.
 * **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
 * **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).
 * **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. Possible values are listed below. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).
+
 | Configuration  | Resulting header |
 | -------------- | ---------------- |
 | Disabled | None | 
