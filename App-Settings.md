@@ -88,9 +88,9 @@ The configurable hosting parameters.
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```UseSsl```** Whether to force https and rewrite http. [**Read more...**]().  
 * **```UseHsts```** Enables or disables the use of Strict Transport Security.  
-  * **```MaxAge```** The maximum age (timespan).  
-  * **```Preload```** Whether the ```preload="true"``` header should be specified.  
-  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be specified.  
+  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
+  * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
+  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
 * **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
 * **```UseRedirectValidation```** . Adds redirect validation middleware. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).  
 * **```ReferrerPolicy```** . Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
