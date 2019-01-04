@@ -58,7 +58,7 @@ Default values listed.
     "Root": "api",
     "Ports": [
     ],
-    "UseSsl": false
+    "UseSsl": false,
     "UseHsts":  false,
     "UseNoCache": false,
     "UseXRobotsTag": false,
@@ -88,7 +88,7 @@ The configurable hosting parameters.
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```UseSsl```** Whether to force https and rewrite http.  
 * **```UseHsts```** .  
-* **```UseNoCache```** No caching enabled, every request / page will be reloaded.  
+* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html)  
 * **```UseXRobotsTag```** Adds ```X-Robots-Tag: noindex, nofollow``` header to all requests.  
 * **```UseXDownloadOptions```** .  
 * **```UseRedirectValidation```** .  
