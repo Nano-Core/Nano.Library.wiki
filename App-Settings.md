@@ -83,7 +83,11 @@ Default values listed.
       "UseNoODP":  false,
       "UseNoTranslate":  false,
       "UseNoImageIndex":  false
-    }
+    },
+    "Certificate": {
+      "Path": "/root/.dotnet/https/localhost.pfx",
+      "Password": "myPassword"
+    } 
   },
   "Documentation": {
     "Contact": {
@@ -160,6 +164,9 @@ The configurable hosting parameters.
   * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
   * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
   * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
+* **```Certificate```** The ssl certifacte.
+  * **```Path```** The path to the location of the certificate.
+  * **```Password```** The password for the certificate.
 
 **```Documentation```**:  
 * **```Contact```**:  
