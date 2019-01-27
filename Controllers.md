@@ -286,3 +286,8 @@ The controller part, relates to the generic entity type, specified as generic ty
 Be aware, that when Nano pluralizes the name of the entity, just and 's' is appended to the name. So in order to use the api-client properly, always name your controllers like: ```{EntityTypeName}s```.
 
 ***
+
+### Health-Checks
+Coming...
+
+***
