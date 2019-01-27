@@ -117,8 +117,8 @@ By default, the ```BaseDbContext``` dependency is registered to resolve to ```De
 
 For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
 
-##### Null Context
-By default, ```DbContext``` resolves to ```NullDbContext```, which as the name indicates doesn't do anything, except ensuring the dependency will resolve. Registering an data dependency, will override the ```NullDbContext``` with the configured daa provider implementation.  
+##### Null DbContext
+By default, ```DbContext``` resolves to ```NullDbContext```, which as the name indicates doesn't do anything, except ensuring the dependency will resolve. Registering an data dependency, will override the ```NullDbContext``` with the configured data provider implementation.  
 
 ***
 
