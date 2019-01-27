@@ -59,34 +59,43 @@ Default values listed.
     "Root": "api",
     "Ports": [
     ],
-    "UseNoCache": false,
+    "PortsHttps": [
+    ],
     "UseHttpsRequired": false,
     "UseHttpsRedirect": false,
-    "UseXDownloadOptions": false,
-    "UseXContentTypeOptions": false,
-    "ReferrerPolicy": "Disabled",
-    "XFrameOptionsPolicy": "Disabled",
-    "XXssProtectionPolicy": "Disabled",
-    "Hsts": {
-      "IsEnabled": false,
-      "MaxAge": null,
-      "Preload": false,
-      "IncludeSubdomains": false
+    "UseHttpResponseCompression": true, 
+    "UseHttpNoCacheHeader": false,
+    "UseHttpXForwardedHeaders": true, 
+    "UseHttpXDownloadOptionsHeader": false,
+    "UseHttpXContentTypeOptionsHeader": false,
+    "UseHttpXRobotsTagHeaders": {
+      "IsEnabled": false, 
+      "UseNoIndex": false,
+      "UseNoFollow": false,
+      "UseNoSnippet": false,
+      "UseNoArchive": false,
+      "UseNoOdp": false,
+      "UseNoTranslate": false,
+      "UseNoImageIndex": false
     },
-    "Robots": {
-      "IsEnabled": false,
-      "UseNoIndex":  false,
-      "UseNoFollow":  false,
-      "UseNoSnippet":  false,
-      "UseNoArchive":  false,
-      "UseNoODP":  false,
-      "UseNoTranslate":  false,
-      "UseNoImageIndex":  false
+    "UseHttpReferrerPolicyHeader": "Disabled",
+    "UseHttpXFrameOptionsPolicyHeader": "Disabled",
+    "UseHttpXXssProtectionPolicyHeader": "Disabled",
+    "UseHttpSessionTimeout": "00:20:00", 
+    "Hsts": {
+      "IsEnabled": false, 
+      "MaxAge": null,
+      "UsePreload": false,
+      "IncludeSubdomains": false 
     },
     "Certificate": {
-      "Path": "/root/.dotnet/https/localhost.pfx",
-      "Password": "myPassword"
-    } 
+      "Path": null,
+      "Password": null
+    },
+    "HealthChecks": {
+      "Liveness": true,
+      "Readyness": true
+    }
   },
   "Documentation": {
     "Contact": {
@@ -113,12 +122,24 @@ Possible values are:
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
-* **```UseNoCache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
-* **```UseHttpsRequired```** Forces https.  
-* **```UseHttpsRedirect```** Automatically redirects http requests to https. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Redirect-validation.html).   
-* **```UseXDownloadOptions```** When enabled, adds ```X-Content-Type-Options: noopen ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
-* **```UseXContentTypeOptions```** When enabled, adds ```X-Content-Type-Options: nosniff ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
-* **```ReferrerPolicy```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
+* **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
+* **```UseHttpsRequired```** Configures https to be required for all requests.   
+* **```UseHttpsRedirect```** Automatically redirects insecure (http) requests to secure (https) requests.
+* **```UseHttpResponseCompression```** Enables 
+* **```UseHttpNoCacheHeader```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
+* **```UseHttpXForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
+* **```UseHttpXDownloadOptionsHeader```** When enabled, adds ```X-Content-Type-Options: noopen ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
+* **```UseHttpXContentTypeOptionsHeader```** When enabled, adds ```X-Content-Type-Options: nosniff ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
+* **```UseHttpXRobotsTagHeaders```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
+  * **```IsEnabled```** Enables or disables the use of x-robots header.
+  * **```UseNoIndex```** Instructs search engines to not index the page.
+  * **```UseNoFollow```** Instructs search engines to not follow links on the page.
+  * **```UseNoSnippet```** Instructs search engines to not display a snippet for the page in search results.
+  * **```UseNoArchive```** Instructs search engines to not offer a cached version of the page in search result.
+  * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
+  * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
+  * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
+* **```UseHttpReferrerPolicyHeader```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
 | -------------- | ---------------- |
@@ -131,7 +152,8 @@ The configurable hosting parameters.
 | OriginWhenCrossOrigin	| Referrer-Policy: origin-when-cross-origin |
 | StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
 | UnsafeUrl | Referrer-Policy: unsafe-url |
-* **```XFrameOptionsPolicy```** Adds ```Referrer-Policy: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
+
+* **```UseHttpXFrameOptionsPolicyHeader```** Adds ```Referrer-Policy: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
@@ -139,7 +161,7 @@ The configurable hosting parameters.
 | policy="Deny" | X-Frame-Options: Deny | 
 | policy="SameOrigin" | X-Frame-Options: SameOrigin | 
 
-* **```XXssProtectionPolicy```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
+* **```UseHttpXXssProtectionPolicyHeader```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
@@ -148,23 +170,19 @@ The configurable hosting parameters.
 | policy="FilterEnabled" | X-XSS-Protection: 1 |
 | policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
 
+* **```UseHttpSessionTimeout```** The timeout value used for the session.
 * **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
   * **```IsEnabled```** Enables or disables the use of Hsts.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
   * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
-* **```Robots```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
-  * **```IsEnabled```** Enables or disables the use of x-robots header.
-  * **```UseNoIndex```** Instructs search engines to not index the page.
-  * **```UseNoFollow```** Instructs search engines to not follow links on the page.
-  * **```UseNoSnippet```** Instructs search engines to not display a snippet for the page in search results.
-  * **```UseNoArchive```** Instructs search engines to not offer a cached version of the page in search result.
-  * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
-  * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
-  * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
+
+* **```HealthChecks```** Health checks configuration.
+  * **```Liveness```** Enables the 'liveness' health check.
+  * **```Readyness```** Enables the 'readyness' health check.
 
 **```Documentation```**:  
 * **```Contact```**:  
