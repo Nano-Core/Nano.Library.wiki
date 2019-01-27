@@ -7,6 +7,7 @@
 * [Authorization](#authorization)
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
+* [Security](#security)
 * [Localization](#localization)
 * [Documentation](#documentation)
 * [Versioning](#versioning)
@@ -14,7 +15,7 @@
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
 * [Api-Client (Generic)](#api-client-generic)
-
+* [Health-Checks](#health-checks)
 *** 
 
 ### Summary
@@ -149,6 +150,15 @@ public class Error
 }
 ``` 
 When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
+
+***
+
+### Security
+Several security configuration options allows for detailed control over the security setup of the application.  
+
+First, by specifying a https port, will enable secure socket layer communication. Also a certificate path and password must be specified in the configuration, in order to have a valid security protocol enabled. If the application should only support secure connections, configuring the https redirect option, will redirect traditional insecure http requests to the https protocol.  
+
+Additionally, the configuration supports various options, for controlling transport-security, XXS-protection, cache control, as well as content-type and download restrictions. Check out the [Security Section](App-Settings#security-section) of the configuration for detailed on how to enable the supported security protocols.  
 
 ***
 
