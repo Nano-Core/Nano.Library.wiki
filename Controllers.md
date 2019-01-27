@@ -156,8 +156,10 @@ When content type is set html, the request is redirected to ```{root}home/error/
 ### Security
 Several security configuration options allows for detailed control over the security setup of the application.  
 
+#### Secure Transport Layer (SSL)
 First, by specifying a https port, will enable secure socket layer communication. Also a certificate path and password must be specified in the configuration, in order to have a valid security protocol enabled. If the application should only support secure connections, configuring the https redirect option, will redirect traditional insecure http requests to the https protocol.  
 
+#### Header Protection
 Additionally, the configuration supports various options, for controlling transport-security, XXS-protection, cache control, as well as content-type and download restrictions. Check out the [Security Section](App-Settings#security-section) of the configuration for detailed on how to enable the supported security protocols.  
 
 ***
