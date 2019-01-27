@@ -1,7 +1,7 @@
 ### Table of Contents
 * [NwebSec](#nwesSec)
 * [EntityFramework Plus](#entityFramework-plus)
-* [EFCoreTriggers](#entityFramework-triggers)
+* [EntityFramework Triggers](#entityFramework-triggers)
 
 *** 
 
