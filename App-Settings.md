@@ -82,6 +82,8 @@ Default values listed.
     "UseHttpXFrameOptionsPolicyHeader": "Disabled",
     "UseHttpXXssProtectionPolicyHeader": "Disabled",
     "UseHttpSessionTimeout": "00:20:00", 
+    "UseHealthCheck": true
+    "UseHealthCheckUI": true,
     "Hsts": {
       "IsEnabled": false, 
       "MaxAge": null,
@@ -91,10 +93,6 @@ Default values listed.
     "Certificate": {
       "Path": null,
       "Password": null
-    },
-    "HealthChecks": {
-      "Liveness": true,
-      "Readyness": true
     }
   },
   "Documentation": {
@@ -171,6 +169,8 @@ The configurable hosting parameters.
 | policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
 
 * **```UseHttpSessionTimeout```** The timeout value used for the session.
+* **```UseHealthCheck```** Enables the health check of the application.
+* **```UseHealthCheckUI```** Enables the health check UI to be included in the application.
 * **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
   * **```IsEnabled```** Enables or disables the use of Hsts.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
@@ -179,10 +179,6 @@ The configurable hosting parameters.
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
-
-* **```HealthChecks```** Health checks configuration.
-  * **```Liveness```** Enables the 'liveness' health check.
-  * **```Readyness```** Enables the 'readyness' health check.
 
 **```Documentation```**:  
 * **```Contact```**:  
@@ -224,6 +220,7 @@ Default values listed.
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true, 
   "UseSensitiveDataLogging": false,
+  "UseHealthCheck": true,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
@@ -263,6 +260,9 @@ When invoking methods for deleting entities, instead of actually remove the data
 
 **```UseSensitiveDataLogging```**  
 Enables or disables logging of sensitive data. Typically this would be enabled for development (local) environments.  
+
+**```UseHealthCheck```** 
+Enables the health check of the data provider.  
 
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
@@ -351,6 +351,7 @@ Default values listed.
   "Username": null,
   "Password": null,
   "UseSsl": false,
+  "UseHealthCheck": true,
   "Timeout": 30,
   "Heartbeat": 0
 }
@@ -372,6 +373,9 @@ The port number.
 
 **```UseSsl```**  
 Whether to use ssl when connecting to the eventing provider.  
+
+**```UseHealthCheck```** 
+Enables the health check of the data provider.  
 
 **```Timeout```**  
 The connection timeout.  
