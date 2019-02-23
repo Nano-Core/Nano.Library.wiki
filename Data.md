@@ -7,7 +7,7 @@
 * [Model Mappings](#model-mappings)
 * [Caching](#data-caching)
 * [Migration](#data-migration)
-* [Health-Checks](#health-checks)
+* [Health Checks](#health-checks)
 
 *** 
 
@@ -166,7 +166,7 @@ _Name_ is the name of the migration, _project_ is the project where the ```DbCon
 
 ***
 
-### Health-Checks
+### Health Checks
 When enabling health-checks in the data section of the confiugration, the application will be configured with a health-check for the data provider. When the application starts, a check is made to ensure that the data provider is up and running, returning a healthy status code when checked.  
 
 The health status of the application, including the data provider, can be found here:  
