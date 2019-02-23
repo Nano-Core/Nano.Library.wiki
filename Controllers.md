@@ -15,7 +15,7 @@
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
 * [Api-Client (Generic)](#api-client-generic)
-* [Health-Checks](#health-checks)
+* [Health Checks](#health-checks)
 *** 
 
 ### Summary
@@ -287,7 +287,11 @@ Be aware, that when Nano pluralizes the name of the entity, just and 's' is appe
 
 ***
 
-### Health-Checks
-Coming...
+### Health Checks
+When enabling health-checks in the web section of the confiugration, the application will be configured with a health-check. The health status of the application, can be found here:  
+* ```http://{host}:{port}/healthz```  
+
+If the health check UI is also enabled in the confiugration, an interface for monitoring the health of the application, as well as any enabled health checks for dependent providers, can be found here:  
+* ```http://{host}:{port}/healthz-ui```  
 
 ***
