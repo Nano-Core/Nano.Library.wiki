@@ -261,7 +261,7 @@ When invoking methods for deleting entities, instead of actually remove the data
 **```UseSensitiveDataLogging```**  
 Enables or disables logging of sensitive data. Typically this would be enabled for development (local) environments.  
 
-**```UseHealthCheck```** 
+**```UseHealthCheck```**  
 Enables the health check of the data provider.  
 
 **```ConnectionString```**  
@@ -374,7 +374,7 @@ The port number.
 **```UseSsl```**  
 Whether to use ssl when connecting to the eventing provider.  
 
-**```UseHealthCheck```** 
+**```UseHealthCheck```**  
 Enables the health check of the data provider.  
 
 **```Timeout```**  
