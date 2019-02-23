@@ -125,7 +125,7 @@ namespace Org
 
 ***
 
-### Health-Checks
+### Health Checks
 When enabling health-checks in the eventing section of the confiugration, the application will be configured with a health-check for the eventing provider. When the application starts, a check is made to ensure that the eventing provider is up and running, returning a healthy status code when checked.  
 
 The health status of the application, including the eventing provider, can be found here:  
