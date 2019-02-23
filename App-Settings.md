@@ -82,7 +82,7 @@ Default values listed.
     "UseHttpXFrameOptionsPolicyHeader": "Disabled",
     "UseHttpXXssProtectionPolicyHeader": "Disabled",
     "UseHttpSessionTimeout": "00:20:00", 
-    "UseHealthCheck": true
+    "UseHealthCheck": true,
     "UseHealthCheckUI": true,
     "Hsts": {
       "IsEnabled": false, 
