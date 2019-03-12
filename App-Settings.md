@@ -237,7 +237,7 @@ The delay in milliseconds between batches of a bulk operation.
 The number of retries a query will perform, on timeouts errors and similar system faults.  
 
 **```QueryIncludeDepth```**  
-The maximum depth for nested property includes when querying.  
+The maximum depth for nested property includes when querying. This only counts towards ```Get()``` and ```GetFirst()```, other query methods, does not include nested properties.
 
 **```UseAudit```**  
 Enables or disables the use of audit transaction log.  
