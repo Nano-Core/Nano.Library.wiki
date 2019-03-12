@@ -115,7 +115,7 @@ Nano controllers has three dependencies injected into the constructor, all of wh
 When authentication has been enabled and configured, and the application is running, users authenticate in order to gain access to the controllers and their actions. Nano has a ```AuthController``` implementation, responsible for this. It contains three actions, as shown below.
 * ```Login```, login the user.
 * ```Logout```, logout the user.
-* ```Forbidden```, access denied redirect.
+* ```External/Schemes```, Gets the configured external authentication schemes.
 
 Nano supports various methods of authentication as described in [Security - Authentication](security#authentication) section.  
 
@@ -146,7 +146,7 @@ public class Error
     public virtual string Summary { get; set; } // Summary of the error.
     public virtual string[] Exceptions { get; set; } // Array of exceptions.
     public virtual int StatusCode { get; set; } // The http status code.
-    public virtual long TranslationCode { get; set; } // The code to reference translation (optional, custom).
+    public virtual bool IsTranslated { get; set; } // Indicates if the exception messages is translated.
 }
 ``` 
 When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
