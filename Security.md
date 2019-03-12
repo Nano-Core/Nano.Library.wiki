@@ -37,7 +37,12 @@ See [Appendix - App Settings](app-settings) for details about the app section an
     "AdminPassword": "password",
     "AdminEmailAddress": "admin@nobody.com",
     "RequireUniqueEmail": true,
-    "AllowedUserNameCharacters": null
+    "AllowedUserNameCharacters": null,
+    "DefaultRoles": [
+      "reader",
+      "writer",
+      "service"
+    ]
   },
   "SignIn": {
     "RequireConfirmedEmail": false,
@@ -108,9 +113,6 @@ Nano comes with five built-in user roles, as shown below.
 * Administrator
 
 By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any.  
-
-#### Policies
-Coming...
 
 *** 
 
