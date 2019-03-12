@@ -285,7 +285,12 @@ Default values listed.
     "AdminPassword": "password",
     "AdminEmailAddress": "admin@nobody.com",
     "RequireUniqueEmail": true,
-    "AllowedUserNameCharacters": null
+    "AllowedUserNameCharacters": null,
+    "DefaultRoles": [
+      "reader",
+      "writer",
+      "service"
+    ]
   },
   "SignIn": {
     "RequireConfirmedEmail": false,
