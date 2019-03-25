@@ -155,18 +155,18 @@ The configurable hosting parameters.
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
-| policy="Disabled" | None |  
-| policy="Deny" | X-Frame-Options: Deny | 
-| policy="SameOrigin" | X-Frame-Options: SameOrigin | 
+| Disabled | None |  
+| Deny | X-Frame-Options: Deny | 
+| SameOrigin | X-Frame-Options: SameOrigin | 
 
 * **```UseHttpXXssProtectionPolicyHeader```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
-| policy="Disabled" | None |
-| policy="FilterDisabled" | X-XSS-Protection: 0 |
-| policy="FilterEnabled" | X-XSS-Protection: 1 |
-| policy="FilterEnabledBlockMode" blockMode="true" | X-XSS-Protection: 1; mode=block |
+| Disabled | None |
+| FilterDisabled | X-XSS-Protection: 0 |
+| FilterEnabled | X-XSS-Protection: 1 |
+| FilterEnabledBlockMode | X-XSS-Protection: 1; mode=block |
 
 * **```UseHttpSessionTimeout```** The timeout value used for the session.
 * **```UseHealthCheck```** Enables the health check of the application.
