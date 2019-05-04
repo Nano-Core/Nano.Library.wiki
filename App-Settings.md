@@ -30,7 +30,7 @@ Default values listed.
 The name of the application.  
 Used with swagger-gen documentation.  
 
-**```Description```**:  
+**```Description```**  
 A description of the application.  
 Used with swagger-gen documentation.  
 
