@@ -64,23 +64,15 @@ Later, associations between models and their mappings will be declared in the me
 
 ##### Sample Implementation
 ```csharp
-using System;
-using Microsoft.EntityFrameworkCore;
-using Nano.Data.Models.Mappings.Extensions;
-using Nano.Services.Data;
-  
-namespace Org.Data
+public class MyDbContext : DefaultDbContext
 {
-    public class MyDbContext : DefaultDbContext
-    {
-        public MyDbContext(DbContextOptions options)
-            : base(options)
-        {  }
+    public MyDbContext(DbContextOptions options)
+        : base(options)
+    {  }
 
-        protected override void OnModelCreating(ModelBuilder builder)
-        {
-            base.OnModelCreating(builder);
-        }
+    protected override void OnModelCreating(ModelBuilder builder)
+    {
+        base.OnModelCreating(builder);
     }
 }
 ```
