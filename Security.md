@@ -25,42 +25,48 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ##### Security Section
 ```
 "Security": {
-  "IsEnabled": false,
-  "Jwt": {
-    "Issuer": "issuer",
-    "Audience": "audience",
-    "SecretKey": null,
-    "ExpirationInHours": 72
-  },
-  "User": {
-    "AdminUsername": "admin",
-    "AdminPassword": "password",
-    "AdminEmailAddress": "admin@nobody.com",
-    "RequireUniqueEmail": true,
-    "AllowedUserNameCharacters": null,
-    "DefaultRoles": [
-      "reader",
-      "writer",
-      "service"
-    ]
-  },
-  "SignIn": {
-    "RequireConfirmedEmail": false,
-    "RequireConfirmedPhoneNumber": false
-  },
-  "Lockout": {
-    "AllowedForNewUsers": true,
-    "MaxFailedAccessAttempts": 3,
-    "DefaultLockoutTimeSpan": "00:30:00"
-  },
-  "Password": {
-    "RequireDigit": false,
-    "RequireNonAlphanumeric": false,
-    "RequireLowercase": false,
-    "RequireUppercase": false,
-    "RequiredLength": 5,
-    "RequiredUniqueCharecters": 0
-  }
+    "IsEnabled": false,
+    "Jwt": {
+        "Issuer": "issuer",
+        "Audience": "audience",
+        "SecretKey": null,
+        "ExpirationInHours": 72
+    },
+    "User": {
+        "AdminUsername": "admin",
+        "AdminPassword": "password",
+        "AdminEmailAddress": "admin@nobody.com",
+        "RequireUniqueEmail": true,
+        "AllowedUserNameCharacters": null,
+        "DefaultRoles": [
+            "reader",
+            "writer",
+            "service"
+        ]
+    },
+    "SignIn": {
+        "RequireConfirmedEmail": false,
+        "RequireConfirmedPhoneNumber": false
+    },
+    "Lockout": {
+        "AllowedForNewUsers": true,
+        "MaxFailedAccessAttempts": 3,
+        "DefaultLockoutTimeSpan": "00:30:00"
+    },
+    "Password": {
+        "RequireDigit": false,
+        "RequireNonAlphanumeric": false,
+        "RequireLowercase": false,
+        "RequireUppercase": false,
+        "RequiredLength": 5,
+        "RequiredUniqueCharecters": 0
+    },
+    "ExternalLogins": [
+        {
+            "Name": null,
+            "Id": null,
+            "Secret": null
+        },
 }
 ```
 
@@ -69,7 +75,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Object Model
 When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
-Nano comes with the following built-in identity model instances.  
+Nano comes with the following built-in identity models.  
 * **Users:** ```Admin```.  
 * **Roles:** ```Administrator```, ```Service```, ```Writer```, ```Reader```, ```Guest```.  
 * **Policies:** ```None```.  
@@ -116,9 +122,26 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 
 *** 
 
-### Security Manager
-The ```SecurityManager```, contains easy access to the underlying Identity implementation. For web applications, the ```SecurityManager``` is invoked when using the different ```AuthController``` actions. For console applications, it's used upon start-up and shutdown of the application process.  
+### Identity Manager
+The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManagerc and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
-None of the public visible methods of the ```SecurityManager``` implementation, needs to be invoked manually.  
+#### Methods
+The ```IdentityManager``` contains the following methods:
+* SignInAsync: Signs in the user.
+* SignInExternalAsync: Signs in a use with external login info.
+* SignOutAsync: Logs out a user.
+* SignUpAsync: Registers a new user.
+* SignUpExternalAsync: Registers a new user using an external login provider.
+* ConfirmEmailAsync: Confirms the email of a user.
+* ChangeEmailAsync: Changes the email address of a user
+* ChangePasswordAsync: Changes the password of a user.
+* ResetPasswordAsync: Resets the password of a user.
+* SetPasswordAsync: Sets a password for a user.
+* SetUsernameAsync: Sets a username for a user.
+* RemoveExternalLoginAsync: Removes the extenral login of a user.
+* GetExternalSchemesAsync: Gets all the configured external logins schemes.
+* GenerateChangeEmailTokenAsync: Generates an change email token for a user.
+* GenerateConfirmEmailTokenAsync: Generates an email confirmation token for a user.
+* GenerateResetPasswordTokenAsync: Generates an reset password token for a user. 
 
-*** 
+***
