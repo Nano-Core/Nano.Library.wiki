@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Config](#config)
+* [Configuration](#configuration)
 * [Start-Up](#start-up)
 * [Build and Run](#build-and-run)
 
@@ -25,7 +25,7 @@ The ```DefaultApplication``` class derives from ```BaseApplication```. It's the 
 
 *** 
 
-### Config
+### Configuration
 The ```appsettings.{environment}.json``` contains the configurational information used by Nano, when initializing and building the application. Read more about [The Configuration](configuration).  
 
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is deserialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
