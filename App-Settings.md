@@ -219,20 +219,20 @@ Default values listed.
 Default values listed.
 ```json
 "Data": {
-  "BatchSize": "25",
-  "BulkBatchSize": "500",
-  "BulkBatchDelay": "1000",
-  "QueryRetryCount": "0",
-  "QueryIncludeDepth": "4",
-  "UseAudit": true,
-  "UseMemoryCache": true,
-  "UseLazyLoading": true,
-  "UseCreateDatabase": true,
-  "UseMigrateDatabase": true,
-  "UseSoftDeletetion": true, 
-  "UseSensitiveDataLogging": false,
-  "UseHealthCheck": true,
-  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+    "BatchSize": "25",
+    "BulkBatchSize": "500",
+    "BulkBatchDelay": "1000",
+    "QueryRetryCount": "0",
+    "QueryIncludeDepth": "4",
+    "UseAudit": true,
+    "UseMemoryCache": true,
+    "UseLazyLoading": true,
+    "UseCreateDatabase": true,
+    "UseMigrateDatabase": true,
+    "UseSoftDeletetion": true, 
+    "UseSensitiveDataLogging": false,
+    "UseHealthCheck": true,
+    "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
 **```BatchSize```**  
@@ -284,42 +284,42 @@ A template for a connection-string is shown in the sample below. Any valid conne
 Default values listed.
 ```json
 "Security": {
-  "IsEnabled": false,
-  "Jwt": {
-    "Issuer": "issuer",
-    "Audience": "audience",
-    "SecretKey": null,
-    "ExpirationInHours": 72
-  },
-  "User": {
-    "AdminUsername": "admin",
-    "AdminPassword": "password",
-    "AdminEmailAddress": "admin@nobody.com",
-    "RequireUniqueEmail": true,
-    "AllowedUserNameCharacters": null,
-    "DefaultRoles": [
-      "reader",
-      "writer",
-      "service"
-    ]
-  },
-  "SignIn": {
-    "RequireConfirmedEmail": false,
-    "RequireConfirmedPhoneNumber": false
-  },
-  "Lockout": {
-    "AllowedForNewUsers": true,
-    "MaxFailedAccessAttempts": 3,
-    "DefaultLockoutTimeSpan": "00:30:00"
-  },
-  "Password": {
-    "RequireDigit": true,
-    "RequireNonAlphanumeric": true,
-    "RequireLowercase": true,
-    "RequireUppercase": true,
-    "RequiredLength": 12,
-    "RequiredUniqueCharecters": 3
-  }
+    "IsEnabled": false,
+    "Jwt": {
+        "Issuer": "issuer",
+        "Audience": "audience",
+        "SecretKey": null,
+        "ExpirationInHours": 72
+    },
+    "User": {
+        "AdminUsername": "admin",
+        "AdminPassword": "password",
+        "AdminEmailAddress": "admin@nobody.com",
+        "RequireUniqueEmail": true,
+        "AllowedUserNameCharacters": null,
+        "DefaultRoles": [
+            "reader",
+            "writer",
+            "service"
+        ]
+    },
+    "SignIn": {
+        "RequireConfirmedEmail": false,
+        "RequireConfirmedPhoneNumber": false
+    },
+    "Lockout": {
+        "AllowedForNewUsers": true,
+        "MaxFailedAccessAttempts": 3,
+        "DefaultLockoutTimeSpan": "00:30:00"
+    },
+    "Password": {
+        "RequireDigit": true,
+        "RequireNonAlphanumeric": true,
+        "RequireLowercase": true,
+        "RequireUppercase": true,
+        "RequiredLength": 12,
+        "RequiredUniqueCharecters": 3
+    }
 }
 ```
 
@@ -329,16 +329,16 @@ Default values listed.
 Default values listed.
 ```json
 "Logging": {
-  "LogLevel": "Information",
-  "Sinks": [
-    "Console"
-  ],
-  "LogLevelOverrides": 
-  [
-      {
-        "Namespace": null,
-        "LogLevel": null
-      }
+    "LogLevel": "Information",
+    "Sinks": [
+        "Console"
+    ],
+    "LogLevelOverrides": 
+    [
+        {
+            "Namespace": null,
+            "LogLevel": null
+        }
     ]
 }
 ```
@@ -361,15 +361,15 @@ Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minim
 Default values listed.
 ```json
 "Eventing": {
-  "Host": null,
-  "VHost": null,
-  "Port": 5672,
-  "Username": null,
-  "Password": null,
-  "UseSsl": false,
-  "UseHealthCheck": true,
-  "Timeout": 30,
-  "Heartbeat": 0
+    "Host": null,
+    "VHost": null,
+    "Port": 5672,
+    "Username": null,
+    "Password": null,
+    "UseSsl": false,
+    "Timeout": 30,
+    "Heartbeat": 0,
+    "UseHealthCheck": true
 }
 ```
 **```Host```**  
@@ -390,9 +390,6 @@ The port number.
 **```UseSsl```**  
 Whether to use ssl when connecting to the eventing provider.  
 
-**```UseHealthCheck```**  
-Enables the health check of the data provider.  
-
 **```Timeout```**  
 The connection timeout.  
 
@@ -400,20 +397,23 @@ The connection timeout.
 The number of seconds between application sending heartbeat to eventing provider.  
 A value of zero means disabled.
 
+**```UseHealthCheck```**  
+Enables the health check of the data provider.  
+
 ***
 
 ### Api Sections
 Default values listed.
 ```json
 "MyApi": {
-  "Host": "localhost",
-  "Root": "api",
-  "Port": 80,
-  "UseSsl": false,
-  "UseExposeErrors": false,
-  "Login": {
-    "Username": "admin",
-    "Password": "abc12|+d34DadD"
+    "Host": "localhost",
+    "Root": "api",
+    "Port": 80,
+    "UseSsl": false,
+    "UseExposeErrors": false,
+    "Login": {
+        "Username": "admin",
+        "Password": "abc12|+d34DadD"
 }
 ```
 **```Host```**  
