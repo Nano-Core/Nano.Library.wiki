@@ -14,16 +14,16 @@
 Default values listed.
 ```json
 "App": {
-  "Name": "Application",
-  "Description": null,
-  "Version": "1.0.0",
-  "TermsOfService": null, 
-  "Cultures": {
-    "Default": "en-US",
-    "Supported": [
-      "en-US"
-    ]
-  }
+    "Name": "Application",
+    "Description": null,
+    "Version": "1.0.0",
+    "TermsOfService": null, 
+    "Cultures": {
+        "Default": "en-US",
+        "Supported": [
+            "en-US"
+        ]
+    }
 }
 ```
 **```Name```**  
