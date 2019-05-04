@@ -211,11 +211,6 @@ public class MyEntity : DefaultEntity
 
 **NOTE**: Avoid sharing models having ```SubscribeAttribute```, with other Nano services, as the eventing subscription will be initialized unintentionally for that service as well.  
 
-- EVENTING: BE AWARE that it is NOT like this description::: To ensure models shared between serviecs, doesn't accidently setup eventing subscriptions for models included from external 
-            sources that contains the SubscribeAttribute, only consumers for entity events are set up for models in namespaces that is starting with the same
-            as the executing assembly. Same goes for IEventHandler implementations.
-
-
 ***
 
 ### Validation Annotations
