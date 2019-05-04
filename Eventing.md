@@ -101,25 +101,18 @@ It's recommended to share the event model, as both the publisher and subscriber 
 
 ##### Sample Implementation
 ```csharp
-using System;
-using Nano.Eventing.Interfaces;
-using Nano.Services.Interfaces;
-
-namespace Org
+public class MyEventHandler : IEventingHandler<MyEvent>
 {
-    public class MyEventHandler : IEventingHandler<MyEvent>
+    protected virtual IService Service { get; }
+
+    public MyEventHandler(IService service)
     {
-        protected virtual IService Service { get; }
+        this.Service = service;
+    }
 
-        public MyEventHandler(IService service)
-        {
-            this.Service = service;
-        }
-
-        public void CallbackAsync(MyEvent @event)
-        {
-            // Event logic.
-        }
+    public void CallbackAsync(MyEvent @event)
+    {
+        // Event logic.
     }
 }
 ```
