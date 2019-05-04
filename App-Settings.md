@@ -127,14 +127,17 @@ The configurable hosting parameters.
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
+* **```UseHttpsRewrite```** Automatically redirects insecure (http) requests to secure (https) requests.
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
-* **```UseHttpsRedirect```** Automatically redirects insecure (http) requests to secure (https) requests.
-* **```UseHttpResponseCompression```** Enables 
+* **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
+* **```UseResponseCompression```** Enables 
+* **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
+  * **```IsEnabled```** Enables or disables the use of Hsts.
+  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
+  * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
+  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts 
 * **```UseHttpNoCacheHeader```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
-* **```UseHttpXForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
-* **```UseHttpXDownloadOptionsHeader```** When enabled, adds ```X-Content-Type-Options: noopen ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xdo.html).  
-* **```UseHttpXContentTypeOptionsHeader```** When enabled, adds ```X-Content-Type-Options: nosniff ``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cto.html).  
-* **```UseHttpXRobotsTagHeaders```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
+* **```Robots```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
   * **```IsEnabled```** Enables or disables the use of x-robots header.
   * **```UseNoIndex```** Instructs search engines to not index the page.
   * **```UseNoFollow```** Instructs search engines to not follow links on the page.
@@ -143,7 +146,10 @@ The configurable hosting parameters.
   * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
   * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
   * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
-* **```UseHttpReferrerPolicyHeader```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
+* **```Session```** .  
+  * **```IsEnabled```** Enables or disables the use of session.  
+  * **```Timeout```** The timeout value used for the session.  
+* **```ReferrerPolicyHeader```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
 | -------------- | ---------------- |
@@ -157,7 +163,7 @@ The configurable hosting parameters.
 | StrictOriginWhenCrossOrigin | Referrer-Policy: strict-origin-when-cross-origin |
 | UnsafeUrl | Referrer-Policy: unsafe-url |
 
-* **```UseHttpXFrameOptionsPolicyHeader```** Adds ```Referrer-Policy: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
+* **```FrameOptionsPolicyHeader```** Adds ```Referrer-Policy: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xfo.html)  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
@@ -165,7 +171,7 @@ The configurable hosting parameters.
 | Deny | X-Frame-Options: Deny | 
 | SameOrigin | X-Frame-Options: SameOrigin | 
 
-* **```UseHttpXXssProtectionPolicyHeader```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
+* **```XssProtectionPolicyHeader```** Adds ```X-XSS-Protection: {value}``` header. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xxss.html).  
 
 | Configuration	| Resulting header | 
 | ------------- | ---------------- | 
@@ -174,14 +180,9 @@ The configurable hosting parameters.
 | FilterEnabled | X-XSS-Protection: 1 |
 | FilterEnabledBlockMode | X-XSS-Protection: 1; mode=block |
 
-* **```UseHttpSessionTimeout```** The timeout value used for the session.
 * **```UseHealthCheck```** Enables the health check of the application.
 * **```UseHealthCheckUI```** Enables the health check UI to be included in the application.
-* **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
-  * **```IsEnabled```** Enables or disables the use of Hsts.
-  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
-  * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
-  * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts configuration.  
+configuration.  
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
