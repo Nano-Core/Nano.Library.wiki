@@ -81,24 +81,18 @@ The method returns a ```WebHostBuilder```, from which additional custom configur
 
 ##### Sample Implementation
 ```csharp
-using Microsoft.AspNetCore.Hosting;
-using Nano.App;
-
-namespace Org
+public class Program
 {
-    public class Program
+    public static void Main()
     {
-        public static void Main()
-        {
-            BaseApplication
-                .ConfigureApp()
-                .ConfigureServices(x =>
-                {
-                    // Additional dependencies...
-                })
-                .Build()
-                .Run();
-        }
+        MyApplication
+            .ConfigureApp()
+            .ConfigureServices(x =>
+            {
+                // Additional dependencies...
+            })
+            .Build()
+            .Run();
     }
 }
 ```
