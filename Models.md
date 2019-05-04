@@ -51,22 +51,30 @@ The [Data Context](Data#data-context) defines the class for managing the databas
 The base mappings implementations, maps the properties of which they are responsible, and additionally set a query filter for ```IsDeleted=0```. 
 
 ##### Sample Implementation
+Table mapping.
 ```csharp
-using System;
-using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using Nano.Models;
-using Nano.Models.Interfaces;
-
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 {
     public override void Map(EntityTypeBuilder<MyEntity> builder)
     {
         base.Map(builder);
 
-        // Entity Framework mapping code.
+        // Entity Framework mapping.
     }
 }
 ```
+View mapping.  
+Notice, that there is no default mapping class to derived the implementation from, as there is no common mappings when mapping read-only views.  
+```csharp
+public class MyEntityMapping : BaseEntityQueryMapping<MyEntity>
+{
+    public override void Map(EntityTypeBuilder<MyEntity> builder)
+    {
+        // Entity Framework mapping.
+    }
+}
+```
+
 
 ***
 
