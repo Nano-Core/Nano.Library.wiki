@@ -59,18 +59,12 @@ Also note, that Nano comes with two application implementations, a ```WebApplica
 
 ##### Sample Implementation
 ```csharp
-using Microsoft.Extensions.Configuration;
-using Nano.App;
+public class MyApplication : DefaultApplication 
+{ 
+    public MyApplication(IConfiguration configuration)
+        : base(configuration)
+    {
 
-namespace Org
-{
-    public class MyApplication : DefaultApplication 
-    { 
-        public MyApplication(IConfiguration configuration)
-            : base(configuration)
-        {
-
-        }
     }
 }
 ```
