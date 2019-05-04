@@ -346,6 +346,10 @@ Enables identity authentication and authorization. When disabled the application
 * **```AllowedUserNameCharacters```**  The characters allowed in username. null for all. 
 * **```DefaultRoles```**  Array of roles assigned to new users, when signing up. 
 
+**```SignIn```**  
+* **```RequireConfirmedEmail```** Whether login requires a confirmed email address.  
+* **```RequireConfirmedPhoneNumber```** Whether login requires a confirmed phone number.  
+
 **```Lockout```**  
 * **```AllowedForNewUsers```** Whether newly signed up users, can be locket out.  
 * **```MaxFailedAccessAttempts```** The max failed password attempts, before lockout is issued.  
