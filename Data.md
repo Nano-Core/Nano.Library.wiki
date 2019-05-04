@@ -147,6 +147,8 @@ protected override void OnModelCreating(ModelBuilder builder)
 ### Query Mappings
 Query mappings, are read-only predefined queries mapped to database views.  
 
+The details about query model mappings is covered in [Models - Data Mappings](models#data-mappings).  
+
 ##### Sample Implementation 
 ```csharp
 protected override void OnModelCreating(ModelBuilder builder)
@@ -154,7 +156,7 @@ protected override void OnModelCreating(ModelBuilder builder)
     base.OnModelCreating(builder);
 
     builder
-        .AddQueryMapping<MyEntity, MyEntityMapping>();
+        .AddMappingView<MyEntity, MyEntityMapping>();
 }
 ```
 
