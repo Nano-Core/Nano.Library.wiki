@@ -331,12 +331,13 @@ Default values listed.
 ```
 **```IsEnabled```**  
 Enables identity authentication and authorization. When disabled the application can be accessed anonymously.  
-**```Jwt```**  
-The configurable jwt parameters.  
+
+**```Jwt```** The configurable jwt parameters.  
 * **```Issuer```** The jwt token issuer.  
 * **```Audience```** The audience claim value.  
 * **```SecretKey```** The secret key, used to encrypt and decrypt jwt tokens.  
 * **```ExpirationInHours```** The token expiration time in hours.  
+
 **```User```**  
 * **```AdminUsername```** The username of the admin user. Created by Nano.  
 * **```AdminPassword```** The password of the admin user.  
@@ -344,6 +345,7 @@ The configurable jwt parameters.
 * **```RequireUniqueEmail```** Whether users is required to have a unique email address.
 * **```AllowedUserNameCharacters```**  The characters allowed in username. null for all. 
 * **```DefaultRoles```**  Array of roles assigned to new users, when signing up. 
+
 **```Lockout```**  
 * **```AllowedForNewUsers```** Whether newly signed up users, can be locket out.  
 * **```MaxFailedAccessAttempts```** The max failed password attempts, before lockout is issued.  
@@ -354,7 +356,8 @@ The configurable jwt parameters.
 * **```RequireLowercase```** Whether passwords require lower-case letters.  
 * **```RequireUppercase```** Whether passwords require upper-case letters.  
 * **```RequiredLength```** The minimum length required.  
-* **```RequiredUniqueCharecters```** The number of unique characters in the password.   
+* **```RequiredUniqueCharecters```** The number of unique characters in the password.  
+
 **```ExternalLogins```** Array of external login schemes, that should be supported by the application.  
 * **```Id```** The system identifier of the login provider.  
 * **```Name```** The name of the login provider.  
