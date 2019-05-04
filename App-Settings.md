@@ -320,6 +320,13 @@ Default values listed.
         "RequiredLength": 12,
         "RequiredUniqueCharecters": 3
     }
+    "ExternalLogins": [
+        {
+            "Name": null,
+            "Id": null,
+            "Secret": null
+        }
+    ]  
 }
 ```
 
