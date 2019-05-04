@@ -85,7 +85,7 @@ public class Program
 {
     public static void Main()
     {
-        MyApplication
+        WebApplication
             .ConfigureApp()
             .ConfigureServices(x =>
             {
