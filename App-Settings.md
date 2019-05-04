@@ -319,7 +319,7 @@ Default values listed.
         "RequireUppercase": true,
         "RequiredLength": 12,
         "RequiredUniqueCharecters": 3
-    }
+    },
     "ExternalLogins": [
         {
             "Name": null,
