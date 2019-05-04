@@ -114,7 +114,7 @@ Default values listed.
     }
 }
 ```
-**```CompatabilityVersion```**:  
+**```CompatabilityVersion```**  
 The mvc compatibility version. Possible values are all values supported by Microsoft.  
 Possible values are:
   * ```Version_2_0```
@@ -122,7 +122,7 @@ Possible values are:
   * ```Version_2_2```
   * ```Latest```
 
-**```Hosting```**:  
+**```Hosting```**  
 The configurable hosting parameters.  
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
@@ -130,13 +130,17 @@ The configurable hosting parameters.
 * **```UseHttpsRewrite```** Automatically redirects insecure (http) requests to secure (https) requests.
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
-* **```UseResponseCompression```** Enables 
+* **```UseResponseCompression```** Enables compression of http GET responses.
 * **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
   * **```IsEnabled```** Enables or disables the use of Hsts.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
   * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts 
-* **```UseHttpNoCacheHeader```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).  
+* **```Cache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
+  * **```IsEnabled```** Enables or disables the use of caching.
+  * **```MaxBodySize```** The maximum size in Mega Bytes (MB).
+  * **```MaxBodySize```** The maximum body size in Mega Bytes (MB).
+  * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
 * **```Robots```** Adds ```X-Robots-Tag: {values}``` header to all requests. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-xrt.html).  
   * **```IsEnabled```** Enables or disables the use of x-robots header.
   * **```UseNoIndex```** Instructs search engines to not index the page.
@@ -187,14 +191,14 @@ configuration.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
 
-**```Documentation```**:  
-* **```Contact```**:  
+**```Documentation```**  
+* **```Contact```**  
 The contact information of the person or organization.  
   * **```Name```**: The contact name.
   * **```Email```**: The contact email address.
   * **```Url```**: The contact url (if any).
 
-* **```License```**:  
+* **```License```**  
 The license information associated with the application.    
   * **```Name```**: The name of the license.   
   * **```Url```**: Reference to the license of the application.  
