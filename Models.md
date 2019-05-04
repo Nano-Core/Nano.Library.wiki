@@ -86,11 +86,6 @@ The triggers are defined as part of the mapping implementation, and may be assoc
 
 ##### Sample Implementation
 ```csharp
-using System;
-using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using Nano.Models;
-using Nano.Models.Interfaces;
-
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 {
     public override void Map(EntityTypeBuilder<MyEntity> builder)
@@ -136,24 +131,18 @@ Nano contains a ```DefaultQueryCritiera``` class, implementing the ```IQueryCrit
 So simply, create a class deriving from ```DefaultQueryCritiera```, add criteria properties, and last override the ```GetExpression<TEntity>()``` method mapping the criteria properties to the entity properties, as shown below.  
 
 ```csharp 
-using DynamicExpression;
-using Nano.Models.Criterias;
+public class MyQueryCriteria : DefaultQueryCriteria
+{
+    public virtual string PropertyOne { get; set; }
 
-  namespace Org.Service.Models.Criterias
-  {
-    public class MyQueryCriteria : DefaultQueryCriteria
+    public override CriteriaExpression GetExpression<TEntity>()
     {
-        public virtual string PropertyOne { get; set; }
+        var filter = base.GetExpression<TEntity>();
 
-        public override CriteriaExpression GetExpression<TEntity>()
-        {
-            var filter = base.GetExpression<TEntity>();
+        if (this.PropertyOne != null)
+            filter.StartsWith("PropertyOne", this.PropertyOne);
 
-            if (this.PropertyOne != null)
-                filter.StartsWith("PropertyOne", this.PropertyOne);
-
-            return filter;
-        }
+        return filter;
     }
 }
 ```
@@ -169,9 +158,6 @@ The features is mostly used when operating with in-memory databases, and data sh
 
 ##### Sample Implementation
 ```csharp
-using Nano.Data.Attributes;
-using Nano.Models;
-
 [DataImport("myurl")]
 public class MyEntity : DefaultEntity
 {
@@ -197,9 +183,6 @@ The contract between the publisher and the subscriber is the type ```EntityEvent
 
 ##### Sample Implementation
 ```csharp
-using Nano.Eventing.Attributes;
-using Nano.Models;
-
 [Publish]
 [Subscribe]
 public class MyEntity : DefaultEntity
@@ -220,9 +203,6 @@ Nano implements a attribute for validating a phone number, the ```PhoneNumberAtt
 
 ##### Sample Implementation
 ```csharp
-using Nano.Models;
-using Nano.Models.Attributes;
-
 public class MyEntity : DefaultEntity
 {
     [PhoneNumber]
