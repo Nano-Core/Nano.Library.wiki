@@ -21,7 +21,8 @@
 ### Summary
 Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.  
 
-Additionally, Nano includes a home (default) controller, a controller for read-only access to audit data and a controller for authentication.  
+#### Built-In Controllers
+Additionally, Nano includes some built-in controllers.  
 
 The **Home** controller contains three actions.  
 * An ```index``` action, just returning a ```200 OK``` response.  
@@ -34,6 +35,23 @@ The **Auth** controller also contains three actions.
 * A ```external/schemes``` Returning all configured external login providers.
 
 The **Audit** controller contains all the read-only actions (see later).  
+
+The **Identity** controller contains all the methods for managing identities.  
+* A ```external/schemes``` Returning all configured external login providers.
+
+* **```signup```** Registers a new user.
+* **```external/signup```** Registers a new user using an external login provider.
+* **```external/login/remove```** Removes the extenral login of a user.
+* **```username/set```** Sets a username for a user.
+* **```password/set```** Sets a password for a user.
+* **```password/reset```** Resets the password of a user.
+* **```password/reset/token```** Generates an reset password token for a user. 
+* **```password/change```** Changes the password of a user.
+* **```email/change```** Changes the email address of a user
+* **```email/change/token```** Generates an change email token for a user.
+* **```email/confirm```** Confirms the email of a user.
+* **```email/confirm/token```** Generates an email confirmation token for a user.
+
 
 ***
 
