@@ -10,6 +10,7 @@
 * [Validation Annotations](#validation-annotations)
 * [Audit](#audit)
 * [Soft Delete](#soft-delete)
+* [Identity User](#identity-user)
 
 *** 
 
@@ -237,5 +238,11 @@ When dealing with soft deleted entities, together with unique indexes, a conflic
 
 ##### Cascade Delete
 Opposite of using regular delete, soft-deleting entities doesn't support cascading deletes.
+
+***
+
+### Identity User
+The ...
+
 
 ***
