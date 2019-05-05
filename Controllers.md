@@ -53,21 +53,11 @@ In situations where only read-only actions is permitted on the model associated 
 
 ##### Sample Implementation
 ```csharp 
-using Microsoft.Extensions.Logging;
-using Nano.Eventing.Interfaces;
-using Nano.Repositories.Interfaces;
-using Nano.Web.Controllers;
-using Org.Models;
-using Org.Models.Criterias;
-
-namespace Org.Service.Controllers
+public class MyController : DefaultController<MyEntity, MyQueryCriteria>
 {
-    public class MyController : DefaultController<MyEntity, MyQueryCriteria>
-    {
-        public MyController(ILogger logger, IRepository repository, IEventing eventing)
-            : base(logger, repository, eventing)
-        { }
-    }
+    public MyController(ILogger logger, IRepository repository, IEventing eventing)
+        : base(logger, repository, eventing)
+    { }
 }
 ```
 
@@ -87,6 +77,7 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Details Many (POST)```, get details about many models.
 * ```Query (GET / POST)```, query for many models (criteria, pagination, ordering).
 * ```Query First (GET / POST)```, query for first model (criteria, pagination, ordering).
+* ```Query Count (GET / POST)```, query for number of models (criteria).
 
 ##### Writable Actions
 * ```Create (GET)```, get the html 'create' view.
