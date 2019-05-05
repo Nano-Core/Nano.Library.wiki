@@ -54,7 +54,9 @@ public class MyController : DefaultController<MyEntity, MyQueryCriteria>
 ```
 
 #### Identity Controller
-The **Identity** controller contains methods for creating and managing identities used to authenticate with the application. Derive a controller implementation from ```IdentityController<TEntity, TCriteria>```, and inherit the following identity actions.  
+The ```IdentityController<TEntity, TCriteria>``` contains methods for creating and managing identities used to authenticate with the application. Derive a controller implementation from ```IdentityController<TEntity, TCriteria>```, and inherit all the identity actions.  
+
+The ```IdentityController<TEntity, TCriteria>``` derives from ```DefaultControllerUpdatable<TEntity, TCriteria>```,  allowing identities to only be updated (and fetched, naturally), but may only be created through the inherited identity action ```signup```.  
 
 ##### Sample Implementation
 ```csharp 
