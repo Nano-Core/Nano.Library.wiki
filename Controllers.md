@@ -147,7 +147,7 @@ In Nano the ```HttpContext``` is extended with four methods, that decrypts the a
 * ```GetJwtToken()``` Returns the complete token.  
 * ```GetJwtUserId()``` Extracts the user-id of the logged in user.  
 * ```GetJwtUserName()``` Extracts the user username of the logged in user.  
-* ```GetJwtUserEmail()``` Extracts the user username of the logged in user.  
+* ```GetJwtUserEmail()``` Extracts the user email address of the logged in user.  
 
 All methods returns null, when not authenticated and no authorization token is passed along with the request.  
 
