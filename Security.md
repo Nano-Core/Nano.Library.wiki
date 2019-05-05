@@ -83,7 +83,9 @@ Nano comes with the following built-in identity models.
 The ```IdentityManager``` can be used to create and manage identities in Nano. See  [IdentityManager](#identity-manager) further down.  
 
 #### Identity user
-The approach for defining a custom user identity, when working with Microsoft's Identity, is to derive a custom model from the ```IdentityUser<T>```, and mapping any additional properties to the user table. While this is still perfectly valid, Nano offers a different approach, where the identity and user is separated. The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model fro the ```DefaultEntityUser```.
+The approach for defining a custom user identity, when working with Microsoft's Identity, is to derive a custom model from the ```IdentityUser<T>```, and mapping any additional properties to the user table. While this is still perfectly valid, Nano offers a different approach, where the identity and user is separated.  
+
+The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model fro the ```DefaultEntityUser```.
  
 ```csharp
 public class DefaultEntityUser : DefaultEntity
@@ -95,6 +97,8 @@ public class DefaultEntityUser : DefaultEntity
     public virtual IdentityUser IdentityUser { get; set; }
 }
 ```
+
+This isolates and hides all functionality related to the account of a user, and allows to work solely with the user  relevant to the application.
 
 ***
 
