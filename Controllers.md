@@ -157,7 +157,7 @@ See the official Microsoft documentation here: [Model Validation Documentation](
 *** 
 
 ### Error Handling
-Error handling for json and xml content types, results in a Error response. The object model for the response looks like this.  
+When an exception or other errors occurs for a request, and ```500 Internal Server Error``` is returned to the client, contain ```Error``` response, as shown below.  
 
 ```csharp
 public class Error
@@ -168,7 +168,6 @@ public class Error
     public virtual bool IsTranslated { get; set; } // Indicates if the exception messages is translated.
 }
 ``` 
-When content type is set html, the request is redirected to ```{root}home/error/```, which displays the summary and list of errors using the Error view.
 
 ***
 
