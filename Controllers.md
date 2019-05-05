@@ -228,7 +228,6 @@ The format, also known as content-type may be specified, either through the ```C
 ##### Supported formats
 * Json
 * Xml
-* Html
 
 ***
 
