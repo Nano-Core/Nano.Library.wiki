@@ -21,37 +21,11 @@
 ### Summary
 Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.  
 
-#### Built-In Controllers
-Additionally, Nano includes some built-in controllers.  
+Additionally, Nano includes a ```HomeController``` implementation, with the following two actions.
+* An ```index``` Ping.
+* A ```language``` Sets a preferred culture in a cookie.
 
-The **Home** controller contains three actions.  
-* An ```index``` action, just returning a ```200 OK``` response.  
-* A ```language``` action, setting the passed language in a cookie, for use with localization.  
-
-The **Auth** controller also contains three actions.  
-* A ```login``` authenticating a user and returns an access token (jwt).  
-* A ```logoff``` logs off the user.
-* A ```external/login``` login using external login provider.
-* A ```external/schemes``` Returning all configured external login providers.
-
-The **Audit** controller contains all the read-only actions (see later).  
-
-The **Identity** controller contains all the methods for managing identities.  
-* A ```external/schemes``` Returning all configured external login providers.
-
-* **```signup```** Registers a new user.
-* **```external/signup```** Registers a new user using an external login provider.
-* **```external/login/remove```** Removes the extenral login of a user.
-* **```username/set```** Sets a username for a user.
-* **```password/set```** Sets a password for a user.
-* **```password/reset```** Resets the password of a user.
-* **```password/reset/token```** Generates an reset password token for a user. 
-* **```password/change```** Changes the password of a user.
-* **```email/change```** Changes the email address of a user
-* **```email/change/token```** Generates an change email token for a user.
-* **```email/confirm```** Confirms the email of a user.
-* **```email/confirm/token```** Generates an email confirmation token for a user.
-
+Last, if audit logging is enabled, a controller exposing read-only actions of the ```DefaultAuditEntry```.  
 
 ***
 
@@ -109,6 +83,28 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete (POST / DELETE)```, delete a model.
 * ```Delete Many (POST / DELETE)```, delete many models.
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
+
+##### Auth Actions
+The **Auth** controller contains methods for authenticating with the application.  
+* A ```login``` authenticating a user and returns an access token (jwt).  
+* A ```logoff``` logs off the user.
+* A ```external/login``` login using external login provider.
+* A ```external/schemes``` Returning all configured external login providers.
+
+##### Identity Actions
+The **Identity** controller contains methods for creating and managing identities used to authenticate with the application. Derive a controller implementation from ```IdentityController<TEntity, TCriteria>```, and inherit the following identity actions.
+* **```signup```** Registers a new user.
+* **```external/signup```** Registers a new user using an external login provider.
+* **```external/login/remove```** Removes the extenral login of a user.
+* **```username/set```** Sets a username for a user.
+* **```password/set```** Sets a password for a user.
+* **```password/reset```** Resets the password of a user.
+* **```password/reset/token```** Generates an reset password token for a user. 
+* **```password/change```** Changes the password of a user.
+* **```email/change```** Changes the email address of a user
+* **```email/change/token```** Generates an change email token for a user.
+* **```email/confirm```** Confirms the email of a user.
+* **```email/confirm/token```** Generates an email confirmation token for a user.
 
 ***
 
