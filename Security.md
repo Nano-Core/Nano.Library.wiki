@@ -82,10 +82,10 @@ Nano comes with the following built-in identity models.
 
 The ```IdentityManager``` can be used to create and manage identities in Nano. See  [IdentityManager](#identity-manager) further down.  
 
-### Identity user
+#### Identity user
 The approach for defining a custom user identity, when working with Microsoft's Identity, is to derive a custom model from the ```IdentityUser<T>```, and mapping any additional properties to the user table. While this is still perfectly valid, Nano offers a different approach, where the identity and user is separated.  
 
-#### Model
+##### Model
 The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model fro the ```DefaultEntityUser```.
  
 ```csharp
@@ -101,6 +101,9 @@ public class DefaultEntityUser : DefaultEntity
 
 This isolates and hides all functionality related to the account of a user, and allows to work solely with the user  relevant to the application.
 
+##### Mapping
+When mapping the user model, derive the mapping implementation from ```DefaultEntityUserMapping<TEntity>```. Besides that, mapping is no different than models not having an identity associated.  
+
 ```csharp
 public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity> 
     where TEntity : DefaultEntityUser
@@ -108,7 +111,7 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
     public override void Map(EntityTypeBuilder<TEntity> builder)
     {
         base.Map(builder);
-
+`
         builder
             .HasOne(x => x.IdentityUser)
             .WithOne()
@@ -162,13 +165,6 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 *** 
 
 ### Identity Manager
-IdentityUser, Mapping. QueryCritera,
-- DefaultIdentityUser      - Describe how to adpat '' into own user model.   - DefaultEntityUser has include of IdentityUser.  
-
-IdentityApi (methods)
-IdentityController (Actions)
-
-
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManagerc and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 #### Methods
