@@ -264,33 +264,28 @@ The constructor of the ```BaseApi``` implementation, requires an instance of ```
 
 ##### Sample Implementation
 ```csharp 
-using Nano.Web.Api;
-
-namespace Api.Messaging.Models.Api
+public class MyApi : DefaultApi
 {
-    public class MyApi : DefaultApi
+    public MyApi(ApiOptions options)
+        : base(options)
     {
-        public MyApi(ApiOptions options)
-            : base(options)
-        {
 
-        }
     }
 }
 ``` 
-Note, that it's also possible to derived form the ```BaseApi``` abstract implementation, in cases where a only the custom methods are needed. This is typically the case, when controllers all derive from ```BaseController```, instead of ```DefaultController```.
+It's possible to derive form the ```BaseApi``` abstract implementation, though this will leave the api-client empty, expect for any custom method implementations. Typically, this is the case when the default controller isn't used in the application, and all controller implementations are derived from ```BaseController```.  
 
 ##### Sample Configuration
 ```json
 "MyApi": {
-  "Host": "localhost",
-  "Root": "api",
-  "Port": 80,
-  "UseSsl": false,
-  "UseExposeErrors": false,
-  "Login": {
-    "Username": "myUsername",
-    "Password": "myPassword"
+    "Host": "localhost",
+    "Root": "api",
+    "Port": 80,
+    "UseSsl": false,
+    "UseExposeErrors": false,
+    "Login": {
+        "Username": "myUsername",
+        "Password": "myPassword"
 }
 ```
   
@@ -304,7 +299,21 @@ When Nano is building the url to invoke, the base part is made up from the prope
 
 The controller part, relates to the generic entity type, specified as generic type parameter, when invoking one of the api-client methods. The pluralized name of the entity is used for the name of the controller. Thus, having an model named ```User```, the corresponding controller should be named ```UsersController```.  
 
-Be aware, that when Nano pluralizes the name of the entity, just and 's' is appended to the name. So in order to use the api-client properly, always name your controllers like: ```{EntityTypeName}s```.
+Be aware, that when Nano pluralizes the name of the entity, just and 's' is appended to the name. So in order to use the api-client properly, always name your controllers like: ```{EntityTypeName}s```.  
+
+#### Identity
+When identity is used in the application, and one or more controllers derived from ```IdentityController<TEntity, TCriteria>```, derived your api-client implementation from ```IdentityApi```, to gain access to all the same methods as it's counter-part controller implementation.
+##### Sample Implementation
+```csharp 
+public class MyApi : IdentityApi
+{
+    public MyApi(ApiOptions options)
+        : base(options)
+    {
+
+    }
+}
+``` 
 
 ***
 
