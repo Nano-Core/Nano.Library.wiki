@@ -126,7 +126,7 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManagerc and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 #### Methods
-The ```IdentityManager```** contains the following methods:
+The ```IdentityManager``` contains the following methods:
 * **```SignInAsync```** Signs in the user.
 * **```SignInExternalAsync```** Signs in a use with external login info.
 * **```SignOutAsync```** Logs out a user.
