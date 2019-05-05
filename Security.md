@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Config](#config)
+* [Configuration](#configuration)
 * [Object Model](#object-model)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
@@ -17,7 +17,7 @@ The identity model required to manage users, groups, roles, claims and policies,
 
 *** 
 
-### Config
+### Configuration
 The ```Security``` section of the configuration defines behavior related to authentication and authorization in the application. The section is deserialized into an instance of ```SecurityOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See [Appendix - App Settings](app-settings) for details about the app section and the meaning of the variables.
