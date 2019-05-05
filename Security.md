@@ -120,8 +120,6 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 }
 ```
 
-
-
 ***
 
 ### Authentication
@@ -165,7 +163,7 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 *** 
 
 ### Identity Manager
-The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManagerc and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
+The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 #### Methods
 The ```IdentityManager``` contains the following methods:
