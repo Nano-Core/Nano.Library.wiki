@@ -25,13 +25,13 @@ Additionally, Nano includes a home (default) controller, a controller for read-o
 
 The **Home** controller contains three actions.  
 * An ```index``` action, just returning a ```200 OK``` response.  
-* An ```error``` action, accepting an ```Error``` model.  
 * A ```language``` action, setting the passed language in a cookie, for use with localization.  
 
 The **Auth** controller also contains three actions.  
-* A ```logon``` action, expected a ```username``` ```password```, and authenticating the user.  
-* A ```logoff``` action, ending the users session.
-* A ```forbidden``` action, used for unauthenticated access (access denied).
+* A ```login``` authenticating a user and returns an access token (jwt).  
+* A ```logoff``` logs off the user.
+* A ```external/login``` login using external login provider.
+* A ```external/schemes``` Returning all configured external login providers.
 
 The **Audit** controller contains all the read-only actions (see later).  
 
