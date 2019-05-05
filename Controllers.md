@@ -22,10 +22,10 @@
 Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.  
 
 Additionally, Nano includes the following concrete controllers.
-* **```AuditController```*** Read-only actions for exposing audit logging entries, if audit is enabled.    
-* **```AuthController```*** Login and logoff actions.  
-* **```HomeController```*** General purpose actions, Nano implemented.  
-* **```IdentityController```*** Identity management actions.  
+* **```AuditController```** Read-only actions for exposing audit logging entries, if audit is enabled.    
+* **```AuthController```** Login and logoff actions.  
+* **```HomeController```** General purpose actions, Nano implemented.  
+* **```IdentityController```** Identity management actions.  
 
 ***
 
