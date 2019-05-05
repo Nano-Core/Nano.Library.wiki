@@ -127,10 +127,10 @@ The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserM
 
 #### Methods
 The ```IdentityManager``` contains the following methods:
-* SignInAsync: Signs in the user.
-* SignInExternalAsync: Signs in a use with external login info.
-* SignOutAsync: Logs out a user.
-* SignUpAsync: Registers a new user.
+* ```SignInAsync``` Signs in the user.
+* ```SignInExternalAsync``` Signs in a use with external login info.
+* ```SignOutAsync``` Logs out a user.
+* ```SignUpAsync``` Registers a new user.
 * SignUpExternalAsync: Registers a new user using an external login provider.
 * ConfirmEmailAsync: Confirms the email of a user.
 * ChangeEmailAsync: Changes the email address of a user
