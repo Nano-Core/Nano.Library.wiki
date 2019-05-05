@@ -21,11 +21,11 @@
 ### Summary
 Nano includes a few base controller classes, providing derived functionality for model model validation, content-type negotiation, exception handling and more. Furthermore, deriving controllers inherit a rich set of action methods for adding, updating, deleting and querying the model implemented by the controller.  
 
-Additionally, Nano includes a ```HomeController``` implementation, with the following two actions.
-* An ```index``` Ping.
-* A ```language``` Sets a preferred culture in a cookie.
-
-Last, if audit logging is enabled, a controller exposing read-only actions of the ```DefaultAuditEntry```.  
+Additionally, Nano includes the following concrete controllers.
+* **```AuditController```*** Read-only actions for exposing audit logging entries, if audit is enabled.    
+* **```AuthController```*** Login and logoff actions.  
+* **```HomeController```*** General purpose actions, Nano implemented.  
+* **```IdentityController```*** Identity management actions.  
 
 ***
 
@@ -49,6 +49,19 @@ public class MyController : DefaultController<MyEntity, MyQueryCriteria>
 {
     public MyController(ILogger logger, IRepository repository, IEventing eventing)
         : base(logger, repository, eventing)
+    { }
+}
+```
+
+#### Identity Controller
+The **Identity** controller contains methods for creating and managing identities used to authenticate with the application. Derive a controller implementation from ```IdentityController<TEntity, TCriteria>```, and inherit the following identity actions.  
+
+##### Sample Implementation
+```csharp 
+public class MyController : IdentityController<MyEntity, MyQueryCriteria>
+{
+    public MyController(ILogger logger, IRepository repository, IEventing eventing, IdentityManager identityManager)
+        : base(logger, repository, eventing, identityManager)
     { }
 }
 ```
@@ -85,14 +98,16 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 
 ##### Auth Actions
-The **Auth** controller contains methods for authenticating with the application.  
 * A ```login``` authenticating a user and returns an access token (jwt).  
 * A ```logoff``` logs off the user.
 * A ```external/login``` login using external login provider.
 * A ```external/schemes``` Returning all configured external login providers.
 
+##### Home Actions
+* An ```index``` Ping.
+* A ```language``` Sets a preferred culture in a cookie.
+
 ##### Identity Actions
-The **Identity** controller contains methods for creating and managing identities used to authenticate with the application. Derive a controller implementation from ```IdentityController<TEntity, TCriteria>```, and inherit the following identity actions.
 * **```signup```** Registers a new user.
 * **```external/signup```** Registers a new user using an external login provider.
 * **```external/login/remove```** Removes the extenral login of a user.
