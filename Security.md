@@ -4,7 +4,7 @@
 * [Object Model](#object-model)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
-* [Security Manager](#security-manager)
+* [Identity](#identity)
 
 *** 
 
@@ -122,7 +122,14 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 
 *** 
 
-### Identity Manager
+### Identity
+IdentityUser, Mapping. QueryCritera,
+- DefaultIdentityUser      - Describe how to adpat '' into own user model.   - DefaultEntityUser has include of IdentityUser.  
+
+IdentityApi (methods)
+IdentityController (Actions)
+
+
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManagerc and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 #### Methods
