@@ -141,7 +141,17 @@ Nano supports various methods of authentication as described in [Security - Auth
 ***
 
 ### Authorization
-By default, authorization to controller actions is handling by the built-in roles and policies defined by Nano. Controllers may be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.
+When a user successfully authenticates, a jwt-token is returned to the client. Subsequent requests must include the ```Authorization``` header, containing the value ```Baerer {token}```.  See [JWT Explained](https://jwt.io/introduction/) for further details.  
+
+In Nano the ```HttpContext``` is extended with four methods, that decrypts the authorization token, and extracts specific claim values.
+* ```GetJwtToken()```
+* ```GetJwtUserId()```
+* ```GetJwtUserName()```
+* ```GetJwtUserEmail()```
+All methods returns null, when not authenticated and no authorization token is passed along with the request.  
+
+#### Roles
+By default, authorization to controller actions is handling by the built-in roles and policies defined by Nano. Controllers may be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.  
 
 See [Security - Authorization](Security#authorization) for further details about authorization.  
 
