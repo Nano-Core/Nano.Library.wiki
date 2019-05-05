@@ -4,7 +4,7 @@
 * [Object Model](#object-model)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
-* [Identity](#identity)
+* [Identity Manager](#identity-manager)
 
 *** 
 
@@ -73,12 +73,28 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 *** 
 
 ### Object Model
-When adding the initial database migration snapshot, Nano includes models and mappings related to user identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
+When adding the initial database migration snapshot, Nano includes models and mappings related to identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
 Nano comes with the following built-in identity models.  
 * **Users:** ```Admin```.  
 * **Roles:** ```Administrator```, ```Service```, ```Writer```, ```Reader```, ```Guest```.  
 * **Policies:** ```None```.  
+
+The ```IdentityManager``` can be used to create and manage identities in Nano. See  [IdentityManager](#identity-manager) further down.  
+
+#### Identity user
+The approach for defining a custom user identity, when working with Microsoft's Identity, is to derive a custom model from the ```IdentityUser<T>```, and mapping any additional properties to the user table. While this is still perfectly valid, Nano offers a different approach, where the identity and user is separated. The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model fro the ```DefaultEntityUser```.
+ 
+```csharp
+public class DefaultEntityUser : DefaultEntity
+{
+    [MaxLength(128)]
+    public virtual string IdentityUserId { get; set; }
+
+    [Include]
+    public virtual IdentityUser IdentityUser { get; set; }
+}
+```
 
 ***
 
@@ -122,7 +138,7 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 
 *** 
 
-### Identity
+### Identity Manager
 IdentityUser, Mapping. QueryCritera,
 - DefaultIdentityUser      - Describe how to adpat '' into own user model.   - DefaultEntityUser has include of IdentityUser.  
 
