@@ -143,11 +143,12 @@ Nano supports various methods of authentication as described in [Security - Auth
 ### Authorization
 When a user successfully authenticates, a jwt-token is returned to the client. Subsequent requests must include the ```Authorization``` header, containing the value ```Baerer {token}```.  See [JWT Explained](https://jwt.io/introduction/) for further details.  
 
-In Nano the ```HttpContext``` is extended with four methods, that decrypts the authorization token, and extracts specific claim values.
-* ```GetJwtToken()```
-* ```GetJwtUserId()```
-* ```GetJwtUserName()```
-* ```GetJwtUserEmail()```
+In Nano the ```HttpContext``` is extended with four methods, that decrypts the authorization token, and extracts specific claim values.  
+* ```GetJwtToken()``` Returns the complete token.  
+* ```GetJwtUserId()``` Extracts the user-id of the logged in user.  
+* ```GetJwtUserName()``` Extracts the user username of the logged in user.  
+* ```GetJwtUserEmail()``` Extracts the user username of the logged in user.  
+
 All methods returns null, when not authenticated and no authorization token is passed along with the request.  
 
 #### Roles
