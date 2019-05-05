@@ -110,18 +110,18 @@ Routing requests to controller actions, is done using the default convention, as
 * A ```language``` Sets a preferred culture in a cookie.
 
 ##### Identity Actions
-* **```signup```** Registers a new user.
-* **```external/signup```** Registers a new user using an external login provider.
-* **```external/login/remove```** Removes the extenral login of a user.
-* **```username/set```** Sets a username for a user.
-* **```password/set```** Sets a password for a user.
-* **```password/reset```** Resets the password of a user.
-* **```password/reset/token```** Generates an reset password token for a user. 
-* **```password/change```** Changes the password of a user.
-* **```email/change```** Changes the email address of a user
-* **```email/change/token```** Generates an change email token for a user.
-* **```email/confirm```** Confirms the email of a user.
-* **```email/confirm/token```** Generates an email confirmation token for a user.
+* ```signup``` Registers a new user.
+* ```external/signup``` Registers a new user using an external login provider.
+* ```external/login/remove``` Removes the external login of a user.
+* ```username/set``` Sets a username for a user.
+* ```password/set``` Sets a password for a user.
+* ```password/reset``` Resets the password of a user.
+* ```password/reset/token``` Generates an reset password token for a user. 
+* ```password/change``` Changes the password of a user.
+* ```email/change``` Changes the email address of a user
+* ```email/change/token``` Generates an change email token for a user.
+* ```email/confirm``` Confirms the email of a user.
+* ```email/confirm/token``` Generates an email confirmation token for a user.
 
 ***
 
