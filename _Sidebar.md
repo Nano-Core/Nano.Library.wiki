@@ -6,13 +6,13 @@
 * **[[Application]]**
   * **[[Console]]**
   * **[[Web]]**
-* **[[Security]]**
 * **[[Configuration]]**
 * **[[Providers]]**
   * **[[Data]]**
   * **[[Logging]]**
   * **[[Eventing]]**
 * **[[Models]]**
+* **[[Security]]**
 * **[[Repositories]]**
 * **[[Controllers]]**
 * **[[Testing]]**
