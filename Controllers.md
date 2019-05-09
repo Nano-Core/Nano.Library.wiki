@@ -180,6 +180,8 @@ public class Error
 }
 ``` 
 
+If ```Error.IsTranslated``` is true, then the consumer can expect the Exceptions to be translated to the language matching the Current CultureInfo, unless translations in that language is not available, and the default translation is used.  
+
 ***
 
 ### Security
