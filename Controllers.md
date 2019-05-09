@@ -14,8 +14,8 @@
 * [Custom Headers](#custom-headers)
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
-* [Api-Client (Generic)](#api-client-generic)
 * [Health Checks](#health-checks)
+* [Api-Client (Generic)](#api-client-generic)
 *** 
 
 ### Summary
@@ -263,6 +263,15 @@ When serializing responses, if lazy-loading entities is enabled in data configur
 
 ***
 
+### Health Checks
+When enabling health-checks in the web section of the confiugration, the application will be configured with a health-check. The health status of the application, can be found here:  
+* ```http://{host}:{port}/healthz```  
+
+If the health check UI is also enabled in the confiugration, an interface for monitoring the health of the application, as well as any enabled health checks for dependent providers, can be found here:  
+* ```http://{host}:{port}/healthz-ui```  
+
+***
+
 ### Api-Client (Generic)
 Nano provides a generic api-client implementation, that can be used by other services to seamlessly connect and communicate with your micro-service. The implementation consists of an abstract ```BaseApi``` class implementation, from which the concrete and specific implementation of the micro-service can be derived. The base class provides methods for accessing all controllers and actions, using generic methods and conventions.  
 
@@ -297,7 +306,8 @@ It's possible to derive form the ```BaseApi``` abstract implementation, though t
   
 Methods are available for all nano controller actions, such as finding, querying, adding, deleting and updating. Additionally, the api-client contains a custom action implementation, where both controller and action can be set at execution-time.  
 
-Authentication happens under-the-hood, using the login credentials supplied in the configuration.  
+#### Authentication
+Authentication happens under-the-hood, when using the api-client implementation. By default, the jwt-token of the authorization request header, is passed along. If the service being invoked, shares the same issuer, audience and secret key, the token can be used to authenticate. if no token is present, the login credentials supplied in the configuration of the api-client options is used.  
 
 #### Url Conventions
 When Nano is building the url to invoke, the base part is made up from the properties on ```ApiOptions```, like this.
@@ -320,14 +330,5 @@ public class MyApi : IdentityApi
     }
 }
 ``` 
-
-***
-
-### Health Checks
-When enabling health-checks in the web section of the confiugration, the application will be configured with a health-check. The health status of the application, can be found here:  
-* ```http://{host}:{port}/healthz```  
-
-If the health check UI is also enabled in the confiugration, an interface for monitoring the health of the application, as well as any enabled health checks for dependent providers, can be found here:  
-* ```http://{host}:{port}/healthz-ui```  
 
 ***
