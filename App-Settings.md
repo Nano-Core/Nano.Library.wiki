@@ -18,6 +18,7 @@ Default values listed.
     "Description": null,
     "Version": "1.0.0",
     "TermsOfService": null, 
+    "DefaultTimeZone": "UTC",
     "Cultures": {
         "Default": "en-US",
         "Supported": [
@@ -41,6 +42,10 @@ Used with swagger-gen documentation.
 **```TermsOfService```**  
 The terms of service associated with the application.  
 Used with swagger-gen documentation.  
+
+**```DefaultTimeZone```**  
+The default timezone to use, if non is provided through request timezone.  
+Default: UTC.  
 
 **```Cultures```**  
 The cultures supported by the application for requests and user-interface.  
