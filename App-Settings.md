@@ -66,6 +66,8 @@ Default values listed.
         ],
         "PortsHttps": [
         ],
+        "AllowedOrigins": [
+        ],
         "UseHttpsRewrite": false,
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
@@ -132,6 +134,7 @@ The configurable hosting parameters.
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
+* **```AllowedOrigins```** The allowed origins. Defaults to _"*"_ (any).  
 * **```UseHttpsRewrite```** Automatically redirects insecure (http) requests to secure (https) requests.
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
