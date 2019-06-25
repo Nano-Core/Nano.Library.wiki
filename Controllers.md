@@ -9,6 +9,7 @@
 * [Error Handling](#error-handling)
 * [Security](#security)
 * [Localization](#localization)
+* [TimeZone](#Timezone)
 * [Documentation](#documentation)
 * [Versioning](#versioning)
 * [Custom Headers](#custom-headers)
@@ -195,13 +196,15 @@ Additionally, the configuration supports various options, for controlling transp
 
 ***
 
+### TimeZone
+Nano supports the built in methods for specifying the timezone when invoking requests.  
+
+See the official documentation about timezone here: [TimeZone Documentation](https://github.com/vivet/Vivet.AspNetCore/tree/master/Vivet.AspNetCore.RequestTimeZone#vivetaspnetcorerequesttimezone)  
+
+***
+
 ### Localization
 Nano supports the built in methods for specifying the language when invoking requests.  
-
-The following culture providers are registered, and in that order.  
-1. ```QueryStringRequestCultureProvider```
-2. ```CookieRequestCultureProvider```
-3. ```AcceptLanguageHeaderRequestCultureProvider```
 
 See the official Microsoft documentation about localization here: [Localization Documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/localization?view=aspnetcore-2.1)  
 
