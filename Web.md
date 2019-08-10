@@ -36,25 +36,68 @@ See [Appendix - App Settings](app-settings) for details about the web section an
 
 ##### Web Section
 ```json
-"Web": {
-  "Hosting": {
-    "Root": "api",
-    "Ports": [
-    ],
-    "UseSsl": false
-  },
-  "Documentation": {
-    "Contact": {
-      "Name": null,
-      "Email": null,
-      "Url": null
+  "Web": {
+    "CompatabilityVersion": "Version_2_2", 
+    "Hosting": {
+      "Root": "api",
+      "Ports": [
+      ],
+      "PortsHttps": [
+      ],
+      "AllowedOrigins": [
+      ],
+      "UseHttpsRewrite": false,
+      "UseHttpsRequired": false,
+      "UseForwardedHeaders": true, 
+      "UseResponseCompression": true, 
+      "Hsts": {
+        "IsEnabled": false, 
+        "MaxAge": null,
+        "UsePreload": false,
+        "IncludeSubdomains": false 
+      },
+      "Cache": {
+        "IsEnabled": true, 
+        "MaxSize": 1024,
+        "MaxBodySize": 102400,
+        "MaxAge": "00:20:00"
+      },
+      "Robots": {
+        "IsEnabled": false, 
+        "UseNoIndex": false,
+        "UseNoFollow": false,
+        "UseNoSnippet": false,
+        "UseNoArchive": false,
+        "UseNoOdp": false,
+        "UseNoTranslate": false,
+        "UseNoImageIndex": false
+      },
+      "Session": {
+        "IsEnabled": true, 
+        "Timeout": "00:20:00"
+      },
+      "ReferrerPolicyHeader": "Disabled",
+      "FrameOptionsPolicyHeader": "Disabled",
+      "XssProtectionPolicyHeader": "Disabled",
+      "UseHealthCheck": true,
+      "UseHealthCheckUI": true,
+      "Certificate": {
+        "Path": null,
+        "Password": null
+      }
     },
-    "License": {
-      "Name": null,
-      "Url": null
+    "Documentation": {
+      "Contact": {
+        "Name": null,
+        "Email": null,
+        "Url": null
+      },
+      "License": {
+        "Name": null,
+        "Url": null
+      }
     }
   }
-}
 ```
 
 *** 
