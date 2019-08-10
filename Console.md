@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
+* [Worker Process](#worker-pricess) 
 * [Injected Services](#injected-services)
 
 *** 
@@ -42,6 +43,10 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 
 }
 ```
+*** 
+
+### Worker Process
+
 
 *** 
 
