@@ -59,7 +59,7 @@ The application implementation in nano, is essentially the ```startup.cs``` clas
 
 The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
 
-Also note, that Nano comes with two application implementations, a ```WebApplication``` and a ```ConsoleApplication```, which derives from ```DefaultApplication``` (see application sub-sections).  
+The ```DefaultApplication``` doesn't provide any initialization alone, and using it directly would manually require to declare and instantiate one of the ```IHostBuilder``` implementations of .Net Core. Nano provides application implementations for a ```WebApplication``` and a ```ConsoleApplication```. Read more about the different applications in the sub-sections.  
 
 ##### Sample Implementation
 ```csharp
