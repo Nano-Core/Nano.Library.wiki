@@ -1,7 +1,7 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
-* [Worker Process](#worker-pricess) 
+* [Worker Process](#worker-process) 
 * [Injected Services](#injected-services)
 
 *** 
@@ -46,6 +46,35 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 *** 
 
 ### Worker Process
+When the console application is run, a background-worker is started and executed until finished, and the application shuts down.  
+
+The abstract ```BaseWorker``` implements ```IHostedService```, and is the top-most worker implementation. The concrete ```DefaultWorker``` implementation derives from ```BaseWorker```, and contains default method implementations of ```StartAsync``` and ```StopAsync```. Derive your own worker implementation from ```DefaultWorker```, as shown below.  
+
+##### Sample implementation
+```csharp
+public class MyWorker : DefaultWorker
+{
+    public MyWorker(ILogger logger, IRepository repository, IEventing eventing, IApplicationLifetime applicationLifetime)
+        : base(logger, repository, eventing, applicationLifetime)
+    {
+
+    }
+
+    public override async Task StartAsync(CancellationToken cancellationToken = default)
+    {
+        await base.StartAsync(cancellationToken);
+
+        // Custom implementation
+    }
+
+    public override async Task StopAsync(CancellationToken cancellationToken = default)
+    {
+        // Custom implementation
+
+        await base.StopAsync(cancellationToken);  // Stops application
+    }
+}
+```
 
 
 *** 
