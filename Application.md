@@ -13,7 +13,7 @@ The implementation isn't much different from the regular approach, when building
 
 A few abstractions and interfaces are used to control an application. This resembles the ```startup.cs``` class you would normally implement in .Net core, but includes much more. The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application. The abstract class ```BaseApplication```, implements ```IApplication```, and most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, that is responsible for initializing and configuring the application.  
 
-Nano comes with a concrete ```DefaultApplication``` implementation, deriving directly from ```BaseApplication```. That is in most cases sufficient, avoiding having to implement a custom implementation ([see more](#start-up)).  
+Nano comes with a concrete ```DefaultApplication``` implementation, deriving directly from ```BaseApplication```. That is in most cases sufficient, avoiding having to implement a custom implementation.    
 
 ##### Object Model Diagram
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)  
@@ -21,7 +21,7 @@ Nano comes with a concrete ```DefaultApplication``` implementation, deriving dir
 *** 
 
 ### Configuration
-The ```appsettings.{environment}.json``` contains the configurational information used by Nano, when initializing and building the application. Read more about [The Configuration](configuration).  
+The ```appsettings.json``` contains the configurational information used by Nano, when initializing and building the application.  
 
 The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is deserialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
@@ -32,7 +32,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 "App": {
   "Name": "Application",
   "Description": null,
-  "Version": "1.0.0",
+  "Version": "1.0.0.0",
   "TermsOfService": null,
   "DefaultTimeZone": "UTC",
   "Cultures": {
@@ -49,7 +49,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Start-Up
 The application implementation in nano, is essentially the ```startup.cs``` class of .Net Core.  
 
-The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom requirements within the ```.ConfigureServices(...)``` method, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
+The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
 
 Also note, that Nano comes with two application implementations, a ```WebApplication``` and a ```ConsoleApplication```, which derives from ```DefaultApplication``` (see application sub-sections).  
 
