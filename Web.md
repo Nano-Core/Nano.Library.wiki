@@ -103,16 +103,10 @@ See [Appendix - App Settings](app-settings) for details about the web section an
 *** 
 
 ### Injected Services
-When building the ```WebHost```, dependencies related to hosting is configured and initialized. This evolves around defining the hosting process, registering urls, managing environments, and so on.  
+When building the ```WebHost```, dependencies related to hosting is configured and initialized. This evolves around defining the process and environment in which the application is executing in.  
 
-Nano configures the following, when building the ```WebHost```.
-* Using kestrel, ```.UseKestrel()```
-* Setting content root, ```.UseContentRoot(path)```
-* Setting environment, ```.UseEnvironment(environment)```
-* Registering configuration instance, ```.UseConfiguration(configuration)```
-* Registering url's, ```.UseUrls(urls)```
-* Configuring shutdown timeout, ```.UseShutdownTimeout(10)```
-* Enabling capture startup errors, ```.CaptureStartupErrors(true)```
+##### Dependencies:  
+* ```Nano.Web.WebOptions```  
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
