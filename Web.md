@@ -30,11 +30,11 @@ public class Program
 *** 
 
 ### Configuration
-The ```Web``` section of the configuration defines behavior related to hosting, environment and application. The section is deserialized into an instance of ```WebOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
+The ```Web``` section of the configuration defines behavior related to the application. The section is deserialized into an instance of ```WebOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See [Appendix - App Settings](app-settings) for details about the web section and the meaning of the variables.
 
-##### App Section
+##### Web Section
 ```json
 "Web": {
   "Hosting": {
