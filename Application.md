@@ -39,6 +39,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
   "Description": null,
   "Version": "1.0.0",
   "TermsOfService": null,
+  "DefaultTimeZone": "UTC",
   "Cultures": {
     "Default": "en-US",
     "Supported": [
