@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Summary](#summary)
+* [Environment](#environment)
 * [Configuration](#configuration)
 * [Start-Up](#start-up)
 * [Build and Run](#build-and-run)
@@ -17,6 +18,13 @@ Nano comes with a concrete ```DefaultApplication``` implementation, deriving dir
 
 ##### Object Model Diagram
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)  
+
+*** 
+
+### Environment
+Nano does neither operate with any environment specific configuration, nor has any environment specific behavior. Everything is controlled by defining environment specific configuration files, ```appsettings.{environment}.json```.  
+
+If differentiation of environment in code is required, the usual environmental variable: ```ASPNETCORE_ENVIRONMENT``` is available. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
 
 *** 
 
