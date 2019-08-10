@@ -80,8 +80,9 @@ This covers the entry point of the application, and how the startup implementati
 
 The static method of ```BaseApplication``` for configuring the application, must be invoked in the ```Main(...)``` method of ```Program``` class. The method has an overload, and may be invoked with or without a generic type paramter, defining the startup class.
 * ```.ConfigureApp(...)```
-* ```.ConfigureApp<TApplication>(...)```
-The method returns a ```WebHostBuilder```, from which additional custom configuration may be appended. 
+* ```.ConfigureApp<TApplication>(...)```  
+
+The methods returns a ```WebHostBuilder```, from which additional custom configuration may be appended. 
 
 ##### Sample Implementation
 ```csharp
