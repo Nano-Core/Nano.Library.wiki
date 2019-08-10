@@ -31,11 +31,11 @@ public class Program
 *** 
 
 ### Configuration
-The ```Console``` section of the configuration defines behavior related to hosting, environment and application. The section is deserialized into an instance of ```ConsoleOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
+The ```Console``` section of the configuration defines behavior related to the application. The section is deserialized into an instance of ```ConsoleOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See [Appendix - App Settings](app-settings) for details about the console section and the meaning of the variables.
 
-##### App Section
+##### Console Section
 ```json
 "Console": 
 {
