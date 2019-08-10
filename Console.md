@@ -37,7 +37,9 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 
 ##### App Section
 ```json
-"Console": {
+"Console": 
+{
+
 }
 ```
 
