@@ -76,7 +76,6 @@ public class MyWorker : DefaultWorker
 }
 ```
 
-
 *** 
 
 ### Injected Services
