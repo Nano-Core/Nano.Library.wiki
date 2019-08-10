@@ -9,16 +9,11 @@
 ### Summary
 In Nano, an application refers to the part of defining, building and running a host process.  
 
-The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, build and then executed. During startup dependencies are registered, and components are configured and initialized. A supplied configuration (```appsettings.json```), allows easy control over the behavior of Nano.  
+The implementation isn't much different from the regular approach, when building .Net Core applications. The ```WebHost``` is being configured, then built and finally executed. During startup dependencies are registered, and components are configured and initialized. The supplied configuration (```appsettings.json```), allows for a fine-grained control over the behavior of these dependencies and components.  
 
-A few abstractions and interfaces are used to control an application. This resembles the ```startup.cs``` class you would normally implement, but includes much more.
+A few abstractions and interfaces are used to control an application. This resembles the ```startup.cs``` class you would normally implement in .Net core, but includes much more. The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application. The abstract class ```BaseApplication```, implements ```IApplication```, and most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, that is responsible for initializing and configuring the application.  
 
-The interface ```IApplication``` defines an application. When building the ```WebHost``` of the application, the interface is injected as dependency, resolving to the type implemented in your application.  
-
-The abstract class ```BaseApplication```, implements ```IApplication```.  
-Most importantly, it contains a static method ```ConfigureApp<TApplication>(...)```, responsible for initializing and configuring dependencies required by Nano.  
-
-The ```DefaultApplication``` class derives from ```BaseApplication```. It's the concrete implementation of the application startup class.  
+Nano comes with a concrete ```DefaultApplication``` implementation, deriving directly from ```BaseApplication```. That is in most cases sufficient, avoiding having to implement a custom implementation ([see more](#start-up)).  
 
 ##### Object Model Diagram
 ![Applications](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Applications.png)  
