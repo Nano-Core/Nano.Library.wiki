@@ -48,6 +48,9 @@ See [Appendix - App Settings](app-settings) for details about the console sectio
 ### Injected Services
 When building the ```ConsoleHost```, dependencies related to hosting is configured and initialized. This evolves around defining the process and environment in which the application is executing in.  
 
+##### Dependencies:  
+* ```Nano.Console.ConsoleOptions```  
+
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
