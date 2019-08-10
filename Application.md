@@ -31,7 +31,7 @@ If differentiation of environment in code is required, the usual environmental v
 ### Configuration
 The ```appsettings.json``` contains the configurational information used by Nano, when initializing and building the application.  
 
-The ```App``` section of the configuration defines behavior related to hosting, environment and application. The section is deserialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
+The ```App``` section of the configuration defines behavior related to the application. The section is deserialized into an instance of ```AppOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
 See [Appendix - App Settings](app-settings) for details about the app section and the meaning of the variables.
 
@@ -57,9 +57,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Start-Up
 The application implementation in nano, is essentially the ```startup.cs``` class of .Net Core.  
 
-The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
-
-The ```DefaultApplication``` doesn't provide any initialization alone, and using it directly would manually require to declare and instantiate one of the ```IHostBuilder``` implementations of .Net Core. Nano provides application implementations for a ```WebApplication``` and a ```ConsoleApplication```. Read more about the different applications in the sub-sections.  
+The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from one of the provided application classes, that in turn derives from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
 
 ##### Sample Implementation
 ```csharp
@@ -76,30 +74,14 @@ public class MyApplication : DefaultApplication
 *** 
 
 ### Build and Run
-This covers the entry point of the application, and how the startup implementation is applied.  
+This covers the entry point of the application, and how the startup implementation is applied and executed.  
 
-The static method of ```BaseApplication``` for configuring the application, must be invoked in the ```Main(...)``` method of ```Program``` class. The method has an overload, and may be invoked with or without a generic type paramter, defining the startup class.
-* ```.ConfigureApp(...)```
-* ```.ConfigureApp<TApplication>(...)```  
+The ```DefaultApplication``` doesn't provide any initialization alone, and using it directly would manually require to declare and instantiate one of the ```IHostBuilder``` implementations of .Net Core. Nano provides application implementations for a ```WebApplication``` and a ```ConsoleApplication```.  
 
-The methods returns a ```WebHostBuilder```, from which additional custom configuration may be appended. 
+The application implementation should include a static method to retrieve an implementation of ```IHostBuilder```. The included application implementations already includes such a method, ```.ConfigureApp(...)```. Invoke the method from the ```Main(...)``` method of ```Program``` class, and configure any additional dependencies inline in the ```ConfigureServices(x => ...)``` method.  
 
-##### Sample Implementation
-```csharp
-public class Program
-{
-    public static void Main()
-    {
-        WebApplication
-            .ConfigureApp()
-            .ConfigureServices(x =>
-            {
-                // Additional dependencies...
-            })
-            .Build()
-            .Run();
-    }
-}
-```
+When having a custom application implementation, either implement your own static method returning the appropriate ```IHostBuilder``` implementation, or use the method of one of the included application implementations. The later, can be accomplished by passing the custom application type as generic parameter, to the ```.ConfigureApp<TApplication>(...)``` method overload of one of the included application implementations.  
+ 
+Read more about the different applications in the sub-sections.  
 
 ***
