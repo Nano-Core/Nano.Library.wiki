@@ -78,10 +78,27 @@ This covers the entry point of the application, and how the startup implementati
 
 The ```DefaultApplication``` doesn't provide any initialization alone, and using it directly would manually require to declare and instantiate one of the ```IHostBuilder``` implementations of .Net Core. Nano provides application implementations for a ```WebApplication``` and a ```ConsoleApplication```.  
 
-The application implementation should include a static method to retrieve an implementation of ```IHostBuilder```. The included application implementations already includes such a method, ```.ConfigureApp(...)```. Invoke the method from the ```Main(...)``` method of ```Program``` class, and configure any additional dependencies inline in the ```ConfigureServices(x => ...)``` method.  
+The application implementation should include a static method to retrieve an implementation of ```IHostBuilder```. The included application implementations already includes such a method, ```.ConfigureApp(...)```. Invoke the method from the ```Main(...)``` method of ```Program``` class, and configure any additional dependencies inline in the ```ConfigureServices(x => ...)``` method. 
 
-When having a custom application implementation, either implement your own static method returning the appropriate ```IHostBuilder``` implementation, or use the method of one of the included application implementations. The later, can be accomplished by passing the custom application type as generic parameter, to the ```.ConfigureApp<TApplication>(...)``` method overload of one of the included application implementations.  
+When having a custom application implementation, either implement your own static method returning the appropriate ```IHostBuilder``` implementation, or use the method of one of the included application implementations. The later, can be accomplished by passing the custom application type as generic parameter, to the ```.ConfigureApp<TApplication>(...)``` method overload of one of the included application implementations, as shown below.
+
+##### Sample implementation
+```csharp
+public class Program
+{
+    public static void Main()
+    {
+        WebApplication
+            .ConfigureApp<MyApplication>()
+            .ConfigureServices(x =>
+            {
+                // Additional dependencies...
+            })
+            .Build()
+            .Run();
+    }
+}
+```
  
-Read more about the different applications in the sub-sections.  
 
 ***
