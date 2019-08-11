@@ -1,18 +1,22 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Registration](#registration)
+* [Environment](#environment)
 * [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
 
 ***
  
 ### Summary
+Configuration follows the regular .Net Core pattern, populating and instance of ```IConfiguration``` from ```appsettings.json```. Individual configuration settings may be overridden from either environmental variables or command-line parameters, as detailed later.  
+
+The configuration is divided into several sections, each controlling the behavior of different parts of Nano. The structure and properties of each section matches an options implementation in code, which is initialized and populated in start-up. Most settings comes with default values, and may be omitted. Though, for improved clarity of the configuration, it's recommended to include them anyway.  
+
+
 The configuration using ```appsettings.{environment}.json```.  
 The environment is determined by the value of ```$ENV:ASPNETCORE_ENVIRONMENT```. Defaults to "Development".  
  
 It's divided into four sections - App, Data, Logging and Eventing. An object model translates to the structure for each section, and all are registered as dependencies during startup, thus available to be injected in your application, if needed.
-
-The majority of variables are associated with a default value, and may be omitted. For improved clarity of the configuration, it's recommended to keep them.  
 
 Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).
 
@@ -27,6 +31,13 @@ Nano comes with a static ```ConfigManager``` implementation. Since all dependenc
 The ```ConfigManager``` defines a property holding the application environment and the base application path.  
 
 ***
+
+### Environment
+Nano does neither operate with any environment specific configuration, nor has any environment specific behavior. Everything is controlled by defining environment specific configuration files, ```appsettings.{environment}.json```.  
+
+If differentiation of environment in code is required, the usual environmental variable: ```ASPNETCORE_ENVIRONMENT``` is available. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
+
+*** 
 
 ### Override Variables
 Configuration variables from ```appsettings.json``` may be overridden.  
