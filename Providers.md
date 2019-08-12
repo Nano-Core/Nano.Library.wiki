@@ -11,7 +11,7 @@ Even though a provider may be omitted in the application, it's rarely the prefer
 
 The behavior and configuration of providers is defined in sections in ```appsettings.json``` file. Their dependencies are registered when building the application, and initialized when the applications starts up.  
 
-The different providers are described in the sub-sections of this. This section emphasizes on registration and initialization of providers in general.  
+The different providers are described in the sub-sections.    
 
 *** 
 
