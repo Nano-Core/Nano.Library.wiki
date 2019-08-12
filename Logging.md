@@ -3,6 +3,7 @@
 * [Configuration](#configuration)
 * [Logging Provider](#logging-provider)
 * [Logging Registration](#logging-registration)
+* [Injected Services](#injected-services)
 
 *** 
 
@@ -59,13 +60,16 @@ Invoke the method ```.AddLogging<TProvider>()```, using the logging provider imp
     x.AddLogging<SerilogProvider>();
 })
 ```
-##### Injected Dependencies
-* ```Microsoft.Extensions.Logging.ILogger```
-* ```Microsoft.Extensions.Logging.ILogger<>```
-* ```Microsoft.Extensions.Logging.ILoggerFactory```
+
+*** 
+
+### Injected Services
+When building the logging provider, dependencies related to the logging is configured and initialized.  
+
+##### Dependencies:  
 * ```Nano.Logging.LoggingOptions```
 * ```Nano.Logging.Interfaces.ILoggingProvider```
 
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
-*** 
+***
