@@ -1,6 +1,5 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Registration](#registration)
 * [Environment](#environment)
 * [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
@@ -16,20 +15,11 @@ Each section and their variables are described in detail, in [Appendix - App Set
 
 ***
 
-### Registration
-When initializing the application, the```IConfiguration``` interface is registered as a dependency, as well as all object models for all Nano configuration sections.  
-
-##### Config Manager
-Nano comes with a static ```ConfigManager``` implementation. Since all dependencies are registered for later injection, it's purpose is mainly for accessing the instance of ```IConfiguration``` internally by Nano, throughout application startup.  
-
-The ```ConfigManager``` defines a property holding the application environment and the base application path.  
-
-***
-
 ### Environment
-Nano does neither operate with any environment specific configuration, nor has any environment specific behavior. Everything is controlled by defining environment specific configuration files, ```appsettings.{environment}.json```.  
+By design Nano is environment neutral, and does neither operate with any environment specific configuration, nor has any environment specific behavior. Everything is defined by having different configurations for different environments, like 
+```appsettings.{environment}.json```. 
 
-If differentiation of environment in code is required, the usual environmental variable: ```ASPNETCORE_ENVIRONMENT``` is available. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
+.Net Core reads the environment variable ```ASPNETCORE_ENVIRONMENT```, and applies the corresponding configuration. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
 
 *** 
 
