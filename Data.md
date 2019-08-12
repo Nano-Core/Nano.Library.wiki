@@ -1,8 +1,8 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Configuration](#configuration)
-* [Data Context](#data-context)
 * [Data Provider](#data-provider)
+* [Data Context](#data-context)
 * [Data Registration](#data-registration)
 * [Table Mappings](#table-mappings)
 * [Query Mappings](#query-mappings)
@@ -58,6 +58,15 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
 
 ***
 
+### Data Provider
+Nano provides several data providers (and more added on request), so usually there is no need to implement a custom data provider for your application.  
+
+Data providers implements the interface ```IDataProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the data provider.  
+
+The data providers currently supported by Nano, can be referenced in the [Appendix - Supported Providers](supported-providers).  
+
+***
+
 ### Data Context
 Create the data context implementation, by deriving a class from ```DefaultDbContext```.  
 
@@ -77,15 +86,6 @@ public class MyDbContext : DefaultDbContext
     }
 }
 ```
-
-***
-
-### Data Provider
-Nano provides several data providers (and more added on request), so usually there is no need to implement a custom data provider for your application.  
-
-Data providers implements the interface ```IDataProvider```. It contains a single method ```Configure(...)```, that is responsible for handling any configuration and setup required for the data provider.  
-
-The data providers currently supported by Nano, can be referenced in the [Appendix - Supported Providers](supported-providers).  
 
 ***
 
