@@ -8,17 +8,11 @@
 ***
  
 ### Summary
-Configuration follows the regular .Net Core pattern, populating and instance of ```IConfiguration``` from ```appsettings.json```. Individual configuration settings may be overridden from either environmental variables or command-line parameters, as detailed later.  
+The configuration follows the regular .Net Core pattern, populating key/values from a configuration provider. Nano defaults to use ```appsettings.json``` as provider, but all or individual settings may be overridden from either environmental variables or command-line parameters, as detailed later.  
 
-The configuration is divided into several sections, each controlling the behavior of different parts of Nano. The structure and properties of each section matches an options implementation in code, which is initialized and populated in start-up. Most settings comes with default values, and may be omitted. Though, for improved clarity of the configuration, it's recommended to include them anyway.  
+The configuration is divided into several sections, each controlling the behavior of different parts of Nano. The structure and properties of each section corresponds to an ```{section}Option``` implementation, and is initialized and populated during application start-up, thus available for later dependency injection, if needed. Most settings comes with a default value, and may be omitted. For improved clarity, it's recommended to include them anyway.  
 
-
-The configuration using ```appsettings.{environment}.json```.  
-The environment is determined by the value of ```$ENV:ASPNETCORE_ENVIRONMENT```. Defaults to "Development".  
- 
-It's divided into four sections - App, Data, Logging and Eventing. An object model translates to the structure for each section, and all are registered as dependencies during startup, thus available to be injected in your application, if needed.
-
-Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).
+Each section and their variables are described in detail, in [Appendix - App Settings](app-settings).  
 
 ***
 
