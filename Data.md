@@ -9,6 +9,7 @@
 * [Caching](#data-caching)
 * [Migration](#data-migration)
 * [Health Checks](#health-checks)
+* [Injected Services](#injected-services)
 
 *** 
 
@@ -102,16 +103,6 @@ By default, the ```BaseDbContext``` dependency is registered to resolve to ```De
 })
 ```
 
-##### Injected Dependencies
-* ```Nano.Data.DataOptions```
-* ```Nano.Data.BaseDbContext```
-* ```Nano.Data.Interfaces.IDataProvider```
-* ```Nano.Services.Data.DefaultDbContext```
-* ```Nano.Services.Interfaces.IService```
-* ```Nano.Services.Interfaces.IServiceSpatial```
-
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).  
-
 ##### Null DbContext
 By default, ```DbContext``` resolves to ```NullDbContext```, which as the name indicates doesn't do anything, except ensuring the dependency will resolve. Registering an data dependency, will override the ```NullDbContext``` with the configured data provider implementation.  
 
@@ -182,5 +173,18 @@ When enabling health-checks in the data section of the confiugration, the applic
 
 The health status of the application, including the data provider, can be found here:  
 * ```http://{host}:{port}/healthz```  
+
+***
+
+### Injected Services
+When building the data provider, dependencies related to data is configured and initialized.   
+
+##### Dependencies:  
+* ```Nano.Data.DataOptions```
+* ```Nano.Data.BaseDbContext```
+* ```Nano.Data.DefaultDbContext```
+* ```Nano.Data.Interfaces.IDataProvider```
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
