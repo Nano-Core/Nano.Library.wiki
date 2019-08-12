@@ -20,7 +20,7 @@ Each section and their variables are described in detail, in [Appendix - App Set
 By design Nano is environment neutral, and does neither operate with any environment specific configuration, nor has any environment specific behavior. Everything is defined by having different configurations for different environments, like 
 ```appsettings.{environment}.json```. 
 
-.Net Core reads the environment variable ```ASPNETCORE_ENVIRONMENT```, and applies the corresponding configuration. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
+.Net Core reads the environment variable ```ASPNETCORE_ENVIRONMENT```, and applies the corresponding configuration. The environment defaults to ```Development```. It's recommended to keep the code environment neutral, and handle differences in configuration and in the deployment pipeline.  
 
 *** 
 
