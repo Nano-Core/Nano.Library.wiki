@@ -3,6 +3,7 @@
 * [Environment](#environment)
 * [Override Variables](#override-variables)
 * [Custom Sections](#custom-sections)
+* [Injected Services](#injected-services)
 
 ***
  
@@ -63,8 +64,15 @@ Last, register the dependency in ```Program.Main()```, passing section name.
 })
 ```
 
-##### Registered dependencies
+***
+
+### Injected Services
+When building the configuration, dependencies related to the different sections as well as any custom sections are configured and initialized.  
+
+##### Dependencies:  
 * ```MyOptions```
 * ```IOptions<MyOptions>```
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
