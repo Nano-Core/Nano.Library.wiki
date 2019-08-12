@@ -6,6 +6,7 @@
 * [Publishing Event](#publishing-event)
 * [Subscription Event Handler](#subscription-event-handler)
 * [Health Checks](#health-checks)
+* [Injected Services](#injected-services)
 
 *** 
 
@@ -63,14 +64,6 @@ Invoke the method ```.AddEventing<TProvider>();```, using the eventing provider 
 })
 ```
 
-##### Injected Dependencies
-* ```Nano.Eventing.EventingOptions```
-* ```Nano.Eventing.Interfaces.IEventing```
-* ```Nano.Eventing.Interfaces.IEventingProvider```
-* ```Nano.Eventing.Interfaces.IEventingHandler<>```  
-
-For a full list of supported dependencies, see [Appendix: Injected Dependencies](injected-dependencies).
-
 ##### Null Eventing
 By default, ```IEventing``` resolves to ```NullEventing```, which as the name indicates doesn't publish or subscribe to anything. Registering an eventing provider dependency, will override the ```NullEventing``` with the configured eventing provider implementation. 
 
@@ -124,5 +117,18 @@ When enabling health-checks in the eventing section of the confiugration, the ap
 
 The health status of the application, including the eventing provider, can be found here:  
 * ```http://{host}:{port}/healthz```  
+
+***
+
+### Injected Services
+When building the eventing provider, dependencies related to eventing is configured and initialized.  
+
+##### Dependencies:  
+* ```Nano.Eventing.EventingOptions```
+* ```Nano.Eventing.Interfaces.IEventing```
+* ```Nano.Eventing.Interfaces.IEventingProvider```
+* ```Nano.Eventing.Interfaces.IEventingHandler<>```  
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
