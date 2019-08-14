@@ -45,12 +45,11 @@ The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdent
 ### Data Mappings
 Nano uses Entity Framework for mapping models to database tables.  
 
-The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```.OnModelCreating(...)``` method. The mapping implementations themselves, should derive from either ```BaseEntityMapping<TEntity>``` or ```DefaultEntityMapping<TEntity>```, depending from which base class the mode is deriving.  
+The [Data Context](Data#data-context) defines the class for managing the database session, and as explained associates models with their mappings, through the ```.OnModelCreating(...)``` method. The mapping implementations themselves, should derive from either ```BaseEntityMapping<TEntity>``` or ```DefaultEntityMapping<TEntity>```, depending which base class the model is deriving from.  
 
 The base mappings implementations, maps the properties of which they are responsible, and additionally set a query filter for ```IsDeleted=0```. 
 
-##### Sample Implementation
-Table mapping.
+##### Table mapping
 ```csharp
 public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 {
@@ -62,8 +61,7 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
     }
 }
 ```
-View mapping.  
-Notice, that there is no default mapping class to derived the implementation from, as there is no common mappings when mapping read-only views.  
+##### View mapping
 ```csharp
 public class MyEntityMapping : BaseEntityQueryMapping<MyEntity>
 {
@@ -73,6 +71,7 @@ public class MyEntityMapping : BaseEntityQueryMapping<MyEntity>
     }
 }
 ```
+Notice, that there is no default mapping class to derived the implementation from, as there is no common mappings when mapping read-only views.  
 
 ***
 ### Query Criteria
