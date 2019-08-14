@@ -6,6 +6,7 @@
 * [Data Registration](#data-registration)
 * [Table Mappings](#table-mappings)
 * [Query Mappings](#query-mappings)
+* [Triggers](#triggers)
 * [Caching](#data-caching)
 * [Migration](#data-migration)
 * [Health Checks](#health-checks)
@@ -142,6 +143,44 @@ protected override void OnModelCreating(ModelBuilder builder)
         .AddMappingView<MyEntity, MyEntityMapping>();
 }
 ```
+
+***
+
+### Triggers
+Nano supports mapping triggers for the models. 
+Note, these triggers are executed on code-level, as part of saving changes to the context of Entity Framework, and not to be confused with database triggers. The implementation is based on the [EntityFramework.Triggers](https://github.com/NickStrupat/EntityFramework.Triggers) library, recommended by Microsoft.  
+
+The triggers are defined as part of the mapping implementation, and may be associated with either insert, update and delete. Furthermore, the action can be invoked either before or after the triggering action.  
+
+##### Sample Implementation
+```csharp
+public class MyEntityMapping : DefaultEntityMapping<MyEntity>
+{
+    public override void Map(EntityTypeBuilder<MyEntity> builder)
+    {
+        base.Map(builder);
+        
+        builder
+            .OnUpdated(entry =>
+            {
+                var dbContext = entry.Context;
+                var entity = entry.Entity;
+
+                // action implementation.
+            });
+    }
+}
+```
+
+Nano supports the following triggers.  
+* On Inserted
+* On Inserting
+* On Updated
+* On Updating
+* On Deleted
+* On Deleting
+
+For more details about triggers and how to use them, consult the docucmenation of [EntityFramework.Triggers](https://github.com/NickStrupat/EntityFramework.Triggers).  
 
 ***
 
