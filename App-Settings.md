@@ -293,6 +293,7 @@ Default values listed.
 ```json
 "Security": {
     "IsEnabled": false,
+    "IsAuthControllerEnabled": false, 
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
