@@ -16,7 +16,7 @@ Default values listed.
 "App": {
     "Name": "Application",
     "Description": null,
-    "Version": "1.0.0",
+    "Version": "1.0.0.0",
     "TermsOfService": null, 
     "DefaultTimeZone": "UTC",
     "Cultures": {
