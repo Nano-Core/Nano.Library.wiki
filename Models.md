@@ -3,7 +3,6 @@
 * [Object Model](#object-model)
 * [Data Mappings](#data-mappings)
 * [Query Criteria](#query-criteria)
-* [Import Annotations](#import-annotations)
 * [Include Annotations](#include-annotations)
 * [Eventing Annotations](#eventing-annotations)
 * [Validation Annotations](#validation-annotations)
@@ -18,8 +17,6 @@ Models, also referred to as entities, represent the definitions of data in the a
 Derive a model implementation from ```DefaultEntity```, and inherit the default probabilities of Nano models. Alternatively, derive models directly from the underlying interfaces and abstractions implemented by ```DefaultEntity```, for greater flexibility and control over the model implementations. 
 
 Through the data mapping implementations, models are associated with a data context. Model represents tables and their properties columns, in the database.  
-
-Models may be annotated with attributes for validation, data import and/or eventing.  
 
 ***
 
@@ -106,25 +103,7 @@ public class MyQueryCriteria : DefaultQueryCriteria
 }
 ```
 
-*** 
-
-### Import Annotations
-Annotating a model with the ```DataImportAttribute(...)```, will instruct Nano to import data from the source downloaded from the url passed to it`s constructor, during application startup. Note, that this only happens when the database is created the first time.  
-
-Ensure, that the source can be serialized into a list of the type annotated by the attribute.  
-
-The features is mostly used when operating with in-memory databases, and data should be seeded every time the application starts up.  
-
-##### Sample Implementation
-```csharp
-[DataImport("myurl")]
-public class MyEntity : DefaultEntity
-{
-
-}
-```
-
-*** 
+***
 
 ### Include Annotations
 Annotating a property with the ```IncludeAttribte```, instructs the repository layer to fetch additional data when querying the entity. It works similar to the ```IQueryable.Include(...)``` extension, but allows for design-time definition. The property must be a class and have a navigation relations, otherwise the annotation is ignored.   
