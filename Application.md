@@ -99,7 +99,9 @@ public class Program
 ### Background Jobs
 Nano supports running background jobs upon start-up.  
 
-Derive an implementation from the abstract ```BaseStartupTask```, and the task dependency will automatically be registered and started during application start-up. The ```BaseStartupTask``` implements ```IHostedService``` abstractly, and contains a mechanism for controlling the number of background tasks running, ensuring proper completion when application shuts down.  
+Derive an implementation from the abstract ```BaseStartupTask```, and the task dependency will automatically be registered and started during application start-up.  
+
+The ```BaseStartupTask``` implements ```IHostedService``` abstractly, and contains a mechanism for controlling the number of background tasks running, ensuring proper completion when application shuts down.  
 
 ***
 
