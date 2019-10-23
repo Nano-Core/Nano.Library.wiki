@@ -5,7 +5,6 @@
 * [Query Criteria](#query-criteria)
 * [Include Annotations](#include-annotations)
 * [Eventing Annotations](#eventing-annotations)
-* [Validation Annotations](#validation-annotations)
 * [Audit](#audit)
 * [Soft Delete](#soft-delete)
 
@@ -131,22 +130,6 @@ public class MyEntity : DefaultEntity
 ```
 
 **NOTE**: Avoid sharing models having ```SubscribeAttribute```, with other Nano services, as the eventing subscription will be initialized unintentionally for that service as well.  
-
-***
-
-### Validation Annotations
-The standard model state validation from .Net Core applies.  See [Model Validation](controllers#model-validation) for further details.  
-
-Nano implements a attribute for validating a phone number, the ```PhoneNumberAttribute```.  
-
-##### Sample Implementation
-```csharp
-public class MyEntity : DefaultEntity
-{
-    [PhoneNumber]
-    public virtual string PhoneNumber { get; set; }
-}
-```
 
 ***
 
