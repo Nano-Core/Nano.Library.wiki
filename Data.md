@@ -4,7 +4,7 @@
 * [Data Provider](#data-provider)
 * [Data Context](#data-context)
 * [Data Registration](#data-registration)
-* [Data Mappings](#table-mappings)
+* [Data Mappings](#data-mappings)
 * [Triggers](#triggers)
 * [Caching](#data-caching)
 * [Migration](#data-migration)
