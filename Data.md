@@ -4,8 +4,7 @@
 * [Data Provider](#data-provider)
 * [Data Context](#data-context)
 * [Data Registration](#data-registration)
-* [Table Mappings](#table-mappings)
-* [Query Mappings](#query-mappings)
+* [Data Mappings](#table-mappings)
 * [Triggers](#triggers)
 * [Caching](#data-caching)
 * [Migration](#data-migration)
@@ -109,7 +108,7 @@ By default, ```DbContext``` resolves to ```NullDbContext```, which as the name i
 
 ***
 
-### Table Mappings
+### Data Mappings
 The models in the application, needs to be mapped and known to the data context.  
 
 When having both the model and the mapping, those needs to be associated. In the overridden method ```OnModelCreating(...)``` of the data context implementation, the method ```.AddMapping<MyEntity, MyEntityMapping>()``` to be invoked for each model / mappings pair in the application.  
@@ -124,23 +123,6 @@ protected override void OnModelCreating(ModelBuilder builder)
 
     builder
         .AddMapping<MyEntity, MyEntityMapping>();
-}
-```
-***
-
-### Query Mappings
-Query mappings, are read-only predefined queries mapped to database views.  
-
-The details about query model mappings is covered in [Models - Data Mappings](models#data-mappings).  
-
-##### Sample Implementation 
-```csharp
-protected override void OnModelCreating(ModelBuilder builder)
-{
-    base.OnModelCreating(builder);
-
-    builder
-        .AddMappingView<MyEntity, MyEntityMapping>();
 }
 ```
 
