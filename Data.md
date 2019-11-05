@@ -7,7 +7,7 @@
 * [Data Mappings](#data-mappings)
 * [Triggers](#triggers)
 * [Caching](#data-caching)
-* [Migration](#data-migration)
+* [Migration](#migration)
 * [Health Checks](#health-checks)
 * [Injected Services](#injected-services)
 
