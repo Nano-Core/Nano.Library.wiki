@@ -168,6 +168,9 @@ The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserM
 
 #### Methods
 The ```IdentityManager``` contains the following methods:
+* **```GetExternalProviderSchemesAsync```** Gets all the configured external provider schemes.
+* **```GetExternalProviderInfoAsync```** Gets the external provider info for a login instance.
+
 * **```SignInAsync```** Signs in the user.
 * **```SignInExternalAsync```** Signs in a use with external login info.
 * **```SignOutAsync```** Logs out a user.
@@ -179,8 +182,7 @@ The ```IdentityManager``` contains the following methods:
 * **```ResetPasswordAsync```** Resets the password of a user.
 * **```SetPasswordAsync```** Sets a password for a user.
 * **```SetUsernameAsync```** Sets a username for a user.
-* **```RemoveExternalLoginAsync```** Removes the extenral login of a user.
-* **```GetExternalSchemesAsync```** Gets all the configured external logins schemes.
+* **```RemoveExternalLoginAsync```** Removes the external login of a user.
 * **```GenerateChangeEmailTokenAsync```** Generates an change email token for a user.
 * **```GenerateConfirmEmailTokenAsync```** Generates an email confirmation token for a user.
 * **```GenerateResetPasswordTokenAsync```** Generates an reset password token for a user. 
