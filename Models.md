@@ -69,7 +69,6 @@ public class MyEntityMapping : BaseEntityViewMapping<MyEntity>
     }
 }
 ```
-Notice, that there is no default mapping class to derived the implementation from, as there is no common mappings when mapping read-only views.  
 
 ***
 ### Query Criteria
