@@ -5,6 +5,8 @@
 * [Data Context](#data-context)
 * [Data Registration](#data-registration)
 * [Data Mappings](#data-mappings)
+* [Auditing](#auditing)
+* [Soft Delete](#soft-delete)
 * [Triggers](#triggers)
 * [Caching](#data-caching)
 * [Migration](#migration)
