@@ -5,8 +5,6 @@
 * [Query Criteria](#query-criteria)
 * [Include Annotations](#include-annotations)
 * [Eventing Annotations](#eventing-annotations)
-* [Audit](#audit)
-* [Soft Delete](#soft-delete)
 
 *** 
 
