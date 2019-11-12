@@ -133,31 +133,3 @@ public class MyEntity : DefaultEntity
 **NOTE**: Avoid sharing models having ```SubscribeAttribute```, with other Nano services, as the eventing subscription will be initialized unintentionally for that service as well.  
 
 ***
-
-### Audit
-When audit is enabled in the data section of the configuration, changes to all entities deriving from ```IEntity``` will be tracked. Auditting happens automatically and is executed asynchronously, to avoid impacting the response time.  
-
-Two additional tables are created in the database for audit data storage. 
-* ```__EFAudit```
-* ```__EFAuditProperties```  
-The tables are created even when ```UseAudit``` is disabled, but they will remain empty. This is in order to be able to switch at a later time, without having to worry about database migrations. The frist, contains a row for each change made to an entity, while the second stores one row for each property of the entity.  
-
-To include a model for audit, just implement the empty interface ```IEntityAuditable```. Though normally this isn't required explicitly as all models is included when deriving from ```DefaultEntity``` and auditing is enabled for the application.  
-To exclude models implement the ```IEntityAuditableNegated``` or ```ExcludeAttribute```
-
-The audit implementation is based on the [EntityFramework Plus](https://github.com/zzzprojects/EntityFramework-Plus) project.
-
-***
-
-### Soft Delete
-In order for soft deletion to be enabled, it much be enabled in the data section of the configuration.  
-
-When implementing the interface ```IEntityDeletableSoft```, or when deriving a model implementation from the ```DefaultEntity```, the entity will be soft deleted when removed from the data context. When soft deleted, the data doesn't get removed, but the row gets flagged as deleted, and filtered out in future queries.  
-
-##### Unique Indexes
-When dealing with soft deleted entities, together with unique indexes, a conflict can arise having one or more deleted entities with duplicate unique values. Nano automatically adjusts unique indexes, appending the ```IsDeleted``` property. This is with the exception of the property defined as primary key.
-
-##### Cascade Delete
-Opposite of using regular delete, soft-deleting entities doesn't support cascading deletes.
-
-***
