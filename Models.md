@@ -59,10 +59,12 @@ public class MyEntityMapping : DefaultEntityMapping<MyEntity>
 ```
 ##### View mapping
 ```csharp
-public class MyEntityMapping : BaseEntityQueryMapping<MyEntity>
+public class MyEntityMapping : BaseEntityViewMapping<MyEntity>
 {
     public override void Map(EntityTypeBuilder<MyEntity> builder)
     {
+        base.Map(builder);
+
         // Entity Framework mapping.
     }
 }
