@@ -302,10 +302,7 @@ It's possible to derive form the ```BaseApi``` abstract implementation, though t
     "Root": "api",
     "Port": 80,
     "UseSsl": false,
-    "UseExposeErrors": false,
-    "Login": {
-        "Username": "myUsername",
-        "Password": "myPassword"
+    "UseExposeErrors": false
 }
 ```
   
