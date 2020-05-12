@@ -35,13 +35,11 @@ Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
 Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
-Add | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
+Add Many | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
-Update | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
-Update | ```void UpdateManyAsync<IEntityUpdatable>(expression);``` | Updates all the entities satisfying the provided expression.
-Update | ```void UpdateManyAsync<TEntity, TCriteria>(criteria, update)```| Updates the entities satisfying the query.
+Update Many | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
-Add / Update | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
+Add / Update Many | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
 Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
 Delete | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
 Delete | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
