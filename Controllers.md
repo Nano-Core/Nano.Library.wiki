@@ -94,7 +94,6 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Edit (GET)```, get the html 'edit' view.
 * ```Edit (POST / PUT)```, update a model.
 * ```Edit Many (POST / PUT)```, update many models.
-* ```Edit Many Query (POST / PUT)```, update many models based on a query.
 * ```Delete (POST / DELETE)```, gets the html 'delete' view.
 * ```Delete (POST / DELETE)```, delete a model.
 * ```Delete Many (POST / DELETE)```, delete many models.
