@@ -46,9 +46,9 @@ Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes th
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
 Delete Many | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
-Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(entities);``` | Bulk deletes the provided array of entities.
-Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(expression);``` | Bulk deletes all the entities satisfying the provided expression.
-Delete Many Bulk | ```void DeleteManyBulkAsync<TEntity, TCriteria>(critiera)```| Bulk deletes all the entities satisfying the provided criteria.
+Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(entities);``` | Bulk deletes (hard) the provided array of entities.
+Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(expression);``` | Bulk deletes (hard) all the entities satisfying the provided expression.
+Delete Many Bulk | ```void DeleteManyBulkAsync<TEntity, TCriteria>(critiera)```| Bulk deletes (hard) all the entities satisfying the provided criteria.
 Count | ```void CountAsync<TEntity>(criteria)```| Gets the count of elements satisfying the provided criteria.
 Count | ```void CountAsync<TEntity>(expression)```| Gets the count of elements satisfying the provided expression.
 Sum | ```void SumAsync<TEntity>(whereExpr, sumExpr)```| Gets the sum of a property, of elements satisfying the provided expression.
