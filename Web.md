@@ -76,15 +76,25 @@ See [Appendix - App Settings](app-settings) for details about the web section an
         "IsEnabled": true, 
         "Timeout": "00:20:00"
       },
-      "ReferrerPolicyHeader": "Disabled",
-      "FrameOptionsPolicyHeader": "Disabled",
-      "XssProtectionPolicyHeader": "Disabled",
-      "UseHealthCheck": true,
-      "UseHealthCheckUI": true,
+      "HealthCheck": {
+        "EvaluationInterval": 10,
+        "FailureNotificationInterval": 60,
+        "UseHealthCheck": true,
+        "UseHealthCheckUI": true,
+        "WebHooks": [
+        {
+          "Name": null,
+          "Url": null,
+          "Payload": null
+        }] 
+      },
       "Certificate": {
         "Path": null,
         "Password": null
-      }
+      },
+      "ReferrerPolicyHeader": "Disabled",
+      "FrameOptionsPolicyHeader": "Disabled",
+      "XssProtectionPolicyHeader": "Disabled"
     },
     "Documentation": {
       "Contact": {
