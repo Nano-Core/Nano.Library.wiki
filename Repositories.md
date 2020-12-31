@@ -27,23 +27,29 @@ Type | Method | Description
 --------------|-------------|-------------
 Get | ```IEntity GetAsync<IEntity, TIdentity>(key)``` | Finds the entity with the provided unique key. Overloads exists for ```int```, ```long```, ```string``` and ```Guid``` (to avoid specify the ```TIdentity``` type parameter.
 Get First | ```IEntity GetFirstAsync<IEntity>(expression);``` | Finds the first entity, matching the expression.
-Get First | ```TEntity GetFirstAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds the first entity satisfying the criteria.
+Get First | ```TEntity GetFirstAsync<TEntity, TCriteria>(IQuery<TCriteria> criteria)``` | Finds the first entity satisfying the criteria.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(keys);``` | Finds all entities with a key in the provided keys array.
 Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity>(query)``` | Finds all entities satisfying the query.
-Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> query)``` | Finds all entities satisfying the criteria.
+Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCriteria> criteria)``` | Finds all entities satisfying the criteria.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
 Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
 Add Many | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
+Add Many Bulk | ```void AddManyBulkAsync<IEntityCreatable>(entities)``` | Bulk adds the provided array of entities. 
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
 Update Many | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
+Update Many Bulk | ```void UpdateManyBulkAsync<IEntityCreatable>(entities)``` | Bulk updates the provided array of entities. 
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
 Add / Update Many | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
 Delete | ```void DeletableDeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
-Delete | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
-Delete | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
-Delete | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
+Delete Many | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
+Delete Many | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
+Delete Many | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
+Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(entities);``` | Bulk deletes the provided array of entities.
+Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(expression);``` | Bulk deletes all the entities satisfying the provided expression.
+Delete Many Bulk | ```void DeleteManyBulkAsync<TEntity, TCriteria>(critiera)```| Bulk deletes all the entities satisfying the provided criteria.
+Count | ```void CountAsync<TEntity>(criteria)```| Gets the count of elements satisfying the provided criteria.
 Count | ```void CountAsync<TEntity>(expression)```| Gets the count of elements satisfying the provided expression.
 Sum | ```void SumAsync<TEntity>(whereExpr, sumExpr)```| Gets the sum of a property, of elements satisfying the provided expression.
 Average | ```void AverageAsync<TEntity>(whereExpr, sumExpr)```| Gets the average of a property, of elements satisfying the provided expression.
