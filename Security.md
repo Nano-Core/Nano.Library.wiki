@@ -60,7 +60,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "RequireLowercase": false,
         "RequireUppercase": false,
         "RequiredLength": 5,
-        "RequiredUniqueCharecters": 0
+        "RequiredUniqueCharacters": 0
     },
     "ExternalLogins": [
         {
