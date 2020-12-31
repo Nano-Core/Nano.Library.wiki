@@ -263,7 +263,7 @@ var settings = new JsonSerializerSettings
 };
 ```
 
-When serializing responses, if lazy-loading entities is enabled in data configuration, it's disabled. This ensures that data will no longer be fetched, but only existing data in the change-tracker of the data context is serialized.  
+When serializing responses, if lazy-loading entities is enabled in data configuration, it's disabled. This ensures that data will not be lazy fetched when the serializer navigates relational properties, but only data existing in the change-tracker will be serialized.  
 
 ***
 
