@@ -97,7 +97,7 @@ Default values listed.
         "Session": {
             "IsEnabled": true, 
             "Timeout": "00:20:00"
-          },
+        },
         "HealthCheck": {
           "EvaluationInterval": 10,
           "FailureNotificationInterval": 60,
@@ -110,14 +110,14 @@ Default values listed.
               "Payload": null
             }
           ] 
-        }
+        },
         "Certificate": {
             "Path": null,
             "Password": null
-        }
+        },
         "ReferrerPolicyHeader": "Disabled",
         "FrameOptionsPolicyHeader": "Disabled",
-        "XssProtectionPolicyHeader": "Disabled",
+        "XssProtectionPolicyHeader": "Disabled"
     },
     "Documentation": {
         "Contact": {
