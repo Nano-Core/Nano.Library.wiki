@@ -338,7 +338,7 @@ Default values listed.
         "RequireLowercase": true,
         "RequireUppercase": true,
         "RequiredLength": 12,
-        "RequiredUniqueCharecters": 3
+        "RequiredUniqueCharacters": 3
     },
     "ExternalLogins": [
         {
