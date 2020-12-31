@@ -17,6 +17,7 @@ Supported data providers.
 ### Logging
 Supported logging providers.
 * ```SerilogProvider```
+* ```Log4NetProvider```
 
 ***
 
