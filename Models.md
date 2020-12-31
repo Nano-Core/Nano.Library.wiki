@@ -29,7 +29,7 @@ The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identi
 ##### Object Model Interfaces Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
-The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created.  
+The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created. Alternatively, use the ```DefaultEntity<TIdentity>```, if the default implementation using Guid as identity isn't desired.  
 
 ##### Object Model Base Classes Diagram
 ![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Classes.png)
