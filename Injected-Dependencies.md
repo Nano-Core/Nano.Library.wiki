@@ -33,6 +33,4 @@ The following dependencies are registered by Nano during application startup, an
 ### System Dependencies
 Inspect the ```IServiceCollection``` for details about the dependencies registered by .NET Core and included packages.  
 
-When enabling debug logging, Nano logs all dependencies registered during startup. Consult that log statement for further details dependencies not directly related to Nano.  
-
 ***
