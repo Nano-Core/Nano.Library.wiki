@@ -37,7 +37,6 @@ See [Appendix - App Settings](app-settings) for details about the web section an
 ##### Web Section
 ```json
   "Web": {
-    "CompatabilityVersion": "Version_2_2", 
     "Hosting": {
       "Root": "api",
       "Ports": [
