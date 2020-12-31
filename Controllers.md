@@ -100,14 +100,17 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 
 ##### Auth Actions
-* A ```login``` authenticating a user and returns an access token (jwt).  
-* A ```logoff``` logs off the user.
-* A ```external/login``` login using external login provider.
-* A ```external/schemes``` Returning all configured external login providers.
+* ```login``` authenticating a user and returns an access token (jwt).  
+* ```logoff``` logs off the user.
+* ```external/login``` login using external login provider.
+* ```external/schemes``` Returning all configured external login providers.
 
 ##### Home Actions
-* An ```index``` Ping.
-* A ```language``` Sets a preferred culture in a cookie.
+* ```index``` Ping.
+* ```language``` Sets the language in a cookie, for use with following requests.
+* ```services``` Get Services. The services dependencies registered during application start-up.  
+* ```timezone``` Sets the timezone in a cookie, for use with following requests.  
+* ```user``` Get information about the current user.  
 
 ##### Identity Actions
 * ```signup``` Registers a new user.
