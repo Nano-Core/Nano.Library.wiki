@@ -59,7 +59,6 @@ Default values listed.
 
 ```json
 "Web": {
-    "CompatabilityVersion": "Version_2_2", 
     "Hosting": {
         "Root": "api",
         "Ports": [
