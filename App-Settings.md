@@ -98,15 +98,26 @@ Default values listed.
             "IsEnabled": true, 
             "Timeout": "00:20:00"
           },
-        "ReferrerPolicyHeader": "Disabled",
-        "FrameOptionsPolicyHeader": "Disabled",
-        "XssProtectionPolicyHeader": "Disabled",
-        "UseHealthCheck": true,
-        "UseHealthCheckUI": true,
+        "HealthCheck": {
+          "EvaluationInterval": 10,
+          "FailureNotificationInterval": 60,
+          "UseHealthCheck": true,
+          "UseHealthCheckUI": true,
+          "WebHooks": [
+            {
+              "Name": null,
+              "Url": null,
+              "Payload": null
+            }
+          ] 
+        }
         "Certificate": {
             "Path": null,
             "Password": null
         }
+        "ReferrerPolicyHeader": "Disabled",
+        "FrameOptionsPolicyHeader": "Disabled",
+        "XssProtectionPolicyHeader": "Disabled",
     },
     "Documentation": {
         "Contact": {
@@ -121,13 +132,6 @@ Default values listed.
     }
 }
 ```
-**```CompatabilityVersion```**  
-The mvc compatibility version. Possible values are all values supported by Microsoft.  
-Possible values are:
-  * ```Version_2_0```
-  * ```Version_2_1```
-  * ```Version_2_2```
-  * ```Latest```
 
 **```Hosting```**  
 The configurable hosting parameters.  
@@ -158,9 +162,18 @@ The configurable hosting parameters.
   * **```UseNoODP```** Instructs search engines to not use information from the Open Directory Project for the page’s title or snippet.
   * **```UseNoTranslate```** Instructs search engines to not offer translation of the page in search results (Google only).
   * **```UseNoImageIndex```** Instructs search engines to not index images on the page (Google only).
-* **```Session```** .  
+* **```Session```**   
   * **```IsEnabled```** Enables or disables the use of session.  
   * **```Timeout```** The timeout value used for the session.  
+* **```HealthCheck```**  
+  * **```EvaluationInterval```** The evaluation interval for invoking health-check. Default: 10.  
+  * **```FailureNotificationInterval```** The time interval between failure notifications. Default: 60.   
+  * **```UseHealthCheck```** Enables the health check of the application.
+  * **```UseHealthCheckUI```** Enables the health check UI to be included in the application.
+  * **```WebHooks```**   
+    * **```Name```** The name of the webhook.  
+    * **```Url```** The url.  
+    * **```Name```** The Payload to be sent to the webhook.  
 * **```ReferrerPolicyHeader```** Adds ```Referrer-Policy: {value}```. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-referrerpolicy.html).  
 
 | Configuration  | Resulting header |
@@ -192,9 +205,8 @@ The configurable hosting parameters.
 | FilterEnabled | X-XSS-Protection: 1 |
 | FilterEnabledBlockMode | X-XSS-Protection: 1; mode=block |
 
-* **```UseHealthCheck```** Enables the health check of the application.
-* **```UseHealthCheckUI```** Enables the health check UI to be included in the application.
-configuration.  
+
+
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
