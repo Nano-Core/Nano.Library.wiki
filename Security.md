@@ -25,8 +25,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ##### Security Section
 ```
 "Security": {
-    "IsEnabled": false,
-    "IsAuthControllerEnabled": false, 
+    "IsAuth": false,
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
