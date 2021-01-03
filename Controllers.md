@@ -311,7 +311,7 @@ It's possible to derive form the ```BaseApi``` abstract implementation, though t
 Methods are available for all nano controller actions, such as finding, querying, adding, deleting and updating. Additionally, the api-client contains a custom action implementation, where both controller and action can be set at execution-time.  
 
 #### Authentication
-Authentication happens under-the-hood, when using the api-client implementation. By default, the jwt-token of the authorization request header, is passed along. If the service being invoked, shares the same issuer, audience and secret key, the token can be used to authenticate. if no token is present, the login credentials supplied in the configuration of the api-client options is used.  
+Authentication happens under-the-hood, when using the api-client implementation. By default, the jwt-token of the authorization request header, is passed along. If the service being invoked, shares the same issuer, audience and secret key, the token can be used for authorization. If the endpoint is anonymous, an authentication request is first made, using the login defined in the ```ApiOptions```, and that token is used to invoke the request. This is to ensure that if the outer service is anonymous, it allows invocations to the nested service.  
 
 #### Url Conventions
 When Nano is building the url to invoke, the base part is made up from the properties on ```ApiOptions```, like this.
