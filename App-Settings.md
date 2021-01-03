@@ -303,8 +303,7 @@ A template for a connection-string is shown in the sample below. Any valid conne
 Default values listed.
 ```json
 "Security": {
-    "IsEnabled": false,
-    "IsAuthControllerEnabled": false, 
+    "IsAuth": false, 
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
@@ -349,8 +348,8 @@ Default values listed.
     ]  
 }
 ```
-**```IsEnabled```**  
-Enables identity authentication and authorization. When disabled the application can be accessed anonymously.  
+**```IsAuth```**  
+Enables identity authentication and authorization.  
 
 **```Jwt```** The configurable jwt parameters.  
 * **```Issuer```** The jwt token issuer.  
