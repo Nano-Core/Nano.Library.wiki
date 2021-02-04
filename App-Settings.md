@@ -15,6 +15,7 @@ Default values listed.
 ```json
 "App": {
     "Name": "Application",
+    "EntryPoint": null  
     "Description": null,
     "Version": "1.0.0.0",
     "TermsOfService": null, 
@@ -30,6 +31,9 @@ Default values listed.
 **```Name```**  
 The name of the application.  
 Used with swagger-gen documentation.  
+
+**```EntryPoint```**  
+The entry point assembly of of the application.  
 
 **```Description```**  
 A description of the application.  
@@ -71,6 +75,7 @@ Default values listed.
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
+        "UseContentTypeOptions": false, 
         "Hsts": {
             "IsEnabled": false, 
             "MaxAge": null,
@@ -140,8 +145,9 @@ The configurable hosting parameters.
 * **```AllowedOrigins```** The allowed origins. Defaults to _"*"_ (any).  
 * **```UseHttpsRewrite```** Automatically redirects insecure (http) requests to secure (https) requests.
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
-* **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarwed headers.
+* **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarded headers.
 * **```UseResponseCompression```** Enables compression of http GET responses.
+* **```UseContentTypeOptions```** Enables x-content-type-options header.
 * **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
   * **```IsEnabled```** Enables or disables the use of Hsts.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
