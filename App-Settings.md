@@ -15,7 +15,7 @@ Default values listed.
 ```json
 "App": {
     "Name": "Application",
-    "EntryPoint": null  
+    "EntryPoint": null,
     "Description": null,
     "Version": "1.0.0.0",
     "TermsOfService": null, 
