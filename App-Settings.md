@@ -269,28 +269,34 @@ The configurable hosting parameters.
 * **```Csp```** Adds CSP (Content Security Policy) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-csp.html).  
   * **```BlockAllMixedContent```**  Directive prevents loading any assets over HTTP when the page uses HTTPS.  
   * **```UpgradeInsecureRequests```** Directive instructs user agents to treat all of a site's insecure URLs (those served over HTTP) as though they have been replaced with secure URLs (those served over HTTPS).  
-  * **```Defaults```** Directive
-  * **```Styles```** 
-  * **```Scripts```** 
-  * **```Objects```** 
-  * **```Images```** 
-  * **```Media```** 
-  * **```Frames```** 
-  * **```FrameAncestors```** 
-  * **```Fonts```** 
-  * **```Connections```** 
-  * **```BaseUris```** 
-  * **```Children```** 
-  * **```Forms```** 
-  * **```Manifests```** 
-  * **```Workers```** 
-
+  * **```Defaults```** Default Directive (fallback).  
+  * **```Styles```** Directive specifies valid sources for styles.  
+  * **```Scripts```** Directive specifies valid sources for Scripts.   
+  * **```Objects```** Directive specifies valid sources for Objects.  
+  * **```Images```** Directive specifies valid sources for Images.  
+  * **```Media```** Directive specifies valid sources for Media.  
+  * **```Frames```** Directive specifies valid sources for Frames.  
+  * **```FrameAncestors```** Directive specifies valid sources for Frame Ancestors.  
+  * **```Fonts```** Directive specifies valid sources for Fonts.  
+  * **```Connections```** Directive specifies valid sources for Connections.  
+  * **```BaseUris```** Directive specifies valid sources for base Uri's.  
+  * **```Children```** Directive specifies valid sources for Children.  
+  * **```Forms```** Directive specifies valid sources for Forms.  
+  * **```Manifests```** Directive specifies valid sources for Manifests.  
+  * **```Workers```** Directive specifies valid sources for Workers.  
   * **```Sandbox```** 
-  * **```ReportUris```** 
-  * **```PluginTypes```** 
-
-HERE HERE
-
+    * **```AllowForms```** Allows the page to submit forms. If this keyword is not used, this operation is not allowed.  
+    * **```AllowModals```** Allows the page to open modal windows.  
+    * **```AllowOrientationLock```** Allows the page to disable the ability to lock the screen orientation.  
+    * **```AllowPointerLock```** Allows the page to use the Pointer Lock API.  
+    * **```AllowPopups```** Allows popups.  
+    * **```AllowPopupsToEscapeSandbox```** Allows a sandboxed document to open new windows without forcing the sandboxing flags upon them.  
+    * **```AllowPresentation```** Allows embedders to have control over whether an iframe can start a presentation session.  
+    * **```AllowSameOrigin```** Allows the content to be treated as being from its normal origin.  
+    * **```AllowScripts```** Allows the page to run scripts (but not create pop-up windows).  
+    * **```AllowTopNavigation```** Allows the page to navigate (load) content to the top-level browsing context.  
+  * **```ReportUris```** Directive instructs the user agent to report violation attempts.  
+  * **```PluginTypes```** Directive restricts the set of plugins that can be embedded into a document.  
 * **```Cache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
   * **```IsEnabled```** Enables or disables the use of caching.
   * **```MaxBodySize```** The maximum size in Mega Bytes (MB).
