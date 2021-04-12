@@ -266,6 +266,31 @@ The configurable hosting parameters.
   * **```MaxAge```** The maximum age (timespan). Header: ```max-age={value}```.
   * **```Preload```** Whether the ```preload="true"``` header should be added to the Hsts configuration.  
   * **```IncludeSubdomains```** Whether the ```includeSubdomains="true"``` header should be added to the Hsts 
+* **```Csp```** Adds CSP (Content Security Policy) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-csp.html).  
+  * **```BlockAllMixedContent```**  Directive prevents loading any assets over HTTP when the page uses HTTPS.  
+  * **```UpgradeInsecureRequests```** Directive instructs user agents to treat all of a site's insecure URLs (those served over HTTP) as though they have been replaced with secure URLs (those served over HTTPS).  
+  * **```Defaults```** Directive
+  * **```Styles```** 
+  * **```Scripts```** 
+  * **```Objects```** 
+  * **```Images```** 
+  * **```Media```** 
+  * **```Frames```** 
+  * **```FrameAncestors```** 
+  * **```Fonts```** 
+  * **```Connections```** 
+  * **```BaseUris```** 
+  * **```Children```** 
+  * **```Forms```** 
+  * **```Manifests```** 
+  * **```Workers```** 
+
+  * **```Sandbox```** 
+  * **```ReportUris```** 
+  * **```PluginTypes```** 
+
+HERE HERE
+
 * **```Cache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
   * **```IsEnabled```** Enables or disables the use of caching.
   * **```MaxBodySize```** The maximum size in Mega Bytes (MB).
