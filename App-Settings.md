@@ -62,7 +62,7 @@ The cultures supported by the application for requests and user-interface.
 Default values listed.
 
 ```json
-"Web": {
+  "Web": {
     "Hosting": {
         "Root": "api",
         "Ports": [
