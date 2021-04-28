@@ -256,7 +256,6 @@ The configurable hosting parameters.
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
 * **```AllowedOrigins```** The allowed origins. Defaults to _"*"_ (any).  
-* **```UseHttpsRewrite```** Automatically redirects insecure (http) requests to secure (https) requests.
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarded headers.
 * **```UseResponseCompression```** Enables compression of http GET responses.
@@ -464,7 +463,6 @@ Default values listed.
         "AdminUsername": "admin",
         "AdminPassword": "password",
         "AdminEmailAddress": "admin@nobody.com",
-        "RequireUniqueEmail": true,
         "AllowedUserNameCharacters": null,
         "DefaultRoles": [
             "reader",
@@ -513,7 +511,6 @@ Enables identity authentication and authorization.
 * **```AdminUsername```** The username of the admin user. Created by Nano.  
 * **```AdminPassword```** The password of the admin user.  
 * **```AdminEmailAddress```** The email address of the admin user.
-* **```RequireUniqueEmail```** Whether users is required to have a unique email address.
 * **```AllowedUserNameCharacters```**  The characters allowed in username. null for all. 
 * **```DefaultRoles```**  Array of roles assigned to new users, when signing up. 
 
