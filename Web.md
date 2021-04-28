@@ -38,75 +38,190 @@ See [Appendix - App Settings](app-settings) for details about the web section an
 ```json
   "Web": {
     "Hosting": {
-      "Root": "api",
-      "Ports": [
-      ],
-      "PortsHttps": [
-      ],
-      "AllowedOrigins": [
-      ],
-      "UseHttpsRewrite": false,
-      "UseHttpsRequired": false,
-      "UseForwardedHeaders": true, 
-      "UseResponseCompression": true, 
-      "Hsts": {
-        "IsEnabled": false, 
-        "MaxAge": null,
-        "UsePreload": false,
-        "IncludeSubdomains": false 
-      },
-      "Cache": {
-        "IsEnabled": true, 
-        "MaxSize": 1024,
-        "MaxBodySize": 102400,
-        "MaxAge": "00:20:00"
-      },
-      "Robots": {
-        "IsEnabled": false, 
-        "UseNoIndex": false,
-        "UseNoFollow": false,
-        "UseNoSnippet": false,
-        "UseNoArchive": false,
-        "UseNoOdp": false,
-        "UseNoTranslate": false,
-        "UseNoImageIndex": false
-      },
-      "Session": {
-        "IsEnabled": true, 
-        "Timeout": "00:20:00"
-      },
-      "HealthCheck": {
-        "EvaluationInterval": 10,
-        "FailureNotificationInterval": 60,
-        "UseHealthCheck": true,
-        "UseHealthCheckUI": true,
-        "WebHooks": [
-        {
-          "Name": null,
-          "Url": null,
-          "Payload": null
-        }] 
-      },
-      "Certificate": {
-        "Path": null,
-        "Password": null
-      },
-      "ReferrerPolicyHeader": "Disabled",
-      "FrameOptionsPolicyHeader": "Disabled",
-      "XssProtectionPolicyHeader": "Disabled"
+        "Root": "api",
+        "Ports": [
+        ],
+        "PortsHttps": [
+        ],
+        "AllowedOrigins": [
+        ],
+        "UseHttpsRequired": false,
+        "UseForwardedHeaders": true, 
+        "UseResponseCompression": true, 
+        "UseContentTypeOptions": false, 
+        "Hsts": {
+            "IsEnabled": false, 
+            "MaxAge": null,
+            "UsePreload": false,
+            "IncludeSubdomains": false 
+        },
+        "Csp": {
+          "BlockAllMixedContent": false,
+          "UpgradeInsecureRequests": false,
+          "Defaults": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Styles": {
+            "IsNone": false,
+            "IsSelf": false,
+            "IsUnsafeInline": false,
+            "Sources": [
+            ]
+          },
+          "Scripts": {
+            "IsNone": false,
+            "IsSelf": false,
+            "IsUnsafeEval": false,
+            "IsUnsafeInline": false,
+            "StrictDynamic": false,
+            "Sources": [
+            ]
+          },
+          "Objects": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Images": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Media": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Frames": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "FrameAncestors": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Fonts": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Connections": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "BaseUris": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Children": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Forms": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Manifests": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Workers": {
+            "IsNone": false,
+            "IsSelf": false,
+            "Sources": [
+            ]
+          },
+          "Sandbox": {
+            "AllowForms": false,
+            "AllowModals": false,
+            "AllowOrientationLock": false,
+            "AllowPointerLock": false,
+            "AllowPopups": false,
+            "AllowPopupsToEscapeSandbox": false,
+            "AllowPresentation": false,
+            "AllowSameOrigin": false,
+            "AllowScripts": false,
+            "AllowTopNavigation": false
+          },
+          "ReportUris": [
+          ],
+          "PluginTypes": [
+          ]
+        },
+        "Cache": {
+            "IsEnabled": true, 
+            "MaxSize": 1024,
+            "MaxBodySize": 102400,
+            "MaxAge": "00:20:00"
+        },
+        "Robots": {
+            "IsEnabled": false, 
+            "UseNoIndex": false,
+            "UseNoFollow": false,
+            "UseNoSnippet": false,
+            "UseNoArchive": false,
+            "UseNoOdp": false,
+            "UseNoTranslate": false,
+            "UseNoImageIndex": false
+        },
+        "Session": {
+            "IsEnabled": true, 
+            "Timeout": "00:20:00"
+        },
+        "HealthCheck": {
+          "EvaluationInterval": 10,
+          "FailureNotificationInterval": 60,
+          "UseHealthCheck": true,
+          "UseHealthCheckUI": true,
+          "WebHooks": [
+            {
+              "Name": null,
+              "Url": null,
+              "Payload": null
+            }
+          ] 
+        },
+        "Certificate": {
+            "Path": null,
+            "Password": null
+        },
+        "ReferrerPolicyHeader": "Disabled",
+        "FrameOptionsPolicyHeader": "Disabled",
+        "XssProtectionPolicyHeader": "Disabled"
     },
     "Documentation": {
-      "Contact": {
-        "Name": null,
-        "Email": null,
-        "Url": null
-      },
-      "License": {
-        "Name": null,
-        "Url": null
-      }
+        "Contact": {
+            "Name": null,
+            "Email": null,
+            "Url": null
+        },
+        "License": {
+            "Name": null,
+            "Url": null
+        }
     }
-  }
+}
 ```
 
 *** 
