@@ -537,6 +537,7 @@ Enables identity authentication and authorization.
 * **```Id```** The system identifier of the login provider.  
 * **```Name```** The name of the login provider.  
 * **```Secret```** The Secret (key) used to identify the application at the login provider.  
+* **```Scopes```** The scopes available to the application from the external provider.  
  
 ***
 
