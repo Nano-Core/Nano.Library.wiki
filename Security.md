@@ -64,8 +64,11 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         {
             "Name": null,
             "Id": null,
-            "Secret": null
-        },
+            "Secret": null,
+            "Scopes: [
+            ]
+        }
+    ]  
 }
 ```
 
