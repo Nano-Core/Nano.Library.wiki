@@ -493,7 +493,9 @@ Default values listed.
         {
             "Name": null,
             "Id": null,
-            "Secret": null
+            "Secret": null,
+            "Scopes: [
+            ]
         }
     ]  
 }
