@@ -36,7 +36,6 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "AdminUsername": "admin",
         "AdminPassword": "password",
         "AdminEmailAddress": "admin@nobody.com",
-        "RequireUniqueEmail": true,
         "AllowedUserNameCharacters": null,
         "DefaultRoles": [
             "reader",
