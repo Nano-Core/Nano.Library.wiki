@@ -30,7 +30,8 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "Issuer": "issuer",
         "Audience": "audience",
         "SecretKey": null,
-        "ExpirationInHours": 72
+        "ExpirationInHours": 72,
+        "RefreshExpirationInHours": 72
     },
     "User": {
         "AdminUsername": "admin",
