@@ -457,7 +457,8 @@ Default values listed.
         "Issuer": "issuer",
         "Audience": "audience",
         "SecretKey": null,
-        "ExpirationInHours": 72
+        "ExpirationInHours": 72,
+        "RefreshExpirationInHours": 72
     },
     "User": {
         "AdminUsername": "admin",
