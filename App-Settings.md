@@ -256,6 +256,7 @@ The configurable hosting parameters.
 * **```Root```** The root path of application routing. ```http://0.0.0.0/{root}/```.  
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
+* **```ShutdownTimeout```** The number of seconds the application will wait after receiving a SIGTERM signal. Defaults to 10 seconds.  
 * **```AllowedOrigins```** The allowed origins. Defaults to _"*"_ (any).  
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarded headers.
