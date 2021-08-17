@@ -45,6 +45,7 @@ See [Appendix - App Settings](app-settings) for details about the web section an
         ],
         "AllowedOrigins": [
         ],
+        "ShutdownTimeout": 10,
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
