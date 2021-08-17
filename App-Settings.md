@@ -71,6 +71,7 @@ Default values listed.
         ],
         "AllowedOrigins": [
         ],
+        "ShutdownTimeout": 10,
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
