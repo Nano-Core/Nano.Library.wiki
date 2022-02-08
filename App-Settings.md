@@ -402,6 +402,7 @@ Default values listed.
     "UseSoftDeletetion": true, 
     "UseSensitiveDataLogging": false,
     "UseHealthCheck": true,
+    "DefaultCollation": null,
     "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
@@ -444,6 +445,9 @@ Enables or disables logging of sensitive data. Typically this would be enabled f
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
+
+**```DefaultCollation```**  
+The default collation used for the database. If none is specified, the default of the database provider will be applied.
 
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
