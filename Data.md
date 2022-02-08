@@ -54,6 +54,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseSoftDeletetion": true,
   "UseSensitiveDataLogging": false,
   "UseHealthCheck": true,
+  "DefaultCollation": null,
   "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
 ```
