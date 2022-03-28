@@ -191,6 +191,200 @@ Default values listed.
             "AllowScripts": false,
             "AllowTopNavigation": false
           },
+          "PermissionsPolicy": {
+            "Accelerometer": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "AmbientLightSensor": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "AutoPlay": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Battery": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Camera": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "DisplayCapture": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "DocumentDomain": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "EncryptedMedia": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "ExecutionWhileNotRendered": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "ExecutionWhileOutOfViewport": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "FullScreen": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Gamepad": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Geolocation": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Gyroscope": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "LayoutAnimations": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "LegacyImageFormats": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Magnetometer": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Microphone": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Midi": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "NavigationOverride": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "OversizedImages": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Payment": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "PictureInPicture": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "PublicKeyCredentialsGet": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "SpeakerSelection": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "SyncXhr": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "UnoptimizedImages": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "UnsizedMedia": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "Usb": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "ScreenWakeLock": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "WebShare": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            },
+            "XrSpatialTracking": {
+              "IsNone": false,
+              "IsSelf": false,
+              "Sources": [
+              ]
+            }
+          },
           "ReportUris": [
           ],
           "PluginTypes": [
@@ -354,8 +548,6 @@ The configurable hosting parameters.
 | FilterDisabled | X-XSS-Protection: 0 |
 | FilterEnabled | X-XSS-Protection: 1 |
 | FilterEnabledBlockMode | X-XSS-Protection: 1; mode=block |
-
-
 
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
