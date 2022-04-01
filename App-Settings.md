@@ -719,15 +719,26 @@ Default values listed.
         "RequiredLength": 12,
         "RequiredUniqueCharacters": 3
     },
-    "ExternalLogins": [
-        {
-            "Name": null,
-            "Id": null,
-            "Secret": null,
-            "Scopes: [
+    "ExternalLogins": {
+        "Google": {
+            "ClientId": null,
+            "ClientSecret": "N/A",
+            "Scopes": [
+            ]
+        },
+        "Facebook": {
+            "AooId": null,
+            "AppSecret": "N/A",
+            "Scopes": [
+            ]
+        },
+            "Microsoft": {
+            "ClientId": null,
+            "ClientSecret": "N/A",
+            "Scopes": [
             ]
         }
-    ]  
+    }
 }
 ```
 **```IsAuth```**  
@@ -761,12 +772,19 @@ Enables identity authentication and authorization.
 * **```RequireUppercase```** Whether passwords require upper-case letters.  
 * **```RequiredLength```** The minimum length required.  
 * **```RequiredUniqueCharecters```** The number of unique characters in the password.  
-
-**```ExternalLogins```** Array of external login schemes, that should be supported by the application.  
-* **```Id```** The system identifier of the login provider.  
-* **```Name```** The name of the login provider.  
-* **```Secret```** The Secret (key) used to identify the application at the login provider.  
-* **```Scopes```** The scopes available to the application from the external provider.  
+**```ExternalLogins```** External login schemes, that should be supported by the application.  
+  * **```Google```** Google external login.  
+    * **```ClientId```** The client id.  
+    * **```ClientSecret```** The client secret.  
+    * **```Scopes```** The scopes available to the application from the external provider.  
+  * **```Facebook```** Facebook external login.  
+    * **```AppId```** The app id.  
+    * **```AppSecret```** The app secret.  
+    * **```Scopes```** The scopes available to the application from the external provider.  
+  * **```Microsoft```** Microsoft external login.  
+    * **```ClientId```** The client id.  
+    * **```ClientSecret```** The client secret.  
+    * **```Scopes```** The scopes available to the application from the external provider.  
  
 ***
 
