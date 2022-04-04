@@ -733,6 +733,7 @@ Default values listed.
             ]
         },
             "Microsoft": {
+            "TenantId": null,
             "ClientId": null,
             "ClientSecret": "N/A",
             "Scopes": [
@@ -782,6 +783,7 @@ Enables identity authentication and authorization.
     * **```AppSecret```** The app secret.  
     * **```Scopes```** The scopes available to the application from the external provider.  
   * **```Microsoft```** Microsoft external login.  
+    * **```TenantId```** The tenant id.  
     * **```ClientId```** The client id.  
     * **```ClientSecret```** The client secret.  
     * **```Scopes```** The scopes available to the application from the external provider.  
