@@ -61,15 +61,27 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "RequiredLength": 5,
         "RequiredUniqueCharacters": 0
     },
-    "ExternalLogins": [
-        {
-            "Name": null,
-            "Id": null,
-            "Secret": null,
-            "Scopes: [
+    "ExternalLogins": {
+        "Google": {
+            "ClientId": null,
+            "ClientSecret": "N/A",
+            "Scopes": [
+            ]
+        },
+        "Facebook": {
+            "AooId": null,
+            "AppSecret": "N/A",
+            "Scopes": [
+            ]
+        },
+            "Microsoft": {
+            "TenantId": null,
+            "ClientId": null,
+            "ClientSecret": "N/A",
+            "Scopes": [
             ]
         }
-    ]  
+    }
 }
 ```
 
