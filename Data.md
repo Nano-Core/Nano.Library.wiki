@@ -99,10 +99,17 @@ Invoke the method ```.AddDataContext<TProvider, TContext>()```, using the data c
 By default, the ```BaseDbContext``` dependency is registered to resolve to ```DefaultDbContext```. When registering a custom data context implementation, the registration is mitigated, and both base classes will resolve to the ```TContext``` generic type parameter implementation.  
 
 ##### Sample Implementation
+// With default Guid for Identity type.
 ```csharp
 .ConfigureServices(x =>
 {
     x.AddDataContext<MySqlProvider, MyDbContext>();
+})
+
+// with string as custom type for Identity type.
+.ConfigureServices(x =>
+{
+    x.AddDataContext<MySqlProvider, MyDbContext, string>();
 })
 ```
 
