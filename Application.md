@@ -33,6 +33,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ```json
 "App": {
   "Name": "Application",
+  "EntryPoint": "Application.dll",
   "Description": null,
   "Version": "1.0.0.0",
   "TermsOfService": null,
