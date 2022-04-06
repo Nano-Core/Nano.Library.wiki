@@ -52,7 +52,8 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Start-Up
 The application implementation in nano, is essentially the ```startup.cs``` class of .Net Core.  
 
-The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from one of the provided application classes, that in turn derives from ```DefaultApplication```, and override any methods as needed. Remember to invoke base method implementations!  
+The ```DefaultApplication``` implementation is the default startup class, and normally deriving your own implementation isn't needed. In fact, it's recommended not to, and instead configure any custom initialization within the ```.ConfigureServices(...)``` inline expression, as explained later. Is a more advanced setup required, and implementing a custom startup class can't be avoided, derive the implementation from one of the provided application classes, that in turn derives from ```DefaultApplication```, and override any methods as needed. For example, in order to inject custom middleware.   
+Remember to invoke base method implementations!  
 
 ##### Sample Implementation
 ```csharp
