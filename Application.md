@@ -79,6 +79,23 @@ When having a custom application implementation, either implement your own stati
 
 ##### Sample implementation
 ```csharp
+// With default IApplication implementation
+public class Program
+{
+    public static void Main()
+    {
+        WebApplication
+            .ConfigureApp()
+            .ConfigureServices(x =>
+            {
+                // Additional dependencies...
+            })
+            .Build()
+            .Run();
+    }
+}
+
+// With custom IApplication implementation
 public class Program
 {
     public static void Main()
