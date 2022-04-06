@@ -103,7 +103,7 @@ public class MyEventHandler : IEventingHandler<MyEvent>
         this.Service = service;
     }
 
-    public void CallbackAsync(MyEvent @event)
+    public void CallbackAsync(MyEvent @event, bool isRetrying)
     {
         // Event logic.
     }
