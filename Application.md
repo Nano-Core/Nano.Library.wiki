@@ -122,6 +122,26 @@ Derive an implementation from the abstract ```BaseStartupTask```, and the task d
 
 The ```BaseStartupTask``` implements ```IHostedService``` abstractly, and contains a mechanism for controlling the number of background tasks running, ensuring proper completion when application shuts down.  
 
+```csharp
+public class MyStartUpTask : BaseStartupTask
+{
+    public MyStartUpTask(StartupTaskContext startupTaskContext) 
+        : base(startupTaskContext)
+    {
+    }
+
+    public override Task StartAsync(CancellationToken cancellationToken = default)
+    {
+        return Task.CompletedTask;
+    }
+
+    public override Task StopAsync(CancellationToken cancellationToken = default)
+    {
+        return Task.CompletedTask;
+    }
+}
+```
+
 ***
 
 ### Injected Services
