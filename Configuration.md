@@ -35,6 +35,9 @@ The order of which the different ways of specifying configuration variables is t
 3. Environmental Variables
 4. User Secrets
 
+#### User Secrets
+User secrets are only applied in Development environment.  
+
 ***
 
 ### Custom Sections
