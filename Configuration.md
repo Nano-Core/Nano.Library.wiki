@@ -33,7 +33,7 @@ The order of which the different ways of specifying configuration variables is t
 1. App Settings
 2. Command-Line Arguments
 3. Environmental Variables
-4. User Secrets (only applied in Development environment)
+4. User Secrets (Development environment only)
 
 ***
 
