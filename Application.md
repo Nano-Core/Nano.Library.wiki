@@ -150,6 +150,7 @@ When building the ```Host```, dependencies related to hosting is configured and 
 ##### Dependencies:  
 * ```Nano.App.AppOptions```
 * ```Nano.App.Interfaces.IApplication```
+* ```Nano.App.StartUp.Tasks.BaseStartUpTask```
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
