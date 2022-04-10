@@ -9,6 +9,7 @@ The following dependencies are registered by Nano during application startup, an
 
 * ```Nano.App.AppOptions```
 * ```Nano.App.Interfaces.IApplication```
+* ```Nano.App.StartUp.Tasks.BaseStartUpTask```
 * ```Nano.Data.DataOptions```
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.DefaultDbContext```
