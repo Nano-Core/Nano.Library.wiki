@@ -83,6 +83,8 @@ When building the ```ConsoleHost```, dependencies related to hosting is configur
 
 ##### Dependencies:  
 * ```Nano.Console.ConsoleOptions```  
+* ```Nano.Console.ConsoleApplication``` 
+* ```Nano.Console.Workers.BaseWorker```  
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
