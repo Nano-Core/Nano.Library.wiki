@@ -24,7 +24,6 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Security.SecurityOptions```
 * ```Nano.Services.Interfaces.IService```
 * ```Nano.Services.Interfaces.IServiceSpatial```
-* ```Nano.Services.Data.DefaultDbContext```
 * ```Nano.Web.Middleware.ExceptionHandlingMiddleware```
 * ```Nano.Web.Middleware.HttpRequestIdentifierMiddleware```
 * ```Nano.Web.Middleware.HttpRequestUserMiddleware```
