@@ -54,3 +54,17 @@ Sum | ```void SumAsync<TEntity>(whereExpr, sumExpr)```| Gets the sum of a proper
 Average | ```void AverageAsync<TEntity>(whereExpr, sumExpr)```| Gets the average of a property, of elements satisfying the provided expression.
 
 ***
+
+### Injected Services
+
+##### Dependencies:  
+* ```Nano.Repository.Interfaces.IRepository```
+* ```Nano.Repository.Interfaces.IRepositorySpatial```
+* ```Nano.Repository.BaseRepository```
+* ```Nano.Repository.BaseRepositorySpatial```
+* ```Nano.Repository.DefaultRepository```
+* ```Nano.Repository.DefaultRepositorySpatial```
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
+
+***
