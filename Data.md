@@ -243,7 +243,7 @@ When building the data provider, dependencies related to data is configured and 
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.BaseDbContextFactory```
 * ```Nano.Data.DefaultDbContext```
-* ```Nano.Data.Interfaces.IDataProvider```
+* ```Nano.Data.DefaultDbContextFactory```
 * ```Nano.Data.Interfaces.IDataProvider```
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
