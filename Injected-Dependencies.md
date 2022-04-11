@@ -14,6 +14,7 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Data.BaseDbContext```
 * ```Nano.Data.BaseDbContextFactory```
 * ```Nano.Data.DefaultDbContext```
+* ```Nano.Data.DefaultDbContextFactory```
 * ```Nano.Data.Interfaces.IDataProvider```
 * ```Nano.Logging.LoggingOptions```
 * ```Nano.Logging.Interfaces.ILoggingProvider```
