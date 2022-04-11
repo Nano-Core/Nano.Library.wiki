@@ -426,6 +426,7 @@ When building the ```WebHost```, dependencies related to hosting is configured a
 
 ##### Dependencies:  
 * ```Nano.Web.WebOptions```  
+* ```Nano.Web.WebApplication```  
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
