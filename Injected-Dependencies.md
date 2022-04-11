@@ -29,6 +29,9 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Web.Middleware.HttpRequestUserMiddleware```
 * ```Nano.Web.WebOptions```
 * ```Nano.Console.ConsoleOptions```
+* ```Nano.Console.ConsoleApplication```
+* ```Nano.Console.Workers.BaseWorker```
+
 ***
 
 ### System Dependencies
