@@ -8,6 +8,8 @@
 The following dependencies are registered by Nano during application startup, and available for injection throughout the application.
 
 * ```Nano.App.AppOptions```
+* ```Nano.App.BaseApplication```
+* ```Nano.App.DefaultApplication```
 * ```Nano.App.Interfaces.IApplication```
 * ```Nano.App.StartUp.Tasks.BaseStartUpTask```
 * ```Nano.Data.DataOptions```
