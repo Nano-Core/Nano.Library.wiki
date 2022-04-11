@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Summary](#summary)
 * [Operations](#operations)
+* [Injected Services](#injected-services)
 
 *** 
 
