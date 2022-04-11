@@ -15,7 +15,6 @@
 * **[[Security]]**
 * **[[Repositories]]**
 * **[[Controllers]]**
-* **[[Testing]]**
 #### Appendix
 * **[[App Settings]]**
 * **[[Supported Providers]]**
