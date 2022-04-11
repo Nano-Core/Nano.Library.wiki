@@ -24,6 +24,12 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Eventing.Interfaces.IEventing```
 * ```Nano.Eventing.Interfaces.IEventingProvider```
 * ```Nano.Eventing.Interfaces.IEventingHandler<>```
+* ```Nano.Repository.Interfaces.IRepository```
+* ```Nano.Repository.Interfaces.IRepositorySpatial```
+* ```Nano.Repository.BaseRepository```
+* ```Nano.Repository.BaseRepositorySpatial```
+* ```Nano.Repository.DefaultRepository```
+* ```Nano.Repository.DefaultRepositorySpatial```
 * ```Nano.Security.SecurityOptions```
 * ```Nano.Services.Interfaces.IService```
 * ```Nano.Services.Interfaces.IServiceSpatial```
