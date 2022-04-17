@@ -743,7 +743,7 @@ Default values listed.
 }
 ```
 **```IsAuth```**  
-Enables identity authentication and authorization.  
+Enables the auth-controller and the creation of an admin user.  
 
 **```Jwt```** The configurable jwt parameters.  
 * **```Issuer```** The jwt token issuer.  
