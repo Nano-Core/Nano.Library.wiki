@@ -111,7 +111,7 @@ public class DefaultEntityUser : DefaultEntity
 
 This isolates and hides all functionality related to the account of a user, and allows to work solely with the user  relevant to the application.
 
-##### Mapping
+#### Mapping
 When mapping the user model, derive the mapping implementation from ```DefaultEntityUserMapping<TEntity>```. Besides that, mapping is no different than models not having an identity associated.  
 
 ```csharp
@@ -129,6 +129,29 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
     }
 }
 ```
+
+#### Admin User
+Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
+
+The administrator has unrestricted permissions, and may access any part of the application. 
+```json
+"Security": {
+  "User": {
+    "AdminUsername": "admin",
+    "AdminPassword": "<<secret>>",
+  }
+}
+```
+
+The administrator will only be created if ```IsAuth=True``` in the [Security Section](#configuration).
+```json
+"Security": {
+    "IsAuth": false,
+}
+```
+
+
+
 
 ***
 
