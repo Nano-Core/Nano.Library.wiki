@@ -149,7 +149,6 @@ Administrator | built-in | Full access to everything.
 MyRole | custom | Custom role specified during signup or login.
 
 #### Claims
-
 Name | Type | Description |
 ---- | ---- | ---- |
 AppId | built-in | The id of the application. Set during logon, and used for supporting multiple refresh tokens. Default value: "Default"
