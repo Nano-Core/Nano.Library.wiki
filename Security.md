@@ -150,6 +150,7 @@ A successful authentication returns a Nano ```AccessToken```.
         "IsExpired": false,
     },
 }
+```
 
 The ```jwt-token``` contains the following claims and values.  
 ```json
@@ -163,8 +164,8 @@ The ```jwt-token``` contains the following claims and values.
     "service",
     "administrator"
   ],
-  "nbf": xxxxxxxxxx,
-  "exp": xxxxxxxxxx,
+  "nbf": 1111111111,
+  "exp": 1111111111,
   "iss": "development.nano",
   "aud": "development.nano"
 }
