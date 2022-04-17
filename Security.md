@@ -2,6 +2,7 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Object Model](#object-model)
+* [Admin User](#admin-user)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
 * [Identity Manager](#identity-manager)
@@ -130,7 +131,9 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 }
 ```
 
-#### Admin User
+***
+
+### Admin User
 Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
 
 The administrator has unrestricted permissions, and may access any part of the application. 
@@ -149,9 +152,6 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
     "IsAuth": false,
 }
 ```
-
-
-
 
 ***
 
