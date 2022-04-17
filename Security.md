@@ -156,10 +156,22 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
 ***
 
 ### Authentication
-Nano supports ```Jwt bearer``` authentication.  
-Claims are adding to the token based on the user, issuer, audience, secret-key in addition to the claims configured by the identity models.  
+Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers. A successful authentication returns a Nano jwt-token. 
 
-See [Controller Authentication](controllers#authentication) for details about how to authenticate with your application.   
+See [Controller Authentication](controllers#authentication) for details about how to authenticate with your web application.   
+
+#### External Providers
+Nano supports the following external providers.
+
+Name | Type | Description
+-------------|-------------
+Google | Implicit | Google authentication using implicit flow. No token refresh possible.
+Facebook | Implicit | Facebook authentication using implicit flow. No token refresh possible.
+Microsoft | Auth-Code | Microsoft authentication using auth code flow.
+
+When logging in with an external provider through a single-page-application, Nano finalizes the flow by validating the external response. On successful validation a Nano  jwt-token is created, wherein the retrieved external access-token is embedded, should it later be needed to authorize against the external provider.  
+
+Scopes for ```id```, ```email``` and ```username``` should be enabled for external providers.  
 
 ***
 
@@ -170,7 +182,9 @@ Controllers can be decorated with the ```AuthorizeAttribute```, and allow to ove
 
 See [Controller Authorization](controllers#authorization) for details about how to authorization with your application.   
 
-#### Roles
+*** 
+
+### Roles
 Nano comes with five built-in user roles, as shown below.  
 * Guest
 * Reader
@@ -178,14 +192,41 @@ Nano comes with five built-in user roles, as shown below.
 * Service
 * Administrator
 
-By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any.  
+By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any actions.  
 
-#### Claims
+Additionally, custom roles can be passed during signup. These will be stored, and later when 
+
+***
+
+### Claims
+Claims are added to the token based on the user, issuer, audience, in addition to the claims configured by the identity models.  
+
+Default claims:
+* ```sub``` (userid)
+* ```name``` (username)
+* ```email``` (email)
+* ```role``` (roles)
+
+
+{
+  "appId": "Default",
+  "jti": "74ec40fe-bb18-4bd6-8ec5-51b37f9c8a5c",
+  "sub": "08d9da95-9a3b-4ec6-83b0-fa11da6bae7e",
+  "name": "admin@domain.com",
+  "email": "admin@domain.com",
+  "http://schemas.microsoft.com/ws/2008/06/identity/claims/role": [
+    "service",
+    "administrator"
+  ],
+  "nbf": xxxxxxxxxx,
+  "exp": xxxxxxxxxx,
+  "iss": "development.nano",
+  "aud": "development.nano"
+}
 
 
 
-
-*** 
+***
 
 ### Identity Manager
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
