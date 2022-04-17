@@ -24,7 +24,7 @@ The administrator has unrestricted permissions, and may access on parts of the a
 "Security": {
   "User": {
     "AdminUsername": "admin",
-    "AdminPassword": "password",
+    "AdminPassword": "<<secret>>",
   }
 }
 ```
