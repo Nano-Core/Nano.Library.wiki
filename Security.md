@@ -240,6 +240,59 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 #### Methods
+TransientIdentityManager
+
+BaseIdentityManager
+SignInAdminTransientAsync
+SignInExternalTransientAsync
+SignInExternalTransientAsync
+GetExternalProviderLoginData
+
+
+DefaultIdentityManager
+
+SignInAsync
+SignInExternalAsync
+SignInExternalAsync
+GetExternalProvidersAsync
+SignInRefreshAsync
+SignOutAsync
+SignUpAsync
+SignUpExternalAsync
+RemoveExternalLoginAsync
+SetUsernameAsync
+SetPasswordAsync
+ResetPasswordAsync
+ChangePasswordAsync
+ChangeEmailAsync
+ConfirmEmailAsync
+ChangePhoneNumberAsync
+ConfirmPhoneNumberAsync
+GenerateResetPasswordTokenAsync
+GenerateConfirmEmailTokenAsync
+GenerateChangeEmailTokenAsync
+GenerateConfirmPhoneNumberTokenAsync
+GenerateChangePhoneNumberTokenAsync
+GetRolesAsync
+CreateRoleAsync
+DeleteRoleAsync
+GetUserRolesAsync
+AssignUserRoleAsync
+RemoveUserRoleAsync
+GetUserClaimAsync
+GetUserClaimsAsync
+AssignUserClaimAsync
+RemoveUserClaimAsync
+GetRoleClaimAsync
+GetRoleClaimsAsync
+AssignRoleClaimAsync
+RemoveRoleClaimAsync
+DeleteIdentityUser
+
+
+
+
+
 The ```IdentityManager``` contains the following methods:
 * **```GetJwtToken```** Generates a Jwt-token, from the passed data.
 * **```GetExternalProvidersAsync```** Gets all the configured external provider schemes.
