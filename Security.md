@@ -136,7 +136,7 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 ### Authentication
 Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers.  
 
-A successful authentication returns a Nano jwt-token. 
+A successful authentication returns a Nano ```AccessToken```. 
 ```json
 {
     "AppId": null,
@@ -149,6 +149,24 @@ A successful authentication returns a Nano jwt-token.
         "ExpireAt": null,
         "IsExpired": false,
     },
+}
+
+The ```jwt-token``` contains the following claims and values.  
+```json
+{
+  "appId": "Default",
+  "jti": "74ec40fe-bb18-4bd6-8ec5-51b37f9c8a5c",
+  "sub": "08d9da95-9a3b-4ec6-83b0-fa11da6bae7e",
+  "name": "admin@domain.com",
+  "email": "admin@domain.com",
+  "http://schemas.microsoft.com/ws/2008/06/identity/claims/role": [
+    "service",
+    "administrator"
+  ],
+  "nbf": xxxxxxxxxx,
+  "exp": xxxxxxxxxx,
+  "iss": "development.nano",
+  "aud": "development.nano"
 }
 ```
 
@@ -202,21 +220,6 @@ Default claims:
 * ```role``` (roles)
 
 
-{
-  "appId": "Default",
-  "jti": "74ec40fe-bb18-4bd6-8ec5-51b37f9c8a5c",
-  "sub": "08d9da95-9a3b-4ec6-83b0-fa11da6bae7e",
-  "name": "admin@domain.com",
-  "email": "admin@domain.com",
-  "http://schemas.microsoft.com/ws/2008/06/identity/claims/role": [
-    "service",
-    "administrator"
-  ],
-  "nbf": xxxxxxxxxx,
-  "exp": xxxxxxxxxx,
-  "iss": "development.nano",
-  "aud": "development.nano"
-}
 
 ***
 
