@@ -164,7 +164,7 @@ See [Controller Authentication](controllers#authentication) for details about ho
 Nano supports the following external providers.
 
 Name | Type | Description
--------------|-------------
+-------------|-------------|-------------
 Google | Implicit | Google authentication using implicit flow. No token refresh possible.
 Facebook | Implicit | Facebook authentication using implicit flow. No token refresh possible.
 Microsoft | Auth-Code | Microsoft authentication using auth code flow.
@@ -176,7 +176,7 @@ Scopes for ```id```, ```email``` and ```username``` should be enabled for extern
 ***
 
 ### Authorization
-Nano supports both role-based and policy-based authorization.  
+Nano supports both role-based and claim-based policies for authorization.  
 
 Controllers can be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.  
 
