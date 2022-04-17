@@ -12,9 +12,29 @@
 ### Summary
 Securing the application is about authentication and authorization. The Security part of Nano takes care of the identity, authenticating, authorizing and and managing the users.  
 
-When the application starts, a built-in administrator user is created, unless authentication is disabled in configuration - ```Security.IsAuth = false```. The administrator is authorized to invoke any actions of the service, and able to access and use any features. Custom users may be created, having different kind of privileges and rules for authorization, than the administrator.  
-
 The identity model required to manage users, groups, roles, claims and policies, is handled automatically by Nano. No need to manually create tables or other kind of data storage.  
+
+##### Admin User
+Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
+
+The administrator has unrestricted permissions, and may access on parts of the application. 
+
+
+```json
+"Security": {
+  "User": {
+    "AdminUsername": "admin",
+    "AdminPassword": "password",
+  }
+}
+```
+
+The administrator will only be created if auth is enabled in the [Security Section](#configuration).
+```json
+"Security": {
+    "IsAuth": false,
+}
+```
 
 *** 
 
