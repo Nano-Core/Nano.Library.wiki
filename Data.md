@@ -77,6 +77,7 @@ Later, associations between models and their mappings will be declared in the me
 
 ##### Sample Implementation
 ```csharp
+// Deriving from default db-context.
 public class MyDbContext : DefaultDbContext
 {
     public MyDbContext(DbContextOptions options)
@@ -88,6 +89,20 @@ public class MyDbContext : DefaultDbContext
         base.OnModelCreating(builder);
     }
 }
+
+// Deriving from base db-context, specifying custom identity type.
+public class MyDbContext : BaseDbContext<string>
+{
+    public MyDbContext(DbContextOptions options)
+        : base(options)
+    {  }
+
+    protected override void OnModelCreating(ModelBuilder builder)
+    {
+        base.OnModelCreating(builder);
+    }
+}
+
 ```
 
 ***
