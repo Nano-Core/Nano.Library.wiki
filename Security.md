@@ -180,7 +180,7 @@ By default, the 'administrator' and the 'service' role, is authorized to use all
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
 ```json
-"{
+{
     "AppId": null,
     "UserId": null,
     "Token": null,
