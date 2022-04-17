@@ -2,9 +2,9 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Object Model](#object-model)
-* [Admin User](#admin-user)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
+* [Admin User](#admin-user)
 * [Identity Manager](#identity-manager)
 * [Injected Services](#injected-services)
 
@@ -133,28 +133,6 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 
 ***
 
-### Admin User
-Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
-
-The administrator has unrestricted permissions, and may access any part of the application. 
-```json
-"Security": {
-  "User": {
-    "AdminUsername": "admin",
-    "AdminPassword": "<<secret>>",
-  }
-}
-```
-
-The administrator will only be created if ```IsAuth=True``` in the [Security Section](#configuration).
-```json
-"Security": {
-    "IsAuth": false,
-}
-```
-
-***
-
 ### Authentication
 Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers. A successful authentication returns a Nano jwt-token. 
 
@@ -223,6 +201,28 @@ Default claims:
   "iss": "development.nano",
   "aud": "development.nano"
 }
+
+***
+
+### Admin User
+Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
+
+The administrator has unrestricted permissions, and may access any part of the application. 
+```json
+"Security": {
+  "User": {
+    "AdminUsername": "admin",
+    "AdminPassword": "<<secret>>",
+  }
+}
+```
+
+The administrator will only be created if ```IsAuth=True``` in the [Security Section](#configuration).
+```json
+"Security": {
+    "IsAuth": false,
+}
+```
 
 
 
