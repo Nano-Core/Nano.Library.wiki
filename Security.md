@@ -214,10 +214,10 @@ The ```IdentityManager``` contains the following methods:
 When building the eventing provider, dependencies related to eventing is configured and initialized.  
 
 ##### Dependencies:  
-* ```Nano.Eventing.EventingOptions```
-* ```Nano.Eventing.Interfaces.IEventing```
-* ```Nano.Eventing.Interfaces.IEventingProvider```
-* ```Nano.Eventing.Interfaces.IEventingHandler<>```  
+* ```Nano.Security.SecurityOptions```
+* ```Nano.Security.BaseIdentityManager```
+* ```Nano.Security.DefaultIdentityManager```
+* ```Nano.Security.TransientIdentityManager```
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
