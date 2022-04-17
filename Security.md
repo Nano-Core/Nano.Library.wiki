@@ -185,11 +185,11 @@ The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserM
     "UserId": null,
     "Token": null,
     "ExpireAt": null,
-    "IsExpired": bool,
+    "IsExpired": False,
     "RefreshToken ": {
         "Token": null,
         "ExpireAt": null,
-        "IsExpired": bool,
+        "IsExpired": False,
     },
 }
 ```
