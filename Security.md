@@ -93,24 +93,10 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Object Model
 When adding the initial database migration snapshot, models and mappings related to identity is injected. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
-So, ```IdentityUser``` is managed by Nano and can't be altered. It's a limitation from Microsoft, and a necessity if encapsulation is be achieved. No matter, Nano supports having ```CustomUser``` table, where all business related data about a user can be stored. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.
+Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.
 
-
-
-
-
-Nano comes with the following built-in identity models.  
-* **Users:** ```Admin```.  
-* **Roles:** ```Administrator```, ```Service```, ```Writer```, ```Reader```, ```Guest```.  
-* **Policies:** ```None```.  
-
-The ```IdentityManager``` can be used to create and manage identities in Nano. See  [IdentityManager](#identity-manager) further down.  
-
-#### Identity user
-The approach for defining a custom user identity, when working with Microsoft's Identity, is to derive a custom model from the ```IdentityUser<T>```, and mapping any additional properties to the user table. While this is still perfectly valid, Nano offers a different approach, where the identity and user is separated.  
-
-##### Model
-The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model fro the ```DefaultEntityUser```.
+#### Model
+The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model from the ```DefaultEntityUser```.
  
 ```csharp
 public class DefaultEntityUser : DefaultEntity
