@@ -24,7 +24,7 @@ The ```Security``` section of the configuration defines behavior related to auth
 See [Appendix - App Settings](app-settings) for details about the app section and the meaning of the variables.
 
 ##### Security Section
-```
+```json
 "Security": {
     "IsAuth": false,
     "Jwt": {
