@@ -427,6 +427,9 @@ When building the ```WebHost```, dependencies related to hosting is configured a
 ##### Dependencies:  
 * ```Nano.Web.WebOptions```  
 * ```Nano.Web.WebApplication```  
+* ```Nano.Web.Middleware.Hosting.ExceptionHandlingMiddleware```
+* ```Nano.Web.Middleware.Hosting.HttpRequestIdentifierMiddleware```
+* ```Nano.Web.Middleware.Hosting.HttpRequestUserMiddleware```
 
 For a full list of services and dependencies, see [[Injected Dependencies]]
 
