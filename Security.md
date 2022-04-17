@@ -5,11 +5,12 @@
 * [Authentication](#authentication)
 * [Authorization](#authorization)
 * [Identity Manager](#identity-manager)
+* [Injected Services](#injected-services)
 
 *** 
 
 ### Summary
-Nano has support for several popular authentication schemes. Authorization is enabled for all controller actions.  
+Securing the application is about authentication and authorization. The Security part of Nano takes care of the identity, authenticating, authorizing and and managing the users.  
 
 When the application starts, a built-in administrator user is created. The administrator is authorized to invoke any actions of the service, and able to access and use any features. Custom users may be created, having different kind of privileges and rules for authorization, than the administrator.  
 
@@ -206,5 +207,18 @@ The ```IdentityManager``` contains the following methods:
 * **```GenerateChangeEmailTokenAsync```** Generates an change email token for a user.
 * **```GenerateConfirmEmailTokenAsync```** Generates an email confirmation token for a user.
 * **```GenerateResetPasswordTokenAsync```** Generates an reset password token for a user. 
+
+***
+
+### Injected Services
+When building the eventing provider, dependencies related to eventing is configured and initialized.  
+
+##### Dependencies:  
+* ```Nano.Eventing.EventingOptions```
+* ```Nano.Eventing.Interfaces.IEventing```
+* ```Nano.Eventing.Interfaces.IEventingProvider```
+* ```Nano.Eventing.Interfaces.IEventingHandler<>```  
+
+For a full list of services and dependencies, see [[Injected Dependencies]]
 
 ***
