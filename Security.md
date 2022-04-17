@@ -2,7 +2,7 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Object Model](#object-model)
-* [Roles & Claims](#roles-claims)
+* [Roles & Claims](#roles--claims)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
 * [Admin User](#admin-user)
