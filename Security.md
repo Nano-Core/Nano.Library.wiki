@@ -75,7 +75,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
             "Scopes": [
             ]
         },
-            "Microsoft": {
+        "Microsoft": {
             "TenantId": null,
             "ClientId": null,
             "ClientSecret": "N/A",
@@ -139,10 +139,8 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 ***
 
 ### Authentication
-Nano currently only supports ```Jwt bearer``` authentication.
+Nano supports ```Jwt bearer``` authentication.
 Claims are adding to the token based on the user, issuer, audience, secret-key in addition to the claims configured by the identity models.  
-
-Future versions, might include additional authentication schemes, such as ```OAuth```.  
 
 The admin username and password is defined in the security configuration, as shown below. Later, when authenticating and retrieving a Jwt-token, this is the default username and password to use.  
  
