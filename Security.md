@@ -133,6 +133,20 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 
 ***
 
+### Roles
+Nano comes with five built-in user roles, as shown below.  
+* Guest
+* Reader
+* Writer
+* Service
+* Administrator
+
+By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any actions.  
+
+Additionally, custom roles can be passed during signup.  
+
+***
+
 ### Authentication
 Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers.  
 
@@ -188,42 +202,6 @@ Scopes for ```id```, ```email``` and ```username``` should be enabled for extern
 
 ***
 
-### Authorization
-Nano supports both role-based and claim-based policies for authorization.  
-
-Controllers can be decorated with the ```AuthorizeAttribute```, and allow to override the default authorization and use custom defined roles and policies.  
-
-See [Controller Authorization](controllers#authorization) for details about how to authorization with your application.   
-
-*** 
-
-### Roles
-Nano comes with five built-in user roles, as shown below.  
-* Guest
-* Reader
-* Writer
-* Service
-* Administrator
-
-By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any actions.  
-
-Additionally, custom roles can be passed during signup. These will be stored, and later when 
-
-***
-
-### Claims
-Claims are added to the token based on the user, issuer, audience, in addition to the claims configured by the identity models.  
-
-Default claims:
-* ```sub``` (userid)
-* ```name``` (username)
-* ```email``` (email)
-* ```role``` (roles)
-
-
-
-***
-
 ### Admin User
 Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
 
@@ -243,8 +221,6 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
     "IsAuth": false,
 }
 ```
-
-
 
 ***
 
