@@ -134,7 +134,23 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 ***
 
 ### Authentication
-Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers. A successful authentication returns a Nano jwt-token. 
+Nano supports authenticating with user credentials (username and password), and also using one of the supported external providers.  
+
+A successful authentication returns a Nano jwt-token. 
+```json
+{
+    "AppId": null,
+    "UserId": null,
+    "Token": null,
+    "ExpireAt": null,
+    "IsExpired": false,
+    "RefreshToken": {
+        "Token": null,
+        "ExpireAt": null,
+        "IsExpired": false,
+    },
+}
+```
 
 See [Controller Authentication](controllers#authentication) for details about how to authenticate with your web application.   
 
@@ -230,21 +246,6 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
 
 ### Identity Manager
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
-
-```json
-{
-    "AppId": null,
-    "UserId": null,
-    "Token": null,
-    "ExpireAt": null,
-    "IsExpired": false,
-    "RefreshToken": {
-        "Token": null,
-        "ExpireAt": null,
-        "IsExpired": false,
-    },
-}
-```
 
 #### Methods
 The ```IdentityManager``` contains the following methods:
