@@ -16,6 +16,8 @@ Nano provides everything required to effectively manage user identities, and sti
 
 The ```DefaultIdentityManager``` exposes methods for handling all the interaction with user identities, such as login, signup, change email, etc. The ```TransientIdentityManager``` exposes methods for authentication against non-persisted user identities. This could be through external provider login, or with the built-in administrator user.  
 
+NOTE: If no Data Provider has been configured, the identity features are highly limited. Only Transient operations will be available.  
+
 *** 
 
 ### Configuration
@@ -89,7 +91,13 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 *** 
 
 ### Object Model
-When adding the initial database migration snapshot, Nano includes models and mappings related to identity. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
+When adding the initial database migration snapshot, models and mappings related to identity is injected. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
+
+So, ```IdentityUser``` is managed by Nano and can't be altered. It's a limitation from Microsoft, and a necessity if encapsulation is be achieved. No matter, Nano supports having ```CustomUser``` table, where all business related data about a user can be stored. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.
+
+
+
+
 
 Nano comes with the following built-in identity models.  
 * **Users:** ```Admin```.  
