@@ -765,7 +765,8 @@ Enables the auth-controller and the creation of an admin user.
 **```Lockout```**  
 * **```AllowedForNewUsers```** Whether newly signed up users, can be locket out.  
 * **```MaxFailedAccessAttempts```** The max failed password attempts, before lockout is issued.  
-* **```DefaultLockoutTimeSpan```** The lockout time. 
+* **```DefaultLockoutTimeSpan```** The lockout time.  
+
 **```Password```**  
 * **```RequireDigit```** Whether passwords require digits.  
 * **```RequireNonAlphanumeric```** Whether passwords require alphanumeric characters.   
@@ -773,6 +774,7 @@ Enables the auth-controller and the creation of an admin user.
 * **```RequireUppercase```** Whether passwords require upper-case letters.  
 * **```RequiredLength```** The minimum length required.  
 * **```RequiredUniqueCharecters```** The number of unique characters in the password.  
+
 **```ExternalLogins```** External login schemes, that should be supported by the application.  
   * **```Google```** Google external login.  
     * **```ClientId```** The client id.  
