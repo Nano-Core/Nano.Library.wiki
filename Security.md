@@ -138,16 +138,25 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 ***
 
 ### Roles & Claims
-Nano comes with five built-in user roles, as shown below.  
-* Guest
-* Reader
-* Writer
-* Service
-* Administrator
+#### Roles
+Name | Type | Description |
+---- | ---- | ---- |
+Guest | built-in | Currently, not authorized to do anything.
+Reader | built-in | Authorized to read.
+Writer | built-in | Authorized to read and write
+Service | built-in | Authorized to all services.
+Administrator | built-in | Full access to everything.
+MyRole | custom | Custom role specified during signup or login.
 
-By default, the 'administrator' and the 'service' role, is authorized to use all controller actions. The 'writer' is allowed to use writable operations, while the 'reader' is only allowed reading operations. The 'guest' user isn't authorized to use any actions.  
+#### Claims
 
-Additionally, custom roles can be passed during signup.  
+Name | Type | Description |
+---- | ---- | ---- |
+AppId | built-in | The id of the application. Set during logon, and used for supporting multiple refresh tokens. Default value: "Default"
+Id | built-in | The user id.
+Email | built-in | The user's email address.
+Name | built-in | The username
+MyClaim | custom | Custom claim specified during signup or login.
 
 ***
 
