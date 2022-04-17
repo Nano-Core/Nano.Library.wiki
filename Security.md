@@ -159,17 +159,6 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
 Nano supports ```Jwt bearer``` authentication.  
 Claims are adding to the token based on the user, issuer, audience, secret-key in addition to the claims configured by the identity models.  
 
-The admin username and password is defined in the security configuration, as shown below. Later, when authenticating and retrieving a Jwt-token, this is the default username and password to use.  
- 
-```
-"Security": {
-  "User": {
-    "AdminUsername": "admin",
-    "AdminPassword": "password",
-  }
-}
-```
-
 See [Controller Authentication](controllers#authentication) for details about how to authenticate with your application.   
 
 ***
