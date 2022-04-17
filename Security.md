@@ -16,28 +16,6 @@ Nano provides everything required to effectively manage user identities, and sti
 
 The ```DefaultIdentityManager``` exposes methods for handling all the interaction with user identities, such as login, signup, change email, etc. The ```TransientIdentityManager``` exposes methods for authentication against non-persisted user identities. This could be through external provider login, or with the built-in administrator user.  
 
-##### Admin User
-Nano comes with a built-in administrator, defined in the [Security Section](#configuration), as shown below. The administrator user will be created during start-up, if it doesn't already exist.
-
-The administrator has unrestricted permissions, and may access on parts of the application. 
-
-
-```json
-"Security": {
-  "User": {
-    "AdminUsername": "admin",
-    "AdminPassword": "<<secret>>",
-  }
-}
-```
-
-The administrator will only be created if auth is enabled in the [Security Section](#configuration).
-```json
-"Security": {
-    "IsAuth": false,
-}
-```
-
 *** 
 
 ### Configuration
