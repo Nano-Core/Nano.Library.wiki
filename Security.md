@@ -2,10 +2,12 @@
 * [Summary](#summary)
 * [Configuration](#configuration)
 * [Object Model](#object-model)
+* [Roles & Claims](#roles-claims)
 * [Authentication](#authentication)
 * [Authorization](#authorization)
 * [Admin User](#admin-user)
 * [Identity Manager](#identity-manager)
+* [TransientIdentityManager](#transient-identity-manager)
 * [Injected Services](#injected-services)
 
 *** 
@@ -94,7 +96,9 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ### Object Model
 When adding the initial database migration snapshot, models and mappings related to identity is injected. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
 
-Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.
+Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.  
+
+NOTE: All identity email addresses, user names and phone numbers must be unique or null. At least one must not be null.  
 
 #### Model
 The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model from the ```DefaultEntityUser```.
@@ -133,7 +137,7 @@ public class DefaultEntityUserMapping<TEntity> : DefaultEntityMapping<TEntity>
 
 ***
 
-### Roles
+### Roles & Claims
 Nano comes with five built-in user roles, as shown below.  
 * Guest
 * Reader
