@@ -689,7 +689,7 @@ Default values listed.
         "Audience": "audience",
         "SecretKey": null,
         "ExpirationInHours": 72,
-        "RefreshExpirationInHours": 72
+        "RefreshExpirationInHours": 336
     },
     "User": {
         "AdminUsername": "admin",
@@ -750,6 +750,7 @@ Enables the auth-controller and the creation of an admin user.
 * **```Audience```** The audience claim value.  
 * **```SecretKey```** The secret key, used to encrypt and decrypt jwt tokens.  
 * **```ExpirationInHours```** The token expiration time in hours.  
+* **```RefreshExpirationInHours```** The refresh token expiration time in hours.  
 
 **```User```**  
 * **```AdminUsername```** The username of the admin user. Created by Nano.  
