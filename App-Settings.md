@@ -749,7 +749,7 @@ Enables the auth-controller and the creation of an admin user.
 * **```Issuer```** The jwt token issuer.  
 * **```Audience```** The audience claim value.  
 * **```SecretKey```** The secret key, used to encrypt and decrypt jwt tokens.  
-* **```ExpirationInHours```** The token expiration time in hours.  
+* **```ExpirationInHours```** The token expiration time in hours. When using external provider authentication, the jwt-token, should not have a higher expiration than the external token.  
 * **```RefreshExpirationInHours```** The refresh token expiration time in hours.  
 
 **```User```**  
