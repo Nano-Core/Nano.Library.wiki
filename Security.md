@@ -7,7 +7,6 @@
 * [Authorization](#authorization)
 * [Admin User](#admin-user)
 * [Identity Manager](#identity-manager)
-* [TransientIdentityManager](#transient-identity-manager)
 * [Injected Services](#injected-services)
 
 *** 
