@@ -98,7 +98,7 @@ When adding the initial database migration snapshot, models and mappings related
 
 Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.  
 
-**Note:** All identity email addresses, user names and phone numbers must be unique or null. At least one must not be null.  
+**NOTE:** All identity email addresses, user names and phone numbers must be unique or null. At least one must not be null.  
 
 #### Model
 The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model from the ```DefaultEntityUser```.
