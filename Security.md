@@ -19,7 +19,7 @@ Nano provides everything required to effectively manage user identities, and sti
 
 The ```DefaultIdentityManager``` exposes methods for handling all the interaction with user identities, such as login, signup, change email, etc. The ```TransientIdentityManager``` exposes methods for authentication against non-persisted user identities. This could be through external provider login, or with the built-in administrator user.  
 
-**Note:** If no Data Provider has been configured, the identity features are highly limited. Only Transient operations will be available.  
+**NOTE:** If no Data Provider has been configured, the identity features are highly limited. Only Transient operations will be available.  
 
 *** 
 
