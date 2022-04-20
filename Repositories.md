@@ -1,6 +1,5 @@
 ### Table of Contents
 * [Summary](#summary)
-* [Object Model](#object-model)
 * [Operations](#operations)
 * [Injected Services](#injected-services)
 
@@ -16,12 +15,6 @@ The ```BaseRepository<TContext>``` implements the interface, and ensures data is
 The ```DefaultRepository``` derives from ```BaseRepository<DefaultDbContext>```. and the ```DefaultDbContext``` contains overridden methods for saving changes, featuring eventing by annotation and custom extensions for entity framework.  
 
 The services follow the ```UnitOfWork``` pattern.  
-
-### Object Model
-
-
-
-
 
 ### Operations
 The ```BaseRepository<TContext>``` implementation contains various methods for getting, querying, updating, adding and deleting entities in the data context defined by the generic type parameter ```TContext```. This dependency is registered when configuring the data provider.  
