@@ -879,7 +879,7 @@ Default values listed.
     "Port": 80,
     "UseSsl": false,
     "UseExposeErrors": false,
-    "Login": {
+    "LogIn": {
         "Username": "admin",
         "Password": "abc12|+d34DadD"
 }
@@ -899,7 +899,7 @@ Whether to use http or https.
 **```UseExposeErrors```**  
 Whether exceptions and error messages should be exposed to the caller.
 
-**```Login```**  
+**```LogIn```**  
 * **```Username```** The username for login to the api.  
 * **```Password```**  The password for login to the api.
 
