@@ -246,6 +246,9 @@ BaseIdentityManager
 DefaultIdentityManager
 TransientIdentityManager
 
+![Identity Managers](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-IdentityManagers.png)  
+
+
 
 The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
 
