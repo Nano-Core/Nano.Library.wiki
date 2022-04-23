@@ -27,7 +27,7 @@ Most of the other interfaces defines the kind of operation is supported by the m
 The interface ```IEntityIdentity<TIdentity>```, defines an entity with an identifier property - ```Id```. The ```TIdentity``` generic type parameter can be any desired type, though it's recommended to use ```System.Guid```, which is also the default when deriving models from ```DefaultEntity```. Note, that it's possible to specify the identifier when creating entities through controller create action.
 
 ##### Object Model Interfaces Diagram
-![adsda](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
+![Model and Interfaces](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Models-Interfaces.png)
 
 The ```BaseEntity``` implements all interfaces, except ```IEntityIdentity<TIdentity>```. The ```DefaultEntity``` derives from ```BaseEntity``` and additionally implements the interface ```IEntityIdentity<Guid>```. Basically, deriving from the default implementation, enriches your models with a property for the unique identity and for the date it was created. Alternatively, use the ```DefaultEntity<TIdentity>```, if the default implementation using Guid as identity isn't desired.  
 
