@@ -99,7 +99,7 @@ Normally, you would derived your custom user from the ```IdentityUser<T>```, whe
 
 ![LogIn Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-Login.png)  
 
-![SignUp Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-signUp.png)  
+![SignUp Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-SignUp.png)  
 
 ![External Provider Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-ExternalLoginProviders.png)  
 
