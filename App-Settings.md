@@ -798,9 +798,6 @@ Default values listed.
 ```json
 "Logging": {
     "LogLevel": "Information",
-    "Sinks": [
-        "Console"
-    ],
     "LogLevelOverrides": 
     [
         {
@@ -813,10 +810,6 @@ Default values listed.
 **```LogLevel```**  
 The minimum severity of which logging is performed.  
 Allowed values include: ```Fatal```, ```Error```, ```Warning```, ```Information``` and ```Debug```.  
-
-**```Sinks```**  
-Array of sinks.  
-Only ```Console``` is currently supported.  
 
 **```LogLevelOverrides```**  
 Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
