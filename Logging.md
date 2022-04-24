@@ -25,9 +25,6 @@ See [Appendix - App Settings - Logging](app-settings#logging-section) for detail
 ```json
 "Logging": {
   "LogLevel": "Information",
-  "Sinks": [
-    "Console"
-  ],
   "LogLevelOverrides": 
   [
       {
