@@ -22,6 +22,25 @@ The ```DefaultIdentityManager``` exposes methods for handling all the interactio
 
 *** 
 
+### Object Model
+Security contains many models, to handle everything from login to change password, or logging in with an external provider. Most are straight forward, and is used as parameter for just one method in the ```IdentityManager```.  
+
+When adding the initial database migration snapshot, models and mappings related to identity is injected. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
+
+Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.  
+
+![LogIn Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-Login.png)  
+
+![SignUp Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-SignUp.png)  
+
+![External Provider Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-ExternalLoginProviders.png)  
+
+**NOTE:** All identity email addresses, user names and phone numbers must be unique or null. At least one must not be null.  
+
+
+
+*** 
+
 ### Configuration
 The ```Security``` section of the configuration defines behavior related to authentication and authorization in the application. The section is deserialized into an instance of ```SecurityOptions```, and injected as dependency during startup, thus available for injection throughout the application.  
 
@@ -91,19 +110,6 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ```
 
 *** 
-
-### Object Model
-When adding the initial database migration snapshot, models and mappings related to identity is injected. The models are based on ```Microsoft.AspNetCore.Identity``` library.  
-
-Normally, you would derived your custom user from the ```IdentityUser<T>```, when building a store for user identity. This approach is not possible when encapsulating functionality, as the consumer would have to deal with too many factors, such as generic parameters and constraints. By using a composite user model, where the identity and user is separated, Nano is able to manage the identity part without having to worry about custom properties. The Signup methods in Nano automatically links the two tables, and when a ```CustomUser``` is retrieved, the related ```IdentityUser``` data is retrieved as well.  
-
-![LogIn Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-Login.png)  
-
-![SignUp Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-SignUp.png)  
-
-![External Provider Classes](https://raw.githubusercontent.com/wiki/Nano-Core/Nano.Library/Images/Security-Classes-ExternalLoginProviders.png)  
-
-**NOTE:** All identity email addresses, user names and phone numbers must be unique or null. At least one must not be null.  
 
 #### Model
 The identity is associated with the user through a simple foreign key navigation, and is included when the user is queried, by deriving the custom user model from the ```DefaultEntityUser```.
