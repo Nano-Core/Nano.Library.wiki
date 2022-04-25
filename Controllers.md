@@ -120,15 +120,17 @@ Routing requests to controller actions, is done using the default convention, as
 * ```login/external/facebook/transient``` sign-in a user, using Facebook external provider.  
 * ```login/external/microsoft``` sign-in a user, using Microsoft external provider.  
 * ```login/external/microsoft/transient``` sign-in a user, using Microsoft external provider.  
-* ```external/google/data``` Get external data and access token from Google. Use with ```login/external/direct```.  
-* ```external/facebook/data``` Get external data and access token from Facebook. Use with ```login/external/direct```.  
-* ```external/microsoft/data``` Get external data and access token from Microsoft. Use with ```login/external/direct```.  
-* ```external/schemes``` Returning all configured external login providers.
+* ```external/google/data``` get external data and access token from Google. Use with ```login/external/direct```.  
+* ```external/facebook/data``` get external data and access token from Facebook. Use with ```login/external/direct```.  
+* ```external/microsoft/data``` get external data and access token from Microsoft. Use with ```login/external/direct```.  
+* ```external/schemes``` returns all configured external login providers.
 
 ##### Identity Actions
 * ```signup``` Registers a new user.
-* ```external/signup``` Registers a new user using an external login provider.
-* ```external/login/remove``` Removes the external login of a user.
+* ```signup/external/direct``` registers a new user using an external login provider data retrieved separately. Use with ```external/{provider}/data```
+* ```signup/external/google``` sign-up a user, using Google external provider.
+* ```signup/external/facebook``` sign-up a user, using Facebook external provider.
+* ```signup/external/microsoft``` sign-up a user, using Microsoft external provider.
 * ```username/set``` Sets a username for a user.
 * ```password/set``` Sets a password for a user.
 * ```password/reset``` Resets the password of a user.
@@ -138,6 +140,19 @@ Routing requests to controller actions, is done using the default convention, as
 * ```email/change/token``` Generates an change email token for a user.
 * ```email/confirm``` Confirms the email of a user.
 * ```email/confirm/token``` Generates an email confirmation token for a user.
+* ```phone/change``` Changes the phone number of a user
+* ```phone/change/token``` Generates an change phone token for a user.
+* ```phone/confirm``` Confirms the phone of a user.
+* ```phone/confirm/token``` Generates an phone confirmation token for a user.
+* ```external/login/remove``` Removes the external login of a user.
+* ```roles/{id}``` gets roles of a user.
+* ```roles/assign``` assign a role to a user.
+* ```roles/remove``` remove a role from a user.
+* ```claims``` get claims of a user.
+* ```claims/assign``` assign a claim to a user. 
+* ```claims/remove``` assign a claim from a user.
+* ```delete``` delete a user.
+* ```delete/many``` delete many users.
 
 ***
 
