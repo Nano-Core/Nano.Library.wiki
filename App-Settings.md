@@ -727,7 +727,7 @@ Default values listed.
             ]
         },
         "Facebook": {
-            "AooId": null,
+            "AppId": null,
             "AppSecret": "N/A",
             "Scopes": [
             ]
