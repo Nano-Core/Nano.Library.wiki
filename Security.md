@@ -236,23 +236,12 @@ The administrator will only be created if ```IsAuth=True``` in the [Security Sec
 ***
 
 ### Identity Manager
-The ```IdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
+The ```DefaultIdentityManager```, encapsulates features of Microsoft Identity (```UserManager``` and ```SignInManager```), exposes atomic methods for managing user identity, and simplifies using custom user identities, by separating the identity from the user.  
+
+The ```TransientIdentityManager``` contains methods for logging in users without having a identity store. This can be used to login transiently using the  administrator user defined in the configuration, or by using one of the supported external providers. Transient logins can't be refreshed.  
 
 
-BaseIdentityManager
-DefaultIdentityManager
-TransientIdentityManager
-
-
-
-
-
-
-Method | Description
---------------|-------------
-```SignInAdminTransientAsync``` |  
-```SignInExternalTransientAsync``` |
-```GetExternalProviderLoginData``` |
+#### Default Identity Manager methods
 
 Method | Description
 --------------|-------------
@@ -293,37 +282,13 @@ Method | Description
 ```RemoveRoleClaimAsync``` |
 ```DeleteIdentityUser``` |
 
+#### Transient Identity Manager methods
 
-
-
-
-
-#### Methods
-The ```IdentityManager``` contains the following methods:
-* **```GetJwtToken```** Generates a Jwt-token, from the passed data.
-* **```GetExternalProvidersAsync```** Gets all the configured external provider schemes.
-* **```GetExternalProviderInfoAsync```** Gets the external provider info for a login instance.
-* **```ValidateExternalProviderAccessToken```** Validates the external provider token for a login instance.
-* **```SignInAsync```** Signs in the user.
-* **```SignInAdminAsync```** Signs in the admin user, defined in the config security section.
-* **```SignInRefreshAsync```** Refreshes the login of a signed-in user.
-* **```SignInExternalAsync```** Signs in a use with external login info.
-* **```SignInExternalTransientAsync```** Signs in a use with external login info transiently (no identity backing-store).
-* **```SignInExternalChallangeAsync```** Executes a challenge towards the external login provider.
-* **```SignInExternalChallangeCallbackAsync```** The callback for capturing the external provider challenge result.
-* **```SignOutAsync```** Logs out a user.
-* **```SignUpAsync```** Registers a new user.
-* **```SignUpExternalAsync```** Registers a new user using an external login provider.
-* **```RemoveExternalLoginAsync```** Removes the external login of a user.
-* **```SetPasswordAsync```** Sets a password for a user.
-* **```SetUsernameAsync```** Sets a username for a user.
-* **```ResetPasswordAsync```** Resets the password of a user.
-* **```ChangePasswordAsync```** Changes the password of a user.
-* **```ChangeEmailAsync```** Changes the email address of a user
-* **```ConfirmEmailAsync```** Confirms the email of a user.
-* **```GenerateChangeEmailTokenAsync```** Generates an change email token for a user.
-* **```GenerateConfirmEmailTokenAsync```** Generates an email confirmation token for a user.
-* **```GenerateResetPasswordTokenAsync```** Generates an reset password token for a user. 
+Method | Description
+--------------|-------------
+```SignInAdminTransientAsync``` |  
+```SignInExternalTransientAsync``` |
+```GetExternalProviderLoginData``` |
 
 ***
 
