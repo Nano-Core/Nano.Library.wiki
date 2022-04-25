@@ -102,18 +102,28 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete Many (POST / DELETE)```, delete many models.
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 
+##### Home Actions
+* ```ping``` Ping.
+* ```user``` Get information about the current user.  
+* ```services``` Get Services. The services dependencies registered during application start-up.  
+* ```language``` Sets the language in a cookie, for use with following requests.
+* ```timezone``` Sets the timezone in a cookie, for use with following requests.  
+
 ##### Auth Actions
 * ```login``` authenticating a user and returns an access token (jwt).  
-* ```logoff``` logs off the user.
-* ```external/login``` login using external login provider.
+* ```login/refresh``` refreshes the login and creates a new access token (jwt).  
+* ```login/external/direct``` sign-in a user, from data received from a separate external authentication.  
+* ```login/external/direct/transient``` sign-in a user transient, from data received from a separate external authentication.  
+* ```login/external/google``` sign-in a user, using Google external provider.  
+* ```login/external/google/transient``` sign-in a user, using Google external provider.  
+* ```login/external/facebook``` sign-in a user, using Facebook external provider.  
+* ```login/external/facebook/transient``` sign-in a user, using Facebook external provider.  
+* ```login/external/microsoft``` sign-in a user, using Microsoft external provider.  
+* ```login/external/microsoft/transient``` sign-in a user, using Microsoft external provider.  
+* ```external/google/data``` Get external data and access token from Google. Use with ```login/external/direct```.  
+* ```external/facebook/data``` Get external data and access token from Facebook. Use with ```login/external/direct```.  
+* ```external/microsoft/data``` Get external data and access token from Microsoft. Use with ```login/external/direct```.  
 * ```external/schemes``` Returning all configured external login providers.
-
-##### Home Actions
-* ```index``` Ping.
-* ```language``` Sets the language in a cookie, for use with following requests.
-* ```services``` Get Services. The services dependencies registered during application start-up.  
-* ```timezone``` Sets the timezone in a cookie, for use with following requests.  
-* ```user``` Get information about the current user.  
 
 ##### Identity Actions
 * ```signup``` Registers a new user.
