@@ -245,50 +245,51 @@ The ```TransientIdentityManager``` contains methods for logging in users without
 
 Method | Description
 --------------|-------------
-```SignInAsync``` |
-```SignInExternalAsync``` |
-```GetExternalProvidersAsync``` |
-```SignInRefreshAsync``` |
-```SignOutAsync``` |
-```SignUpAsync``` |
-```SignUpExternalAsync``` |
-```RemoveExternalLoginAsync``` |
-```SetUsernameAsync``` |
-```SetPasswordAsync``` |
-```ResetPasswordAsync``` |
-```ChangePasswordAsync``` |
-```ChangeEmailAsync``` |
-```ConfirmEmailAsync``` |
-```ChangePhoneNumberAsync``` |
-```ConfirmPhoneNumberAsync``` |
-```GenerateResetPasswordTokenAsync``` |
-```GenerateConfirmEmailTokenAsync``` |
-```GenerateChangeEmailTokenAsync``` |
-```GenerateConfirmPhoneNumberTokenAsync``` |
-```GenerateChangePhoneNumberTokenAsync``` |
-```GetRolesAsync``` |
-```CreateRoleAsync``` |
-```DeleteRoleAsync``` |
-```GetUserRolesAsync``` |
-```AssignUserRoleAsync``` |
-```RemoveUserRoleAsync``` |
-```GetUserClaimAsync``` |
-```GetUserClaimsAsync``` |
-```AssignUserClaimAsync``` |
-```RemoveUserClaimAsync``` |
-```GetRoleClaimAsync``` |
-```GetRoleClaimsAsync``` |
-```AssignRoleClaimAsync``` |
-```RemoveRoleClaimAsync``` |
-```DeleteIdentityUser``` |
+```SignInAsync``` | Signs in the user.
+```SignInExternalAsync``` | Signs in a user with external provider login.
+```GetExternalProvidersAsync``` | Gets all the configured external provider schemes.
+```SignInRefreshAsync``` | Refreshes the login of a signed-in user.
+```SignOutAsync``` |  Logs out a user.
+```SignUpAsync``` | Registers a new user.
+```SignUpExternalAsync``` | Registers a new user using an external login provider.
+```RemoveExternalLoginAsync``` | Removes the external login of a user.
+```SetUsernameAsync``` | Sets a username for a user.
+```SetPasswordAsync``` | Sets a password for a user.
+```ResetPasswordAsync``` | Resets the password of a user.
+```ChangePasswordAsync``` | Changes the password of a user.
+```ChangeEmailAsync``` | Changes the email address of a user
+```ConfirmEmailAsync``` | Confirms the email of a user.
+```ChangePhoneNumberAsync``` | Changes the phone number of a user
+```ConfirmPhoneNumberAsync``` | Confirms the phone number of a user. 
+```GenerateResetPasswordTokenAsync``` | Generates an reset password token for a user. 
+```GenerateConfirmEmailTokenAsync``` | Generates an email confirmation token for a user.
+```GenerateChangeEmailTokenAsync``` | Generates an change email token for a user.
+```GenerateConfirmPhoneNumberTokenAsync``` | Generates an phone number confirmation token for a user.
+```GenerateChangePhoneNumberTokenAsync``` | Generates an change phone number token for a user.
+```GetRolesAsync``` | Get all roles.
+```CreateRoleAsync``` | Create a new role.
+```DeleteRoleAsync``` | Delete a role.
+```GetUserRolesAsync``` | Get the roles associated with a user.
+```AssignUserRoleAsync``` | Assign a roles to a user.
+```RemoveUserRoleAsync``` | Remove a role from a user.
+```GetUserClaimAsync``` | Get the claims of a user.
+```GetUserClaimsAsync``` | Get a claim of a user.
+```AssignUserClaimAsync``` | Assign a claim to a user.
+```RemoveUserClaimAsync``` | Remove a claim from a user.
+```GetRoleClaimAsync``` | Get a role claim.
+```GetRoleClaimsAsync``` | Get role claims.
+```AssignRoleClaimAsync``` | Assign a role claim.
+```RemoveRoleClaimAsync``` | Remove a role claim.
+```CreateUser``` | Creates a custom user, and the identity user association.
+```DeleteIdentityUser``` | Delete the Identity user.
 
 #### Transient Identity Manager methods
 
 Method | Description
 --------------|-------------
-```SignInAdminTransientAsync``` |  
-```SignInExternalTransientAsync``` |
-```GetExternalProviderLoginData``` |
+```SignInAdminTransientAsync``` | Signs in the admin user, defined in the config security section.
+```SignInExternalTransientAsync``` | Signs in a use with external login info transiently (no identity backing-store).
+```GetExternalProviderLoginData``` | Get the external login data from an external provider. Basically, signing in the user, and getting the external token, and other data.
 
 ***
 
