@@ -92,7 +92,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
             ]
         },
         "Facebook": {
-            "AooId": null,
+            "AppId": null,
             "AppSecret": "N/A",
             "Scopes": [
             ]
