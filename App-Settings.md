@@ -627,6 +627,7 @@ Default values listed.
     "UseSoftDeletetion": true, 
     "UseSensitiveDataLogging": false,
     "UseHealthCheck": true,
+    "UnhealthyStatus": "Unhealthy",
     "DefaultCollation": null,
     "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
 }
@@ -670,6 +671,9 @@ Enables or disables logging of sensitive data. Typically this would be enabled f
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
+
+**```UnhealthyStatus```**  
+The health check status when unhealthy. Default: Unhealthy
 
 **```DefaultCollation```**  
 The default collation used for the database. If none is specified, the default of the database provider will be applied.
@@ -830,7 +834,8 @@ Default values listed.
     "UseSsl": false,
     "Timeout": 30,
     "Heartbeat": 0,
-    "UseHealthCheck": true
+    "UseHealthCheck": true,
+    "UnhealthyStatus": "Unhealthy"
 }
 ```
 **```Host```**  
@@ -861,6 +866,9 @@ A value of zero means disabled.
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
 
+**```UnhealthyStatus```**  
+The health check status when unhealthy. Default: Unhealthy
+
 ***
 
 ### Api Sections
@@ -872,6 +880,8 @@ Default values listed.
     "Port": 80,
     "UseSsl": false,
     "UseExposeErrors": false,
+    "UseHealthCheck": true,
+    "UnhealthyStatus": "Degraded"
     "LogIn": {
         "Username": "admin",
         "Password": "abc12|+d34DadD"
