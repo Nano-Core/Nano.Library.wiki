@@ -37,7 +37,8 @@ See [Appendix - App Settings - Eventing](app-settings-eventing) for details abou
   "UseSsl": false,
   "Timeout": 30,
   "Heartbeat": 0,
-  "UseHealthCheck": true
+  "UseHealthCheck": true,
+  "UnhealthyStatus": "Unhealthy"
 }
 ```
  
