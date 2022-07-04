@@ -335,8 +335,10 @@ It's possible to derive form the ```BaseApi``` abstract implementation, though t
     "Root": "api",
     "Port": 80,
     "UseSsl": false,
-    "UseExposeErrors": false,
     "TimeoutInSeconds": 30,
+    "UseExposeErrors": false,
+    "UseHealthCheck": true,
+    "UnhealthyStatus": "Degraded",
     "LogIn": {
       "Username": null,
       "Password": null
