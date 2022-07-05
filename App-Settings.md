@@ -673,7 +673,7 @@ Enables or disables logging of sensitive data. Typically this would be enabled f
 Enables the health check of the data provider.  
 
 **```UnhealthyStatus```**  
-The health check status when unhealthy. Default: Unhealthy
+The health check status when unhealthy. Default: Unhealthy. Allowed Values. Unhealthy, Degraded.  
 
 **```DefaultCollation```**  
 The default collation used for the database. If none is specified, the default of the database provider will be applied.
@@ -867,7 +867,7 @@ A value of zero means disabled.
 Enables the health check of the data provider.  
 
 **```UnhealthyStatus```**  
-The health check status when unhealthy. Default: Unhealthy
+The health check status when unhealthy. Default: Unhealthy. Allowed Values. Unhealthy, Degraded.
 
 ***
 
@@ -901,6 +901,12 @@ Whether to use http or https.
 
 **```UseExposeErrors```**  
 Whether exceptions and error messages should be exposed to the caller.
+
+**```UseHealthCheck```**  
+Enables the health check of the data provider.  
+
+**```UnhealthyStatus```**  
+The health check status when unhealthy. Default: Unhealthy. Allowed Values. Unhealthy, Degraded.
 
 **```LogIn```**  
 * **```Username```** The username for login to the api.  
