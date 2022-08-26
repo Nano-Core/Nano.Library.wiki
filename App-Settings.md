@@ -630,6 +630,14 @@ Default values listed.
     "UnhealthyStatus": "Unhealthy",
     "DefaultCollation": null,
     "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+    "MemoryCache": {
+        "MaxEntries": 5000,
+        "ExpirationTimeoutInSeconds": 300,
+        "ExpirationScanFrequencyInSeconds": 60,
+        "ExpirationMode": "Sliding",
+        "IgnoredTableNames": [
+    ]
+  } 
 }
 ```
 **```BatchSize```**  
@@ -681,6 +689,14 @@ The default collation used for the database. If none is specified, the default o
 **```ConnectionString```**  
 The connection-string used to establish a connection to the data provider.  
 A template for a connection-string is shown in the sample below. Any valid connection-string may be used.
+
+* **```MemoryCache```**  
+The memory cache configuration for the application.    
+  * **```MaxEntries```**: The maximum number of cache entries. Default: 5000.
+  * **```ExpirationTimeoutInSeconds```**: The number of seconds before a cache entry expires. Default: 300. 
+  * **```ExpirationScanFrequencyInSeconds```**: The expiration scan interval in seconds. Default: 60.
+  * **```ExpirationMode```**: The mode for cache expiration. Absolute or Sliding. Default: Sliding.
+  * **```IgnoredTableNames```**: The table names that is ignored from the cache.
 
 ***
 ### Security Section
