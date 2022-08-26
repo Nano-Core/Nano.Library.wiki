@@ -690,7 +690,7 @@ The default collation used for the database. If none is specified, the default o
 The connection-string used to establish a connection to the data provider.  
 A template for a connection-string is shown in the sample below. Any valid connection-string may be used.
 
-* **```MemoryCache```**  
+**```MemoryCache```**  
 The memory cache configuration for the application.    
   * **```MaxEntries```**: The maximum number of cache entries. Default: 5000.
   * **```ExpirationTimeoutInSeconds```**: The number of seconds before a cache entry expires. Default: 300. 
