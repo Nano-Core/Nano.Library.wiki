@@ -56,7 +56,15 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseHealthCheck": true,
   "UnhealthyStatus": "Unhealthy",
   "DefaultCollation": null,
-  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}"
+  "ConnectionString": "Server={host};Database={database};Uid={user};Pwd={password}",
+  "MemoryCache": {
+    "MaxEntries": 5000,
+    "ExpirationTimeoutInSeconds": 300,
+    "ExpirationScanFrequencyInSeconds": 60,
+    "ExpirationMode": "Sliding",
+    "IgnoredTableNames": [
+    ]
+  }
 }
 ```
 
