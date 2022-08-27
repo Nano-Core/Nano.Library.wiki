@@ -411,10 +411,11 @@ Default values listed.
             "Timeout": "00:20:00"
         },
         "HealthCheck": {
-          "EvaluationInterval": 10,
-          "FailureNotificationInterval": 60,
           "UseHealthCheck": true,
           "UseHealthCheckUI": true,
+          "EvaluationInterval": 10,
+          "FailureNotificationInterval": 60,
+          "MaximumHistoryEntriesPerEndpoint": 50,
           "WebHooks": [
             {
               "Name": null,
@@ -543,10 +544,11 @@ The configurable hosting parameters.
   * **```IsEnabled```** Enables or disables the use of session.  
   * **```Timeout```** The timeout value used for the session.  
 * **```HealthCheck```**  
-  * **```EvaluationInterval```** The evaluation interval for invoking health-check. Default: 10.  
-  * **```FailureNotificationInterval```** The time interval between failure notifications. Default: 60.   
   * **```UseHealthCheck```** Enables the health check of the application.
   * **```UseHealthCheckUI```** Enables the health check UI to be included in the application.
+  * **```EvaluationInterval```** The evaluation interval for invoking health-check. Default: 10.  
+  * **```FailureNotificationInterval```** The time interval between failure notifications. Default: 60.   
+  * **```MaximumHistoryEntriesPerEndpoint```** The maximum number of historical entries per endpoint in the UI database. Default: 50
   * **```WebHooks```**   
     * **```Name```** The name of the webhook.  
     * **```Url```** The url.  
