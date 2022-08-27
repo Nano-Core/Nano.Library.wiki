@@ -385,10 +385,11 @@ See [Appendix - App Settings](app-settings) for details about the web section an
             "Timeout": "00:20:00"
         },
         "HealthCheck": {
-          "EvaluationInterval": 10,
-          "FailureNotificationInterval": 60,
           "UseHealthCheck": true,
           "UseHealthCheckUI": true,
+          "EvaluationInterval": 10,
+          "FailureNotificationInterval": 60,
+          "MaximumHistoryEntriesPerEndpoint": 50,
           "WebHooks": [
             {
               "Name": null,
