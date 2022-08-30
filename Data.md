@@ -47,6 +47,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "QueryRetryCount": 0,
   "QueryIncludeDepth": "4",
   "UseAudit": true,
+  "UseAutoSave": false,
   "UseMemoryCache": true,
   "UseLazyLoading": true,
   "UseCreateDatabase": false,
