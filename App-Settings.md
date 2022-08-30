@@ -622,6 +622,7 @@ Default values listed.
     "QueryRetryCount": "0",
     "QueryIncludeDepth": "4",
     "UseAudit": true,
+    "UseAutoSave": false,
     "UseMemoryCache": true,
     "UseLazyLoading": true,
     "UseCreateDatabase": true,
@@ -659,6 +660,10 @@ The maximum depth for nested property includes when querying. This only counts t
 
 **```UseAudit```**  
 Enables or disables the use of audit transaction log.  
+
+**```UseAutoSave```**  
+Automatically saves changes to the database from the repository.  
+Should not be enabled if you are using add, update and delete methods asynchronously.  
 
 **```UseMemoryCache```**  
 Enables or disables the use of distributed memory cache.  
