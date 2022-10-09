@@ -359,6 +359,9 @@ The controller part, relates to the generic entity type, specified as generic ty
 
 Be aware, that when Nano pluralizes the name of the entity, just and 's' is appended to the name. So in order to use the api-client properly, always name your controllers like: ```{EntityTypeName}s```.  
 
+#### Responses
+Define a json response, and for files use either ```Stream``` or ```NamedStream``` as response.  
+
 #### Identity
 When identity is used in the application, and one or more controllers derived from ```IdentityController<TEntity, TCriteria>```, derived your api-client implementation from ```IdentityApi```, to gain access to all the same methods as it's counter-part controller implementation.
 ##### Sample Implementation
