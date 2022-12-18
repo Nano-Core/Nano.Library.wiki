@@ -126,6 +126,7 @@ Routing requests to controller actions, is done using the default convention, as
 * ```external/schemes``` returns all configured external login providers.
 
 ##### Identity Actions
+* ```password/options``` Get the password options.
 * ```signup``` Registers a new user.
 * ```signup/external/direct``` registers a new user using an external login provider data retrieved separately. Use with ```external/{provider}/data```
 * ```signup/external/google``` sign-up a user, using Google external provider.
