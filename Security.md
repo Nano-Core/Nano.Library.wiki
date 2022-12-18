@@ -260,6 +260,7 @@ Method | Description
 ```SetUsernameAsync``` | Sets a username for a user.
 ```SetPasswordAsync``` | Sets a password for a user.
 ```ResetPasswordAsync``` | Resets the password of a user.
+```GetPasswordOptions``` | Get the password options.
 ```ChangePasswordAsync``` | Changes the password of a user.
 ```ChangeEmailAsync``` | Changes the email address of a user
 ```ConfirmEmailAsync``` | Confirms the email of a user.
