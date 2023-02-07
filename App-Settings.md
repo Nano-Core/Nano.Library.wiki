@@ -629,6 +629,7 @@ Default values listed.
     "UseMigrateDatabase": true,
     "UseSoftDeletetion": true, 
     "UseSensitiveDataLogging": false,
+    "UseConnectionPooling": true, 
     "UseHealthCheck": true,
     "UnhealthyStatus": "Unhealthy",
     "DefaultCollation": null,
@@ -683,6 +684,9 @@ When invoking methods for deleting entities, instead of actually remove the data
 
 **```UseSensitiveDataLogging```**  
 Enables or disables logging of sensitive data. Typically this would be enabled for development (local) environments.  
+
+**```UseConnectionPooling```**  
+Enables or disables database connection pooling.  
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
