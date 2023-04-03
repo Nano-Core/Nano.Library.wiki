@@ -891,6 +891,9 @@ The connection timeout.
 The number of seconds between application sending heartbeat to eventing provider.  
 A value of zero means disabled.
 
+**```PrefecthCount```**  
+The prefetch count for the channel.  
+
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
 
