@@ -36,7 +36,8 @@ See [Appendix - App Settings - Eventing](app-settings-eventing) for details abou
   "Port": 5672,
   "UseSsl": false,
   "Timeout": 30,
-  "Heartbeat": 0,
+  "Heartbeat": 60,
+  "PrefetchCount": 50,
   "UseHealthCheck": true,
   "UnhealthyStatus": "Unhealthy"
 }
