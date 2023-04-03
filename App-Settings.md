@@ -860,7 +860,8 @@ Default values listed.
     "Password": null,
     "UseSsl": false,
     "Timeout": 30,
-    "Heartbeat": 0,
+    "Heartbeat": 60,
+    "PrefetchCount": 50,
     "UseHealthCheck": true,
     "UnhealthyStatus": "Unhealthy"
 }
