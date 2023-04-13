@@ -629,7 +629,7 @@ Default values listed.
     "UseMigrateDatabase": true,
     "UseSoftDeletetion": true, 
     "UseSensitiveDataLogging": false,
-    "UseConnectionPooling": true, 
+    "UseConnectionPooling": false, 
     "UseHealthCheck": true,
     "UnhealthyStatus": "Unhealthy",
     "DefaultCollation": null,
