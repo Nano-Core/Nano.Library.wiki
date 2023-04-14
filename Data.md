@@ -54,7 +54,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseMigrateDatabase": true,
   "UseSoftDeletetion": true,
   "UseSensitiveDataLogging": false,
-  "UseConnectionPooling": true,
+  "UseConnectionPooling": false,
   "UseHealthCheck": true,
   "UnhealthyStatus": "Unhealthy",
   "DefaultCollation": null,
