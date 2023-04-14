@@ -718,7 +718,8 @@ Default values listed.
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
-        "SecretKey": null,
+        "PublicKey": null,
+        "PrivateKey": null,
         "ExpirationInHours": 72,
         "RefreshExpirationInHours": 336
     },
@@ -779,7 +780,8 @@ Enables the auth-controller and the creation of an admin user.
 **```Jwt```** The configurable jwt parameters.  
 * **```Issuer```** The jwt token issuer.  
 * **```Audience```** The audience claim value.  
-* **```SecretKey```** The secret key, used to encrypt and decrypt jwt tokens.  
+* **```PublicKey```** The public base64 encoded key, used to encrypt and decrypt jwt tokens.  
+* **```privateKey```** The private base64 encoded key, used to encrypt and decrypt jwt tokens.  
 * **```ExpirationInHours```** The token expiration time in hours. When using external provider authentication, the jwt-token, should not have a higher expiration than the external token.  
 * **```RefreshExpirationInHours```** The refresh token expiration time in hours.  
 
