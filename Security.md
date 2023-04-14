@@ -43,7 +43,8 @@ See [Appendix - App Settings](app-settings) for details about the app section an
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
-        "SecretKey": null,
+        "PublicKey": null,
+        "PrivateKey": null,
         "ExpirationInHours": 72,
         "RefreshExpirationInHours": 72
     },
