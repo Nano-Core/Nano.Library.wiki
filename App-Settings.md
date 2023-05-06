@@ -433,6 +433,7 @@ Default values listed.
         "XssProtectionPolicyHeader": "Disabled"
     },
     "Documentation": {
+        "CspNonce": null,
         "Contact": {
             "Name": null,
             "Email": null,
@@ -589,6 +590,7 @@ The configurable hosting parameters.
   * **```Password```** The password for the certificate.
 
 **```Documentation```**  
+* **```CspNonce```**: The static nonce value to use for csp for swagger.    
 * **```Contact```**  
 The contact information of the person or organization.  
   * **```Name```**: The contact name.
