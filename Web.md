@@ -407,6 +407,7 @@ See [Appendix - App Settings](app-settings) for details about the web section an
         "XssProtectionPolicyHeader": "Disabled"
     },
     "Documentation": {
+        "IsEnabled": true,
         "CspNonce": null,
         "Contact": {
             "Name": null,
