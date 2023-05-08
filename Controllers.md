@@ -105,7 +105,6 @@ Routing requests to controller actions, is done using the default convention, as
 ##### Home Actions
 * ```ping``` Ping.
 * ```user``` Get information about the current user.  
-* ```services``` Get Services. The services dependencies registered during application start-up.  
 * ```language``` Sets the language in a cookie, for use with following requests.
 * ```timezone``` Sets the timezone in a cookie, for use with following requests.  
 
