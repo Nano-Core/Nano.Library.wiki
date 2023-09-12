@@ -390,6 +390,13 @@ Default values listed.
           "PluginTypes": [
           ]
         },
+        "Cors": {
+          "Origin": {
+            "EmbedderPolicy": null,
+            "OpenerPolicy": null,
+            "ResourcePolicy": null
+          }
+        },
         "Cache": {
             "IsEnabled": true, 
             "MaxSize": 1024,
@@ -528,6 +535,11 @@ The configurable hosting parameters.
     * **```XrSpatialTracking```** Controls whether or not the current document is allowed to use the WebXR Device API to interact with a WebXR session.  
   * **```ReportUris```** Directive instructs the user agent to report violation attempts.  
   * **```PluginTypes```** Directive restricts the set of plugins that can be embedded into a document.  
+* **```Cors```** Cors options.
+  * **```Origin```** Origin options.
+    * **```EmbedderPolicy```** Embedder policy. 
+    * **```OpenerPolicy```** Opener policy.
+    * **```ResourcePolicy```** Resource policy.
 * **```Cache```** Adds ```Cache-Control: no-cache, no-store, must-revalidate | Expires: -1 | Pragma: no-cache``` headers to all requests. Every request / page will be reloaded. [**Read more...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-cache-headers.html).
   * **```IsEnabled```** Enables or disables the use of caching.
   * **```MaxBodySize```** The maximum size in Mega Bytes (MB).
