@@ -364,6 +364,13 @@ See [Appendix - App Settings](app-settings) for details about the web section an
           "PluginTypes": [
           ]
         },
+        "Cors": {
+          "Origin": {
+            "EmbedderPolicy": null,
+            "OpenerPolicy": null,
+            "ResourcePolicy": null
+          }
+        },
         "Cache": {
             "IsEnabled": true, 
             "MaxSize": 1024,
