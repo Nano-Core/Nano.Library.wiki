@@ -40,6 +40,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ```json
 "Security": {
     "IsAuth": true,
+    "TokensExpirationInHours": 24,
     "Jwt": {
         "Issuer": "issuer",
         "Audience": "audience",
