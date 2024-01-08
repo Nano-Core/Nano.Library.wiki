@@ -16,7 +16,6 @@
 * [Content Type Negotiation](#content-type-negotiation)
 * [Serialization / Deserialization](#serialization--deserialization)
 * [Health Checks](#health-checks)
-* [Api-Client (Generic)](#api-client-generic)
 *** 
 
 ### Summary
