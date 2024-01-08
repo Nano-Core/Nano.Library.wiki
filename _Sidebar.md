@@ -15,6 +15,7 @@
 * **[[Security]]**
 * **[[Repositories]]**
 * **[[Controllers]]**
+* **[[Api-Client]]**
 #### Appendix
 * **[[App Settings]]**
 * **[[Supported Providers]]**
