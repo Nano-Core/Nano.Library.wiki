@@ -1,3 +1,8 @@
+### Table of Contents
+* [Summary](#summary)
+* [Configuration](#configuration)
+
+*** 
 
 ### Api-Client (Generic)
 Nano provides a generic api-client implementation, that can be used by other services to seamlessly connect and communicate with your micro-service. The implementation consists of an abstract ```BaseApi``` class implementation, from which the concrete and specific implementation of the micro-service can be derived. The base class provides methods for accessing all controllers and actions, using generic methods and conventions.  
