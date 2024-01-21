@@ -368,13 +368,6 @@ See [Appendix - App Settings](app-settings) for details about the web section an
           "AllowedHeaders": [
           ],
           "AllowedMethods": [
-            "GET",
-            "POST",
-            "PUT",
-            "PATCH",
-            "DELETE",
-            "HEAD",
-            "OPTIONS"
           ],
           "AllowCredentials": true,
           "Origin": {
