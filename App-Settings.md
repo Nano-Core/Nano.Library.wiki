@@ -394,13 +394,6 @@ Default values listed.
           "AllowedHeaders": [
           ],
           "AllowedMethods": [
-            "GET",
-            "POST",
-            "PUT",
-            "PATCH",
-            "DELETE",
-            "HEAD",
-            "OPTIONS"
           ],
           "AllowCredentials": true,
           "Origin": {
