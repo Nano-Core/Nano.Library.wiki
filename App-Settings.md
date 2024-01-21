@@ -69,8 +69,6 @@ Default values listed.
         ],
         "PortsHttps": [
         ],
-        "AllowedOrigins": [
-        ],
         "ShutdownTimeout": 10,
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
@@ -391,6 +389,20 @@ Default values listed.
           ]
         },
         "Cors": {
+          "AllowedOrigins": [
+          ],
+          "AllowedHeaders": [
+          ],
+          "AllowedMethods": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE",
+            "HEAD",
+            "OPTIONS"
+          ],
+          "AllowCredentials": true,
           "Origin": {
             "EmbedderPolicy": null,
             "OpenerPolicy": null,
@@ -461,7 +473,6 @@ The configurable hosting parameters.
 * **```Ports```** The ports that the application will be configured to listen and respond to.  
 * **```PortsHttps```** The https ports that the application will be configured to listen and respond to.  
 * **```ShutdownTimeout```** The number of seconds the application will wait after receiving a SIGTERM signal. Defaults to 10 seconds.  
-* **```AllowedOrigins```** The allowed origins. Defaults to _"*"_ (any).  
 * **```UseHttpsRequired```** Configures https to be required for all requests.   
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarded headers.
 * **```UseResponseCompression```** Enables compression of http GET responses.
@@ -536,6 +547,9 @@ The configurable hosting parameters.
   * **```ReportUris```** Directive instructs the user agent to report violation attempts.  
   * **```PluginTypes```** Directive restricts the set of plugins that can be embedded into a document.  
 * **```Cors```** Cors options.
+  * **```AllowedOrigins```** The allowed origins. Defaults to any if none is specified.  
+  * **```AllowedHeaders```** The allowed headers. Defaults to _"Origin, Server, Date, Cache-Control, Accept, Content-Type, Transfer-Encoding, Connection, Content-Encoding, RequestId, api-supported-versions, Strict-Transport-Security, X-Frame-Options, X-XSS-Protection, X-Content-Type-Options, X-Download-Options, X-Robots-Tag, X-Requested-With, TZ"_ if none is specified.  
+  * **```AllowedMethod```** The allowed method. Defaults to all if none is specified.  
   * **```Origin```** Origin options.
     * **```EmbedderPolicy```** Embedder policy. 
     * **```OpenerPolicy```** Opener policy.
