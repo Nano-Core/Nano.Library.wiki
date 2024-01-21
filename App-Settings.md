@@ -541,7 +541,7 @@ The configurable hosting parameters.
   * **```PluginTypes```** Directive restricts the set of plugins that can be embedded into a document.  
 * **```Cors```** Cors options.
   * **```AllowedOrigins```** The allowed origins. Defaults to any if none is specified.  
-  * **```AllowedHeaders```** The allowed headers. Defaults to _"Origin, Server, Date, Cache-Control, Accept, Content-Type, Transfer-Encoding, Connection, Content-Encoding, RequestId, api-supported-versions, Strict-Transport-Security, X-Frame-Options, X-XSS-Protection, X-Content-Type-Options, X-Download-Options, X-Robots-Tag, X-Requested-With, TZ"_ if none is specified.  
+  * **```AllowedHeaders```** The allowed headers. Defaults to any if none is specified.  
   * **```AllowedMethods```** The allowed methods. Defaults to all if none is specified.  
   * **```AllowCredentials```** Whether credentials is allowed. Default: true.   
   * **```Origin```** Origin options.
