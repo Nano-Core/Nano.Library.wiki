@@ -43,8 +43,6 @@ See [Appendix - App Settings](app-settings) for details about the web section an
         ],
         "PortsHttps": [
         ],
-        "AllowedOrigins": [
-        ],
         "ShutdownTimeout": 10,
         "UseHttpsRequired": false,
         "UseForwardedHeaders": true, 
@@ -365,6 +363,20 @@ See [Appendix - App Settings](app-settings) for details about the web section an
           ]
         },
         "Cors": {
+          "AllowedOrigins": [
+          ],
+          "AllowedHeaders": [
+          ],
+          "AllowedMethods": [
+            "GET",
+            "POST",
+            "PUT",
+            "PATCH",
+            "DELETE",
+            "HEAD",
+            "OPTIONS"
+          ],
+          "AllowCredentials": true,
           "Origin": {
             "EmbedderPolicy": null,
             "OpenerPolicy": null,
