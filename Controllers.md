@@ -252,7 +252,12 @@ The documentation is based on [Swashbuckle.AspNetCore](https://github.com/domain
 ### Versioning
 During application startup, Nano registers dependencies for enabling api versioning. Obviously, since most controller actions will be inherited from one or more of the base controller implementations, versioning has to be annotated in derived controller classes. Additionally, versioned action methods must be overridden in the derived controller, as the versioning would otherwise apply to all derived controller implementations.  
 
-Besides that, versioning follows the standard Net Core approach.  
+Clients can specify the version in the following ways:
+* Route segment (```vx```)
+* Query parameter (```api-version```)
+* Http header (```X-Api-Version```)
+
+Besides that, versioning follows the standard .Net Core approach.  
 
 See the official Microsoft documentation here: [Versioning Documentation](https://docs.microsoft.com/en-us/dotnet/core/versions/)  
 
