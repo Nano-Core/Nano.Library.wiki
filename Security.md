@@ -46,7 +46,7 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "Audience": "audience",
         "PublicKey": null,
         "PrivateKey": null,
-        "ExpirationInHours": 72,
+        "ExpirationInMinutes": 60,
         "RefreshExpirationInHours": 72
     },
     "User": {
