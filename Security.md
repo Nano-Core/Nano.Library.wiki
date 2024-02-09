@@ -268,11 +268,13 @@ Method | Description
 ```ConfirmEmailAsync``` | Confirms the email of a user.
 ```ChangePhoneNumberAsync``` | Changes the phone number of a user
 ```ConfirmPhoneNumberAsync``` | Confirms the phone number of a user. 
+```VerifyCustomTokenAsync``` | Verifies a custom token. 
 ```GenerateResetPasswordTokenAsync``` | Generates an reset password token for a user. 
 ```GenerateConfirmEmailTokenAsync``` | Generates an email confirmation token for a user.
 ```GenerateChangeEmailTokenAsync``` | Generates an change email token for a user.
 ```GenerateConfirmPhoneNumberTokenAsync``` | Generates an phone number confirmation token for a user.
 ```GenerateChangePhoneNumberTokenAsync``` | Generates an change phone number token for a user.
+```GenerateCustomTokenAsync``` | Generates a custom token for a user.
 ```GetRolesAsync``` | Get all roles.
 ```CreateRoleAsync``` | Create a new role.
 ```DeleteRoleAsync``` | Delete a role.
