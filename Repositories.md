@@ -48,8 +48,10 @@ Add / Update Many | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(e
 Delete | ```void DeleteAsync<IEntityDeletable>(id);``` | Deletes the entity with the provided id.
 Delete | ```void DeleteAsync<IEntityDeletable>(entity);``` | Deletes the provided entity.
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
-Delete Many | ```void DeleteManyAsync<TEntity, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
+Delete Many | ```void DeleteManyAsync<TEntityDeletable, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
+Delete Many Bulk | ```void DeleteManyAsync<TEntityDeletable, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
+Delete Many Bulk | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
 Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(ids);``` | Bulk deletes (hard) the entities of the provided array of id's.
 Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(entities);``` | Bulk deletes (hard) the provided array of entities.
 Count | ```void CountAsync<TEntity>(criteria)```| Gets the count of elements satisfying the provided criteria.
