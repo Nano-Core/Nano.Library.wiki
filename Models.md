@@ -129,6 +129,9 @@ public class MyEntity : DefaultEntity
     public virtual string PhoneNumber { get; set; }
 }
 ```
+If the ```Publish``` is used on a base class, that entity type will be used when publishing the entity event. This allows discriminated types in the master service to be published as the base to subscribing services.  
+
+Also, it's possible through the ```params``` parameter of the ```Publish``` annotation, to pass additional properties in the event. Also nested classes are supported by using the ```.``` operator.  
 
 **NOTE**: Avoid sharing models having ```SubscribeAttribute```, with other Nano services, as the eventing subscription will be initialized unintentionally for that service as well.  
 
