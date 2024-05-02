@@ -447,6 +447,7 @@ Default values listed.
     "Documentation": {
         "IsEnabled": true,
         "CspNonce": null,
+        "UseDefaultVersion": true,
         "Contact": {
             "Name": null,
             "Email": null,
@@ -612,7 +613,8 @@ The configurable hosting parameters.
 
 **```Documentation```**  
 * **```IsEnabled```**: Toggle swagger enabled/disabled (defualt=true).  
-* **```CspNonce```**: The static nonce value to use for csp for swagger.    
+* **```CspNonce```**: The static nonce value to use for csp for swagger.  
+* **```UseDefaultVersion```**: Use the current App version as default api version.  
 * **```Contact```**  
 The contact information of the person or organization.  
   * **```Name```**: The contact name.
