@@ -421,6 +421,7 @@ See [Appendix - App Settings](app-settings) for details about the web section an
     "Documentation": {
         "IsEnabled": true,
         "CspNonce": null,
+        "UseDefaultVersion": true,
         "Contact": {
             "Name": null,
             "Email": null,
