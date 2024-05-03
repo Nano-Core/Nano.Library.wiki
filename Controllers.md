@@ -89,11 +89,11 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Query Count (GET / POST)```, query for number of models (criteria).
 
 ##### Writable Actions
-* ```Create (GET)```, get the html 'create' view.
 * ```Create (POST)```, create a model.
+* ```Create And Get (POST)```, create a model and reloads the model.
 * ```Create Many (POST)```, create many models.
-* ```Edit (GET)```, get the html 'edit' view.
 * ```Edit (POST / PUT)```, update a model.
+* ```Edit And Get (POST / PUT)```, update a model and reloads the model.
 * ```Edit Many (POST / PUT)```, update many models.
 * ```Delete (POST / DELETE)```, gets the html 'delete' view.
 * ```Delete (POST / DELETE)```, delete a model.
