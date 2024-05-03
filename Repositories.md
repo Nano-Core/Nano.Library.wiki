@@ -38,9 +38,11 @@ Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
 Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
+Add And Get | ```EntityCreatable AddAndGetAsync<IEntityCreatable>(entity);``` | Adds the provided entity, and reloads it with includes.
 Add Many | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
 Add Many Bulk | ```void AddManyBulkAsync<IEntityCreatable>(entities)``` | Bulk adds the provided array of entities. 
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
+Update And Get | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity, and reloads it with includes.
 Update Many | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
 Update Many Bulk | ```void UpdateManyBulkAsync<IEntityCreatable>(entities)``` | Bulk updates the provided array of entities. 
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
