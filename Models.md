@@ -121,7 +121,7 @@ The contract between the publisher and the subscriber is the type ```EntityEvent
 
 ##### Sample Implementation
 ```csharp
-[Publish]
+[Publish(params)]
 [Subscribe]
 public class MyEntity : DefaultEntity
 {
@@ -129,7 +129,7 @@ public class MyEntity : DefaultEntity
     public virtual string PhoneNumber { get; set; }
 }
 ```
-If the ```Publish``` is used on a base class, that entity type will be used when publishing the entity event. This allows discriminated types in the master service to be published as the base to subscribing services.  
+If the ```Publish``` is used on a base class, that entity type will be used when publishing the entity event. This allows discriminated types in the master service to be published as the base to subscribing services. Property names that needs to be synchronized can be specified in the ```params``` parameter, and it's possible to use dots to navigate to related entities and publish these properties as well. Be aware that changes to properties on related entities, won't trigger a publish. In this case you need to trigger the update of the entity after the related entity has been saved.  
 
 Also, it's possible through the ```params``` parameter of the ```Publish``` annotation, to pass additional properties in the event. Also nested classes are supported by using the ```.``` operator.  
 
