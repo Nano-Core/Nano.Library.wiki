@@ -4,6 +4,7 @@
 * [Data Mappings](#data-mappings)
 * [Query Criteria](#query-criteria)
 * [Include Annotations](#include-annotations)
+* [Ux Exception Annotations](#ux-exception-annotations)
 * [Eventing Annotations](#eventing-annotations)
 
 *** 
@@ -109,6 +110,11 @@ Annotating a property with the ```IncludeAttribte```, instructs the repository l
 The maximum query (join) depth for a model having properties decorated with ```IncludeAttribte```, can be set in the data options of the configuration, ```QueryIncludeDepth```.  
 
 Note, that when creating or updating entities the include is not interpreted.  
+
+***
+
+### Ux Exception Annotations
+Coming...
 
 ***
 
