@@ -113,8 +113,18 @@ Note, that when creating or updating entities the include is not interpreted.
 
 ***
 
-### Ux Exception Annotations
-Coming...
+### UX Exception Annotations
+Annotating a model with the ```UxExceptionAttribte```, instructs the exception handling middleware to return a custom translated error response, when a database unique index exception occurs, that matching the defined properties.  
+The attribute constructor takes two parameters. First, the custom error message to use when the Unique index exception is thrown. Second, an array of ordered properties, that aggregated should match the columns in the unique index.  
+
+##### Sample Implementation
+```csharp
+[Publish("Duplicate name", nameof(Name)]
+public class MyEntity : DefaultEntity
+{
+    public virtual string Name { get; set; }
+}
+```
 
 ***
 
@@ -131,7 +141,7 @@ The contract between the publisher and the subscriber is the type ```EntityEvent
 [Subscribe]
 public class MyEntity : DefaultEntity
 {
-    [PhoneNumber]
+    [Phone]
     public virtual string PhoneNumber { get; set; }
 }
 ```
