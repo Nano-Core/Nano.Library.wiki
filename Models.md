@@ -109,6 +109,8 @@ Annotating a property with the ```IncludeAttribte```, instructs the repository l
 
 The maximum query (join) depth for a model having properties decorated with ```IncludeAttribte```, can be set in the data options of the configuration, ```QueryIncludeDepth```.  
 
+When having navigations inside owned models decorated with include annotation, then the owned model property on the parent must also be annotated with Include. This will be ignored by entity framework, but allows Nano to trigger the nested include.  
+
 Note, that when creating or updating entities the include is not interpreted.  
 
 ***
