@@ -292,15 +292,18 @@ The serializer derives from the regular implementation, but removes empty lists 
 ```csharp
 var settings = new JsonSerializerSettings
 {
-    Culture = CultureInfo.CurrentCulture;
-    NullValueHandling = NullValueHandling.Ignore;
-    ReferenceLoopHandling = ReferenceLoopHandling.Ignore;
-    PreserveReferencesHandling = PreserveReferencesHandling.None;
-    ContractResolver = new EntityContractResolver();
+    MaxDepth = 128,
+    Culture = CultureInfo.CurrentCulture,
+    NullValueHandling = NullValueHandling.Ignore,
+    ReferenceLoopHandling = ReferenceLoopHandling.Ignore,
+    PreserveReferencesHandling = PreserveReferencesHandling.None,
+    ContractResolver = new EntityContractResolver()
 };
 ```
 
 When serializing responses, if lazy-loading entities is enabled in data configuration, it's disabled. This ensures that data will not be lazy fetched when the serializer navigates relational properties, but only data existing in the change-tracker will be serialized.  
+
+The serializer will not serialize navigations that is of type ```IEntity```, except when they are annotated with ```IncludeAttribute```. This is to avoid returning unwanted navigation references, that is automatically added if dependent navigations are loaded separately.  
 
 ***
 
