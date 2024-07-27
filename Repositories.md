@@ -37,6 +37,7 @@ Get Many | ```IEnumerable<TEntity> GetManyAsync<TEntity, TCriteria>(IQuery<TCrit
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression);``` | Finds all entities satisfying the expression.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination);``` | Finds all entities satisfying the expression, and returns results based on the pagination.
 Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity>(expression, pagination, ordering);``` | Finds all entities satisfying the expression, and returns results based on the pagination and ordering.
+Get Many | ```IEnumerable<IEntity> GetManyAsync<IEntity, TKey>(expression, orderBy, pagination, orderingDirection);``` | Finds all entities satisfying the expression, and returns results based on the pagination and order by expression.
 Add | ```EntityCreatable AddAsync<IEntityCreatable>(entity);``` | Adds the provided entity.
 Add And Get | ```EntityCreatable AddAndGetAsync<IEntityCreatable>(entity);``` | Adds the provided entity, and reloads it with includes.
 Add Many | ```void AddManyAsync<IEntityCreatable>(entities);``` | Adds the provided array of entities.
