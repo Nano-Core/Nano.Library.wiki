@@ -8,7 +8,8 @@
 * [Model Validation](#model-validation)
 * [Error Handling](#error-handling)
 * [Security](#security)
-* [TimeZone](#Timezone)
+* [TimeZone](#timezone)
+* [Virus Scan](#virus-scan)
 * [Localization](#localization)
 * [Documentation](#documentation)
 * [Versioning](#versioning)
@@ -231,6 +232,14 @@ Additionally, the configuration supports various options, for controlling transp
 Nano supports the built in methods for specifying the timezone when invoking requests.  
 
 See the official documentation about timezone here: [TimeZone Documentation](https://github.com/vivet/Vivet.AspNetCore/tree/master/Vivet.AspNetCore.RequestTimeZone#vivetaspnetcorerequesttimezone)  
+
+***
+
+### Virus Scan
+Nano supports virus scan by specifying a network connection to a clamav instance.  
+All uploaded files will be scanned, and a ```VirusScanException``` will be thrown if one or more files contains any virus or malware.  
+
+See the official documentation about virus scan here: [Virus Scan Documentation](https://github.com/vivet/Vivet.AspNetCore/tree/master/Vivet.AspNetCore.RequestVirusScan#vivetaspnetcorerequestvirusscan)  
 
 ***
 
