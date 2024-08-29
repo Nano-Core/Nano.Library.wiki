@@ -414,6 +414,12 @@ See [Appendix - App Settings](app-settings) for details about the web section an
             "Path": null,
             "Password": null
         },
+        "VirusScan": {
+            "IsEnabled": false,
+            "Host": "clamav",
+            "Port": "3310",
+            "UseHealthCheck": true
+        },
         "ReferrerPolicyHeader": "Disabled",
         "FrameOptionsPolicyHeader": "Disabled",
         "XssProtectionPolicyHeader": "Disabled"
