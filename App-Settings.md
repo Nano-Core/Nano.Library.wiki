@@ -440,6 +440,12 @@ Default values listed.
             "Path": null,
             "Password": null
         },
+        "VirusScan": {
+            "IsEnabled": false,
+            "Host": "clamav",
+            "Port": "3310",
+            "UseHealthCheck": true
+        },
         "ReferrerPolicyHeader": "Disabled",
         "FrameOptionsPolicyHeader": "Disabled",
         "XssProtectionPolicyHeader": "Disabled"
@@ -610,6 +616,12 @@ The configurable hosting parameters.
 * **```Certificate```** The ssl certifacte.
   * **```Path```** The path to the location of the certificate.
   * **```Password```** The password for the certificate.
+
+* **```VirusScan```** The virus scan configuration.
+  * **```IsEnabled```** Whether virus scan of uploaded files is enabled. Requires an internal network connection to a clamav server / container.
+  * **```Host```** The host.
+  * **```Port```** The port.
+  * **```UseHealthCheck```** Whether to use health-check for the clamav instance.
 
 **```Documentation```**  
 * **```IsEnabled```**: Toggle swagger enabled/disabled (defualt=true).  
