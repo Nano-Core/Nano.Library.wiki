@@ -29,6 +29,8 @@ The following dependencies are registered by Nano during application startup, an
 * ```Nano.Eventing.Interfaces.IEventing```
 * ```Nano.Eventing.Interfaces.IEventingProvider```
 * ```Nano.Eventing.Interfaces.IEventingHandler<>```  
+* ```Nano.Eventing.StorageOptions```
+* ```Nano.Eventing.Interfaces.IStorageProvider```
 * ```Nano.Security.SecurityOptions```
 * ```Nano.Security.BaseIdentityManager```
 * ```Nano.Security.DefaultIdentityManager```
