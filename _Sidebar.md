@@ -11,6 +11,7 @@
   * **[[Data]]**
   * **[[Logging]]**
   * **[[Eventing]]**
+  * **[[Storage]]**
 * **[[Models]]**
 * **[[Security]]**
 * **[[Repositories]]**
