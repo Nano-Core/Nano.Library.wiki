@@ -2,6 +2,7 @@
 * [Data](#data)
 * [Logging](#logging)
 * [Eventing](#eventing)
+* [Storage](#storage)
 
 ***
 
@@ -24,5 +25,11 @@ Supported logging providers.
 ### Eventing
 Supported eventing providers.
 * ```EasyNetQProvider```
+
+***
+
+### Eventing
+Supported storage providers.
+* ```AzureFileshareProvider```
 
 ***
