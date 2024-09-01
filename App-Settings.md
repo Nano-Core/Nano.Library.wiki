@@ -6,6 +6,7 @@
 * [Security Section](#security-section)
 * [Logging Section](#logging-section)
 * [Eventing Section](#eventing-section)
+* [Storage Section](#storage-section)
 * [Api Sections](#api-sections)
 
 ***
@@ -938,6 +939,34 @@ A value of zero means disabled.
 
 **```PrefecthCount```**  
 The prefetch count for the channel.  
+
+**```UseHealthCheck```**  
+Enables the health check of the data provider.  
+
+**```UnhealthyStatus```**  
+The health check status when unhealthy. Default: Unhealthy. Allowed Values. Unhealthy, Degraded.
+
+***
+
+### Storage Section
+Default values listed.
+```json
+  "Storage": {
+    "AccountName": null,
+    "AccountKey": null,
+    "ShareName": null,
+    "EnableHealthCheck": true,
+    "UnhealthyStatus": "Unhealthy"
+  },
+```
+**```AccountName```**  
+The account name of the cloud storage account. Can also be the username. For some providers this can even be null.
+
+**```AccountKey```**  
+The account key of the cloud storage account. Can also be the password. For some providers this can even be null.
+
+**```ShareName```**  
+The name for the file-share.  
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
