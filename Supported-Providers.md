@@ -28,7 +28,7 @@ Supported eventing providers.
 
 ***
 
-### Eventing
+### Storage 
 Supported storage providers.
 * ```AzureFileshareProvider```
 
