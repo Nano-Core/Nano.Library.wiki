@@ -210,10 +210,13 @@ public class Error
     public virtual string[] Exceptions { get; set; } // Array of exceptions.
     public virtual int StatusCode { get; set; } // The http status code.
     public virtual bool IsTranslated { get; set; } // Indicates if the exception messages is translated.
+    public virtual bool IsCoded { get; set; } // Indicates if the exception messages is coded.
 }
 ``` 
 
 If ```Error.IsTranslated``` is true, then the consumer can expect the Exceptions to be translated to the language matching the Current CultureInfo, unless translations in that language is not available, and the default translation is used.  
+
+If ```Error.IsCoded``` is true, then the consumer can expect the Exceptions to be a code, that can be used to map an error message for the user.  
 
 ***
 
