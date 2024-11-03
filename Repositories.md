@@ -45,6 +45,7 @@ Add Many Bulk | ```void AddManyBulkAsync<IEntityCreatable>(entities)``` | Bulk a
 Update | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity.
 Update And Get | ```IEntityUpdatable Update<IEntityUpdatable>(entity);``` | Updates the provided entity, and reloads it with includes.
 Update Many | ```void UpdateManyAsync<IEntityUpdatable>(entities);``` | Updates the provided array of entities.
+Update Many Query | ```void UpdateManyQueryAsync<IEntityUpdatable>(expression, propertiesUpdate);``` | Updates the entities that matches the expression.
 Update Many Bulk | ```void UpdateManyBulkAsync<IEntityCreatable>(entities)``` | Bulk updates the provided array of entities. 
 Add / Update | ```IEntityCreatableOrUpdatable AddOrUpdateAsync<IEntityCreatableAndUpdatable>(entity);``` | Adds or updates the provided entity.
 Add / Update Many | ```void AddOrUpdateManyAsync<IEntityCreatableAndUpdatable>(entities);``` | Adds or updates the provided array of entities.
@@ -53,6 +54,7 @@ Delete | ```void DeleteAsync<IEntityDeletable>(entity);``` | Deletes the provide
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(entities);``` | Deletes the provided array of entities.
 Delete Many | ```void DeleteManyAsync<TEntityDeletable, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
 Delete Many | ```void DeleteManyAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
+Delete Many Query | ```void DeleteManyQueryAsync<IEntityUpdatable>(expression);``` | deletes the entities that matches the expression.
 Delete Many Bulk | ```void DeleteManyBulkAsync<TEntityDeletable, TCriteria>(critiera)```| Deletes all the entities satisfying the provided criteria.
 Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(expression);``` | Deletes all the entities satisfying the provided expression.
 Delete Many Bulk | ```void DeleteManyBulkAsync<IEntityDeletable>(ids);``` | Bulk deletes (hard) the entities of the provided array of id's.
