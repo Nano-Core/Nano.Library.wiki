@@ -93,12 +93,16 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Create (POST)```, create a model.
 * ```Create And Get (POST)```, create a model and reloads the model.
 * ```Create Many (POST)```, create many models.
+* ```Create Many Bulk (POST)```, create bulk many models.
 * ```Edit (POST / PUT)```, update a model.
 * ```Edit And Get (POST / PUT)```, update a model and reloads the model.
 * ```Edit Many (POST / PUT)```, update many models.
+* ```Edit Many Query (POST / PUT)```, update many models based on a query.
+* ```Edit Many Bulk (POST / PUT)```, update bulk many models.
 * ```Delete (POST / DELETE)```, gets the html 'delete' view.
 * ```Delete (POST / DELETE)```, delete a model.
 * ```Delete Many (POST / DELETE)```, delete many models.
+* ```Delete Many Bulk (POST / DELETE)```, delete bulk many models.
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 
 ##### Home Actions
