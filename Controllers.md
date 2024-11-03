@@ -102,8 +102,8 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete (POST / DELETE)```, gets the html 'delete' view.
 * ```Delete (POST / DELETE)```, delete a model.
 * ```Delete Many (POST / DELETE)```, delete many models.
-* ```Delete Many Bulk (POST / DELETE)```, delete bulk many models.
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
+* ```Delete Many Bulk (POST / DELETE)```, delete bulk many models.
 
 ##### Home Actions
 * ```ping``` Ping.
