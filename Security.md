@@ -39,15 +39,19 @@ See [Appendix - App Settings](app-settings) for details about the app section an
 ##### Security Section
 ```json
 "Security": {
-    "IsAuth": true,
     "TokensExpirationInHours": 24,
     "Jwt": {
+        "IsEnabled": true,
         "Issuer": "issuer",
         "Audience": "audience",
         "PublicKey": null,
         "PrivateKey": null,
         "ExpirationInMinutes": 60,
         "RefreshExpirationInHours": 72
+    },
+    "Jwt": {
+        "IsEnabled": false,
+        "Secret": null,
     },
     "User": {
         "AdminUsername": "admin",
