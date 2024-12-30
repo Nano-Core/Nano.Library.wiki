@@ -48,6 +48,8 @@ See [Appendix - App Settings](app-settings) for details about the web section an
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
         "UseContentTypeOptions": false, 
+        "ExposeAuditController": true, 
+        "ExposeAuthController": true, 
         "Hsts": {
             "IsEnabled": false, 
             "MaxAge": null,
