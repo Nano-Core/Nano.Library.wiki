@@ -255,6 +255,7 @@ The ```TransientIdentityManager``` contains methods for logging in users without
 
 Method | Description
 --------------|-------------
+```GetUserAsync``` | Get a identity user.
 ```SignInAsync``` | Signs in the user.
 ```SignInExternalAsync``` | Signs in a user with external provider login.
 ```GetExternalProvidersAsync``` | Gets all the configured external provider schemes.
@@ -279,6 +280,11 @@ Method | Description
 ```GenerateConfirmPhoneNumberTokenAsync``` | Generates an phone number confirmation token for a user.
 ```GenerateChangePhoneNumberTokenAsync``` | Generates an change phone number token for a user.
 ```GenerateCustomTokenAsync``` | Generates a custom token for a user.
+```GetApiKeysAsync``` | Get the api-keys if a user.
+```CreateApiKeyAsync``` | Create a new api-key
+```ValidateApiKeyAsync``` | Validate an api-key.
+```EditApiKeyAsync``` | Edit an api-key.
+```RevokeApiKeyAsync``` | Revoke an api-key.
 ```GetRolesAsync``` | Get all roles.
 ```CreateRoleAsync``` | Create a new role.
 ```DeleteRoleAsync``` | Delete a role.
