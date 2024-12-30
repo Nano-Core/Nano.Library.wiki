@@ -75,8 +75,8 @@ Default values listed.
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
         "UseContentTypeOptions": false, 
-        "ExposeAuditController": false, 
-        "ExposeAuthController": false, 
+        "ExposeAuditController": true, 
+        "ExposeAuthController": true, 
         "Hsts": {
             "IsEnabled": false, 
             "MaxAge": null,
