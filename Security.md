@@ -4,7 +4,6 @@
 * [Object Model](#object-model)
 * [Roles & Claims](#roles--claims)
 * [Authentication](#authentication)
-* [Authorization](#authorization)
 * [Admin User](#admin-user)
 * [Identity Manager](#identity-manager)
 * [Injected Services](#injected-services)
@@ -207,6 +206,11 @@ The ```jwt-token``` contains the following claims and values.
 ```
 
 See [Controller Authentication](controllers#authentication) for details about how to authenticate with your web application.   
+
+#### Api Key
+It's also possible to authenticate using an api-key, by setting the header ```x-api-key``` with a valid api-key.  
+
+Api-keys can be managed through the ``IdentityManager```.  
 
 #### External Providers
 Nano supports the following external providers.
