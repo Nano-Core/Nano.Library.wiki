@@ -32,7 +32,6 @@ It's possible to derive form the ```BaseApi``` abstract implementation, though t
     "Port": 80,
     "UseSsl": false,
     "TimeoutInSeconds": 30,
-    "UseExposeErrors": false,
     "UseHealthCheck": true,
     "UnhealthyStatus": "Degraded",
     "LogIn": {
