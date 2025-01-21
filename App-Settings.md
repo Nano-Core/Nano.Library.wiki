@@ -75,6 +75,7 @@ Default values listed.
         "UseForwardedHeaders": true, 
         "UseResponseCompression": true, 
         "UseContentTypeOptions": false, 
+        "ExposeErrors": false,
         "ExposeAuditController": true, 
         "ExposeAuthController": true, 
         "Hsts": {
@@ -480,6 +481,7 @@ The configurable hosting parameters.
 * **```UseForwardedHeaders```**  When enabled headers is forwarded, using x-forwarded headers.
 * **```UseResponseCompression```** Enables compression of http GET responses.
 * **```UseContentTypeOptions```** Enables x-content-type-options header.
+* **```ExposeErrors```**  Whether exceptions and error messages should be exposed.  
 * **```ExposeAuditController```** Enables exposure of audit controller.
 * **```ExposeAuthController```** Enables exposure of auth controller.
 * **```Hsts```** Adds Hsts (Strict Transport Security) header values. [**Read More...**](https://docs.nwebsec.com/en/latest/nwebsec/Configuring-hsts.html).  
@@ -997,7 +999,6 @@ Default values listed.
     "Root": "api",
     "Port": 80,
     "UseSsl": false,
-    "UseExposeErrors": false,
     "UseHealthCheck": true,
     "UnhealthyStatus": "Degraded"
     "LogIn": {
@@ -1016,9 +1017,6 @@ The port that the api is configured to listen and respond to.
 
 **```UseSsl```**  
 Whether to use http or https.  
-
-**```UseExposeErrors```**  
-Whether exceptions and error messages should be exposed to the caller.
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
