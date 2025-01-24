@@ -25,7 +25,6 @@ Nano includes a few base controller classes, providing derived functionality for
 Additionally, Nano includes the following concrete controllers.
 * **```AuditController```** Read-only actions for exposing audit logging entries, if audit is enabled.    
 * **```AuthController```** Login and logoff actions.  
-* **```HomeController```** General purpose actions, Nano implemented.  
 * **```IdentityController```** Identity management actions.  
 
 ***
@@ -104,12 +103,6 @@ Routing requests to controller actions, is done using the default convention, as
 * ```Delete Many (POST / DELETE)```, delete many models.
 * ```Delete Many Query (POST / DELETE)```, delete many models based on a query.
 * ```Delete Many Bulk (POST / DELETE)```, delete bulk many models.
-
-##### Home Actions
-* ```ping``` Ping.
-* ```user``` Get information about the current user.  
-* ```language``` Sets the language in a cookie, for use with following requests.
-* ```timezone``` Sets the timezone in a cookie, for use with following requests.  
 
 ##### Auth Actions
 * ```login``` authenticating a user and returns an access token (jwt).  
