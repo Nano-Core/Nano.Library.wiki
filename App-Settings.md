@@ -675,6 +675,7 @@ Default values listed.
     "UseSoftDeletetion": true, 
     "UseSensitiveDataLogging": false,
     "UseConnectionPooling": false, 
+    "UseQuerySplittingBehavior": "SingleQuery",
     "UseHealthCheck": true,
     "UnhealthyStatus": "Unhealthy",
     "DefaultCollation": null,
@@ -732,6 +733,9 @@ Enables or disables logging of sensitive data. Typically this would be enabled f
 
 **```UseConnectionPooling```**  
 Enables or disables database connection pooling.  
+
+**```UseQuerySplittingBehavior```**  
+The default query splitting behavior. Values: SingleQuery or SplitQuery.  
 
 **```UseHealthCheck```**  
 Enables the health check of the data provider.  
