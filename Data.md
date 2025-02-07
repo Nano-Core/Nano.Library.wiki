@@ -55,6 +55,7 @@ See [App Settings - Data](app-settings#data-section) for details about the secti
   "UseSoftDeletetion": true,
   "UseSensitiveDataLogging": false,
   "UseConnectionPooling": false,
+  "UseQuerySplittingBehavior": "SingleQuery",
   "UseHealthCheck": true,
   "UnhealthyStatus": "Unhealthy",
   "DefaultCollation": null,
