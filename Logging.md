@@ -27,11 +27,12 @@ See [Appendix - App Settings - Logging](app-settings#logging-section) for detail
   "LogLevel": "Information",
   "LogLevelOverrides": 
   [
-      {
-        "Namespace": "System",
-        "LogLevel": "Debug"
-      }
-    ]
+    {
+      "Namespace": "System",
+      "LogLevel": "Debug"
+    }
+  ],
+  "ConnectionString": null,
 }
 ```
 
