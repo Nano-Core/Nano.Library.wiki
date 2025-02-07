@@ -896,7 +896,8 @@ Default values listed.
             "Namespace": null,
             "LogLevel": null
         }
-    ]
+    ],
+    "ConnectionString": null
 }
 ```
 **```LogLevel```**  
@@ -908,6 +909,9 @@ Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minim
 * **```Namespace```** The namespace.  
 * **```LogLevel```**  the log-level override for the namespace.
 
+**```ConnectionString```**  
+An optional connectionstring or instrument-key, used by some logging providers.  
+ 
 ***
 
 ### Eventing Section
