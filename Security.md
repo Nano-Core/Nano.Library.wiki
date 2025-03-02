@@ -267,6 +267,8 @@ Method | Description
 ```SignOutAsync``` |  Logs out a user.
 ```SignUpAsync``` | Registers a new user.
 ```SignUpExternalAsync``` | Registers a new user using an external login provider.
+```GetUserExternalLoginsAsync``` | Gets the external logins of a user.
+```AddExternalLoginAsync``` | Add the external login to a user.
 ```RemoveExternalLoginAsync``` | Removes the external login of a user.
 ```SetUsernameAsync``` | Sets a username for a user.
 ```SetPasswordAsync``` | Sets a password for a user.
@@ -295,14 +297,18 @@ Method | Description
 ```GetUserRolesAsync``` | Get the roles associated with a user.
 ```AssignUserRoleAsync``` | Assign a roles to a user.
 ```RemoveUserRoleAsync``` | Remove a role from a user.
-```GetUserClaimAsync``` | Get the claims of a user.
-```GetUserClaimsAsync``` | Get a claim of a user.
-```AssignUserClaimAsync``` | Assign a claim to a user.
-```RemoveUserClaimAsync``` | Remove a claim from a user.
 ```GetRoleClaimAsync``` | Get a role claim.
 ```GetRoleClaimsAsync``` | Get role claims.
 ```AssignRoleClaimAsync``` | Assign a role claim.
+```ReplaceRoleClaimAsync``` | replace a role claim.
 ```RemoveRoleClaimAsync``` | Remove a role claim.
+```GetUserClaimAsync``` | Get the claims of a user.
+```GetUserClaimsAsync``` | Get a claim of a user.
+```AssignUserClaimAsync``` | Assign a claim to a user.
+```ReplaceUserClaimAsync``` | Replace a claim from a user.
+```RemoveUserClaimAsync``` | Remove a claim from a user.
+```Activate``` | Activate the Identity user.
+```Deactivate``` | Deactivate the Identity user.
 ```CreateUser``` | Creates a custom user, and the identity user association.
 ```DeleteIdentityUser``` | Delete the Identity user.
 
