@@ -140,13 +140,24 @@ Routing requests to controller actions, is done using the default convention, as
 * ```phone/change/token``` Generates an change phone token for a user.
 * ```phone/confirm``` Confirms the phone of a user.
 * ```phone/confirm/token``` Generates an phone confirmation token for a user.
-* ```external/login/remove``` Removes the external login of a user.
+* ```external-logins/{userId}``` Gets the external logins of a user.
+* ```external-logins/add/google``` Add Google external logins to a user.
+* ```external-logins/add/facebook``` Add Facebook external logins to a user.
+* ```external-logins/add/microsoft``` Add Microsoft external logins to a user.
+* ```external-logins/remove``` Removes the external login of a user.
 * ```roles/{id}``` gets roles of a user.
 * ```roles/assign``` assign a role to a user.
 * ```roles/remove``` remove a role from a user.
+* ```roles/claims``` get claims of a role.
+* ```roles/claims/assign``` assign a claim to a role. 
+* ```roles/claims/remove``` assign a claim from a role.
+* ```roles/claims/replace``` replace a claim from a role.
 * ```claims``` get claims of a user.
 * ```claims/assign``` assign a claim to a user. 
 * ```claims/remove``` assign a claim from a user.
+* ```claims/replace``` replace a claim from a user.
+* ```Activate``` activates a user.
+* ```Deactivate``` deactivates a user.
 * ```delete``` delete a user.
 * ```delete/many``` delete many users.
 
