@@ -156,8 +156,8 @@ Routing requests to controller actions, is done using the default convention, as
 * ```claims/assign``` assign a claim to a user. 
 * ```claims/remove``` assign a claim from a user.
 * ```claims/replace``` replace a claim from a user.
-* ```Activate``` activates a user.
-* ```Deactivate``` deactivates a user.
+* ```activate``` activates a user.
+* ```deactivate``` deactivates a user.
 * ```delete``` delete a user.
 * ```delete/many``` delete many users.
 
