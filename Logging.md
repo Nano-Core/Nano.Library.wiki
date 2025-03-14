@@ -31,8 +31,7 @@ See [Appendix - App Settings - Logging](app-settings#logging-section) for detail
       "Namespace": "System",
       "LogLevel": "Debug"
     }
-  ],
-  "ConnectionString": null,
+  ]
 }
 ```
 
