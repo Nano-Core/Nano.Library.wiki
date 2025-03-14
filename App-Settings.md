@@ -900,8 +900,7 @@ Default values listed.
             "Namespace": null,
             "LogLevel": null
         }
-    ],
-    "ConnectionString": null
+    ]
 }
 ```
 **```LogLevel```**  
@@ -912,9 +911,6 @@ Allowed values include: ```Fatal```, ```Error```, ```Warning```, ```Information`
 Array of ```Namespace``` and ```LogLevel``` pairs, overridding the default minimum severity within namespace.  
 * **```Namespace```** The namespace.  
 * **```LogLevel```**  the log-level override for the namespace.
-
-**```ConnectionString```**  
-An optional connectionstring or instrument-key, used by some logging providers.  
  
 ***
 
