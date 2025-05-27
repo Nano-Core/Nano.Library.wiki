@@ -53,6 +53,8 @@ See [Appendix - App Settings](app-settings) for details about the app section an
         "Secret": null,
     },
     "User": {
+        "IsUniqueEmailAddressRequired": true,
+        "IsUniquePhoneNumberRequired": false,
         "AdminUsername": "admin",
         "AdminPassword": "password",
         "AdminEmailAddress": "admin@nobody.com",
