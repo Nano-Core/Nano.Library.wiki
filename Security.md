@@ -272,6 +272,8 @@ Method | Description
 ```GetUserExternalLoginsAsync``` | Gets the external logins of a user.
 ```AddExternalLoginAsync``` | Add the external login to a user.
 ```RemoveExternalLoginAsync``` | Removes the external login of a user.
+```IsEmailAddressTaken``` | Checks if an email address is already taken.
+```IsPhoneNumberTaken``` | Checks if an phone number is already taken.
 ```SetUsernameAsync``` | Sets a username for a user.
 ```SetPasswordAsync``` | Sets a password for a user.
 ```ResetPasswordAsync``` | Resets the password of a user.
