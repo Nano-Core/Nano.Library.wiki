@@ -132,10 +132,12 @@ Routing requests to controller actions, is done using the default convention, as
 * ```password/reset/token``` Generates an reset password token for a user. 
 * ```password/change``` Changes the password of a user.
 * ```password/options``` Get the password options.
+* ```email/is-taken``` checks if an email address is already taken.
 * ```email/change``` Changes the email address of a user
 * ```email/change/token``` Generates an change email token for a user.
 * ```email/confirm``` Confirms the email of a user.
 * ```email/confirm/token``` Generates an email confirmation token for a user.
+* ```phone/is-taken``` checks if an phone number is already taken.
 * ```phone/change``` Changes the phone number of a user
 * ```phone/change/token``` Generates an change phone token for a user.
 * ```phone/confirm``` Confirms the phone of a user.
